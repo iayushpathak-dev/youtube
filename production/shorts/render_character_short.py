@@ -1,0 +1,501 @@
+#!/usr/bin/env python3
+"""Render a character Short (GPT / GEMINI / CLAUDE) from a JSON spec.
+
+  python3 production/shorts/render_character_short.py production/week-2/teaser/teaser-29nov.json
+
+Free pipeline: numpy + OpenCV + Pillow + ffmpeg. No AI video generation (brand/characters.md).
+- Characters come only from brand/assets/characters/ (hi-res *@4x.png when present).
+- Theme "Sticker Stage": warm paper background, halftone dots and a scrolling outlined name in the
+  speaker's colour, vector stickers (no emoji), one caption size for the whole video.
+- Audio: each voice line is sped up (pitch-safe atempo), silence-trimmed and butted together
+  with a short gap, so the video never has dead air. Original synthesized SFX + music bed.
+"""
+import json, math, subprocess, sys, pathlib, functools
+import numpy as np, cv2
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+W, H, FPS, SR = 1080, 1920, 30, 48000
+FONT_DISPLAY = str(ROOT / 'brand/fonts/BricolageGrotesque-Variable.ttf')
+FONT_TEXT = str(ROOT / 'brand/fonts/SpaceGrotesk-Variable.ttf')
+
+PAPER = (243, 238, 228)
+INK = (24, 26, 34)
+CAST = {
+    'gpt':    {'name': 'GPT',    'color': (18, 150, 140), 'dark': (10, 92, 88)},
+    'gemini': {'name': 'GEMINI', 'color': (92, 72, 220),  'dark': (52, 38, 140)},
+    'claude': {'name': 'CLAUDE', 'color': (214, 108, 60), 'dark': (140, 62, 30)},
+}
+CAPTION_PX = 66          # the one caption size used everywhere
+STICKER_L, STICKER_S = 84, 44   # the two sticker text sizes
+
+
+# ---------------------------------------------------------------- helpers
+@functools.lru_cache(None)
+def font(path, size, weight):
+    f = ImageFont.truetype(path, size)
+    try:
+        axes = f.get_variation_axes()
+        vals = []
+        for a in axes:
+            n = a['name'] if isinstance(a['name'], str) else a['name'].decode()
+            vals.append(weight if n == 'Weight' else (96 if n.startswith('Optical') else a['default']))
+        f.set_variation_by_axes(vals)
+    except Exception:
+        pass
+    return f
+
+def ease_out_back(x, s=1.7):
+    x = min(max(x, 0.0), 1.0) - 1
+    return 1 + x * x * ((s + 1) * x + s)
+
+def ease_io(x):
+    x = min(max(x, 0.0), 1.0)
+    return x * x * (3 - 2 * x)
+
+def premul(rgba):
+    a = rgba.astype(np.float32) / 255.0
+    a[..., :3] *= a[..., 3:4]
+    return a
+
+def to_rgba(img):
+    return premul(np.array(img.convert('RGBA')))
+
+def blit(dst, spr, cx, cy, scale=1.0, rot=0.0, alpha=1.0, sx=1.0, sy=1.0, anchor=(0.5, 0.5)):
+    """Composite premultiplied sprite onto dst (H,W,3 float 0..1). (cx,cy) = anchor position."""
+    if alpha <= 0.003 or scale <= 0.01:
+        return
+    h, w = spr.shape[:2]
+    ax, ay = anchor[0] * w, anchor[1] * h
+    c, s = math.cos(math.radians(rot)), math.sin(math.radians(rot))
+    kx, ky = scale * sx, scale * sy
+    M = np.array([[c * kx, -s * ky, 0], [s * kx, c * ky, 0]], np.float32)
+    M[:, 2] = [cx, cy] - M[:, :2] @ np.array([ax, ay], np.float32)
+    pts = np.array([[0, 0], [w, 0], [0, h], [w, h]], np.float32) @ M[:, :2].T + M[:, 2]
+    x0, y0 = np.floor(pts.min(0)).astype(int); x1, y1 = np.ceil(pts.max(0)).astype(int)
+    x0, y0, x1, y1 = max(x0, 0), max(y0, 0), min(x1, W), min(y1, H)
+    if x1 <= x0 or y1 <= y0:
+        return
+    M2 = M.copy(); M2[:, 2] -= [x0, y0]
+    roi = cv2.warpAffine(spr, M2, (x1 - x0, y1 - y0), flags=cv2.INTER_LINEAR,
+                         borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
+    if alpha < 1: roi = roi * alpha
+    d = dst[y0:y1, x0:x1]
+    d *= (1 - roi[..., 3:4]); d += roi[..., :3]
+
+
+# ---------------------------------------------------------------- stickers (vector, no emoji)
+def rounded(draw, box, r, **kw):
+    draw.rounded_rectangle(box, r, **kw)
+
+def sticker_img(text, fill, fg=(255, 255, 255), size=STICKER_L, icon=None, pad=(34, 18), border=9, radius=None):
+    f = font(FONT_DISPLAY, size, 800)
+    bb = f.getbbox(text)
+    tw, th = bb[2] - bb[0], bb[3] - bb[1]
+    iw = int(size * 0.95) if icon else 0
+    gap = int(size * 0.28) if icon else 0
+    w = tw + iw + gap + pad[0] * 2; h = max(th, iw) + pad[1] * 2
+    m = border + 24
+    img = Image.new('RGBA', (w + m * 2, h + m * 2 + 14), (0, 0, 0, 0))
+    r = radius if radius is not None else h // 2
+    sh = Image.new('RGBA', img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((m - border, m - border + 12, m + w + border, m + h + border + 12), r + border, fill=(20, 18, 30, 70))
+    sh = sh.filter(ImageFilter.GaussianBlur(9))
+    img.alpha_composite(sh)
+    d = ImageDraw.Draw(img)
+    rounded(d, (m - border, m - border, m + w + border, m + h + border), r + border, fill=(255, 255, 255, 255))
+    rounded(d, (m, m, m + w, m + h), r, fill=fill + (255,))
+    x = m + pad[0]
+    if icon:
+        draw_icon(d, icon, x, m + (h - iw) // 2, iw, fg)
+        x += iw + gap
+    d.text((x - bb[0], m + (h - th) // 2 - bb[1]), text, font=f, fill=fg)
+    return img
+
+def draw_icon(d, kind, x, y, s, col):
+    if kind == 'warn':
+        d.polygon([(x + s / 2, y + s * 0.06), (x + s * 0.98, y + s * 0.92), (x + s * 0.02, y + s * 0.92)], fill=col)
+        d.rounded_rectangle((x + s * 0.45, y + s * 0.34, x + s * 0.55, y + s * 0.66), 4, fill=(0, 0, 0, 0) if False else (40, 30, 30))
+        d.ellipse((x + s * 0.44, y + s * 0.72, x + s * 0.56, y + s * 0.84), fill=(40, 30, 30))
+    elif kind == 'check':
+        d.line([(x + s * 0.12, y + s * 0.55), (x + s * 0.4, y + s * 0.82), (x + s * 0.9, y + s * 0.2)], fill=col, width=max(6, int(s * 0.16)), joint='curve')
+    elif kind == 'bolt':
+        d.polygon([(x + s * 0.6, y), (x + s * 0.12, y + s * 0.56), (x + s * 0.45, y + s * 0.56), (x + s * 0.32, y + s),
+                   (x + s * 0.88, y + s * 0.4), (x + s * 0.55, y + s * 0.4)], fill=col)
+    elif kind == 'cross':
+        w = max(6, int(s * 0.16))
+        d.line([(x + s * 0.18, y + s * 0.18), (x + s * 0.82, y + s * 0.82)], fill=col, width=w)
+        d.line([(x + s * 0.82, y + s * 0.18), (x + s * 0.18, y + s * 0.82)], fill=col, width=w)
+    elif kind == 'repeat':
+        d.arc((x + s * 0.1, y + s * 0.1, x + s * 0.9, y + s * 0.9), 40, 330, fill=col, width=max(6, int(s * 0.14)))
+        d.polygon([(x + s * 0.92, y + s * 0.18), (x + s * 0.92, y + s * 0.52), (x + s * 0.6, y + s * 0.36)], fill=col)
+    elif kind == 'doc':
+        d.rounded_rectangle((x + s * 0.18, y + s * 0.05, x + s * 0.82, y + s * 0.95), 8, outline=col, width=max(5, int(s * 0.1)))
+        for k in range(3):
+            yy = y + s * (0.3 + k * 0.2)
+            d.line([(x + s * 0.32, yy), (x + s * 0.68, yy)], fill=col, width=max(4, int(s * 0.08)))
+
+def sparkle_img(size, col):
+    img = Image.new('RGBA', (size, size), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+    c = size / 2; r1, r2 = size * 0.48, size * 0.12
+    pts = []
+    for k in range(8):
+        a = math.pi / 4 * k - math.pi / 2
+        r = r1 if k % 2 == 0 else r2
+        pts.append((c + r * math.cos(a), c + r * math.sin(a)))
+    d.polygon(pts, fill=col + (255,))
+    return img
+
+def squiggle_img(w, col, thick=9):
+    img = Image.new('RGBA', (w, 60), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+    pts = [(x, 30 + 16 * math.sin(x / w * math.pi * 4)) for x in range(8, w - 8, 4)]
+    d.line(pts, fill=col + (255,), width=thick, joint='curve')
+    return img
+
+
+# ---------------------------------------------------------------- audio
+def load_line(path, speed):
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(path), '-af', f'atempo={speed}', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'],
+                         capture_output=True, check=True).stdout
+    a = np.frombuffer(raw, np.float32).copy()
+    # trim silence (keeps 60 ms pads)
+    env = np.convolve(np.abs(a), np.ones(480) / 480, 'same')
+    idx = np.where(env > 0.012)[0]
+    if len(idx):
+        a = a[max(idx[0] - 2880, 0): min(idx[-1] + 2880, len(a))]
+    return a
+
+def envelope(a, n_frames):
+    hop = SR / FPS; out = np.zeros(n_frames, np.float32)
+    for i in range(n_frames):
+        seg = a[int(i * hop): int((i + 1) * hop)]
+        out[i] = math.sqrt(float(np.mean(seg ** 2))) if len(seg) else 0
+    m = out.max() or 1
+    out = out / m
+    return np.convolve(out, [0.25, 0.5, 0.25], 'same')
+
+def synth_pop():
+    t = np.arange(int(SR * 0.09)) / SR
+    f = 520 + 900 * t / t[-1]
+    return 0.6 * np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 38)
+
+def synth_whoosh(dur=0.28):
+    n = int(SR * dur); rng = np.random.default_rng(7)
+    x = rng.standard_normal(n).astype(np.float32)
+    out = np.zeros(n, np.float32); y = 0.0
+    for i in range(n):
+        k = 0.02 + 0.25 * math.sin(math.pi * i / n)   # sweeping low-pass
+        y += k * (x[i] - y); out[i] = y
+    env = np.sin(np.linspace(0, np.pi, n)) ** 2
+    return 0.9 * out * env / (np.abs(out).max() + 1e-6)
+
+def synth_bed(dur, bpm=100):
+    n = int(SR * dur); out = np.zeros(n, np.float32); beat = 60 / bpm
+    t_k = np.arange(int(SR * 0.22)) / SR
+    kick = np.sin(2 * np.pi * (48 + 70 * np.exp(-t_k * 30)) * t_k) * np.exp(-t_k * 14)
+    rng = np.random.default_rng(3)
+    hat = rng.standard_normal(int(SR * 0.035)); hat = np.diff(np.concatenate([[0], hat])) * np.exp(-np.arange(len(hat)) / SR * 140)
+    roots = [55.0, 55.0, 65.41, 49.0]   # A, A, C, G (original simple progression)
+    t_b = np.arange(int(SR * beat * 0.9)) / SR
+    k = 0
+    while k * beat < dur:
+        s = int(k * beat * SR)
+        def add(sig, pos, g):
+            e = min(pos + len(sig), n)
+            if pos < n: out[pos:e] += g * sig[: e - pos]
+        if k % 2 == 0: add(kick, s, 0.9)
+        add(hat, s + int(beat * SR / 2), 0.18)
+        f0 = roots[(k // 4) % 4]
+        bass = (np.sin(2 * np.pi * f0 * t_b) + 0.35 * np.sin(2 * np.pi * 2 * f0 * t_b)) * np.exp(-t_b * 5)
+        add(bass, s, 0.35)
+        k += 1
+    return out / (np.abs(out).max() + 1e-6)
+
+
+# ---------------------------------------------------------------- scene building blocks
+class Assets:
+    def __init__(self):
+        self.char = {}
+        for k in CAST:
+            hi = ROOT / f'brand/assets/characters/{k}@4x.png'
+            p = hi if hi.exists() else ROOT / f'brand/assets/characters/{k}.png'
+            self.char[k] = Image.open(p).convert('RGBA')
+        self.cache = {}
+
+    def char_sprite(self, who, height):
+        key = ('c', who, height)
+        if key not in self.cache:
+            im = self.char[who]
+            w = int(im.width * height / im.height)
+            im = im.resize((w, height), Image.LANCZOS)
+            self.cache[key] = to_rgba(im)
+        return self.cache[key]
+
+    def get(self, key, fn):
+        if key not in self.cache:
+            self.cache[key] = fn()
+        return self.cache[key]
+
+
+def make_background(who):
+    col = np.array(CAST[who]['color'], np.float32) / 255
+    paper = np.array(PAPER, np.float32) / 255
+    bg = np.ones((H, W, 3), np.float32) * paper
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    # soft colour wash behind the speaker
+    d = np.sqrt(((xx - W / 2) / W) ** 2 + ((yy - H * 0.42) / H) ** 2)
+    wash = np.clip(1 - d * 1.9, 0, 1)[..., None] ** 1.6
+    bg = bg * (1 - 0.20 * wash) + col * 0.20 * wash
+    # halftone dots, bigger toward the bottom corners
+    dots = np.zeros((H, W), np.float32); step = 34
+    rad = (0.10 + 0.32 * np.clip((d - 0.25) * 1.6, 0, 1))
+    gy, gx = (yy % step) - step / 2, (xx % step) - step / 2
+    cy_idx = (yy // step) % 2 == 1
+    gx = np.where(cy_idx, ((xx + step / 2) % step) - step / 2, gx)
+    dots = (np.sqrt(gx ** 2 + gy ** 2) < rad * step).astype(np.float32)
+    dots = cv2.GaussianBlur(dots, (3, 3), 0)[..., None]
+    bg = bg * (1 - 0.10 * dots) + col * 0.10 * dots
+    return bg
+
+def name_strip(who, size=270):
+    f = font(FONT_DISPLAY, size, 800)
+    word = (CAST[who]['name'] + '  ') * 6
+    bb = f.getbbox(word)
+    img = Image.new('RGBA', (bb[2] + 40, bb[3] + 40), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    col = CAST[who]['color']
+    d.text((20 - bb[0], 20 - bb[1]), word, font=f, fill=(0, 0, 0, 0), stroke_width=5, stroke_fill=col + (70,))
+    return to_rgba(img)
+
+def caption_img(words, active, who, max_w=770):
+    f = font(FONT_TEXT, CAPTION_PX, 700)
+    space = f.getlength(' ')
+    lines, cur, cw = [], [], 0
+    for i, wd in enumerate(words):
+        ww = f.getlength(wd)
+        if cur and cw + space + ww > max_w:
+            lines.append(cur); cur, cw = [], 0
+        cur.append(i); cw += (space if cw else 0) + ww
+    if cur: lines.append(cur)
+    lh = int(CAPTION_PX * 1.22); padx, pady = 44, 30
+    width = int(max(sum(f.getlength(words[i]) for i in ln) + space * (len(ln) - 1) for ln in lines)) + padx * 2
+    height = lh * len(lines) + pady * 2
+    m = 30
+    img = Image.new('RGBA', (width + m * 2, height + m * 2 + 12), (0, 0, 0, 0))
+    sh = Image.new('RGBA', img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((m, m + 12, m + width, m + height + 12), 40, fill=(20, 18, 30, 60))
+    img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((m, m, m + width, m + height), 40, fill=(255, 255, 255, 250))
+    col = CAST[who]['color']
+    asc = f.getbbox('Hg')[1]
+    for li, ln in enumerate(lines):
+        lw = sum(f.getlength(words[i]) for i in ln) + space * (len(ln) - 1)
+        x = m + (width - lw) / 2; y = m + pady + li * lh
+        for i in ln:
+            ww = f.getlength(words[i])
+            if i == active:
+                d.rounded_rectangle((x - 7, y + 4, x + ww + 7, y + lh - 6), 14, fill=col + (255,))
+                d.text((x, y + (lh - CAPTION_PX) / 2 - asc + 4), words[i], font=f, fill=(255, 255, 255))
+            else:
+                d.text((x, y + (lh - CAPTION_PX) / 2 - asc + 4), words[i], font=f, fill=INK if i < active or active < 0 else (INK[0], INK[1], INK[2]))
+            x += ww + space
+    return img
+
+
+# ---------------------------------------------------------------- main render
+def main():
+    spec_path = pathlib.Path(sys.argv[1]); spec = json.load(open(spec_path))
+    out_dir = ROOT / 'out' / spec['id']; out_dir.mkdir(parents=True, exist_ok=True)
+    speed, gap, lead, tail = spec.get('speed', 1.0), spec.get('gap', 0.1), spec.get('lead', 0.1), spec.get('tail', 0.8)
+
+    # --- audio timeline
+    lines = spec['lines']; t = lead
+    for ln in lines:
+        a = load_line(ROOT / ln['audio'] if not ln['audio'].startswith('/') else ln['audio'], speed)
+        ln['_a'] = a; ln['start'] = t; ln['dur'] = len(a) / SR; t += ln['dur'] + gap
+    total = t - gap + tail
+    nF = int(math.ceil(total * FPS))
+    mix_voice = np.zeros(int(total * SR) + SR, np.float32)
+    for ln in lines:
+        s = int(ln['start'] * SR); mix_voice[s:s + len(ln['_a'])] += ln['_a']
+        ln['_env'] = envelope(ln['_a'], int(math.ceil(ln['dur'] * FPS)) + 2)
+        words = ln['caption'].split()
+        weights = np.array([len(wd.strip('.,!?')) + 2 for wd in words], np.float32)
+        speak = ln['dur'] - 0.12
+        cum = np.concatenate([[0], np.cumsum(weights)]) / weights.sum() * speak + ln['start'] + 0.06
+        ln['_words'] = words; ln['_wt'] = cum
+    sfx = np.zeros_like(mix_voice)
+    pop, whoosh = synth_pop(), synth_whoosh()
+    def add_sfx(sig, t0, g):
+        s = int(t0 * SR); e = min(s + len(sig), len(sfx))
+        if 0 <= s < len(sfx): sfx[s:e] += g * sig[: e - s]
+
+    A = Assets()
+    bgs = {k: make_background(k) for k in CAST}
+    strips = {k: name_strip(k) for k in CAST}
+
+    # --- precompute props timing
+    for i, ln in enumerate(lines):
+        if i > 0: add_sfx(whoosh, ln['start'] - 0.16, 0.35)
+        for p in ln.get('props', []):
+            if 'at_word' in p:
+                p['_t'] = float(ln['_wt'][p['at_word']])
+            else:
+                p['_t'] = ln['start'] + p.get('at', 0.0) * ln['dur']
+            if p.get('sfx', 'pop') == 'pop' and p['type'] not in ('tablet',):
+                add_sfx(pop, p['_t'], 0.28)
+
+    def scene_at(tt):
+        k = 0
+        for i, ln in enumerate(lines):
+            if tt >= ln['start'] - gap / 2: k = i
+        return k
+
+    ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+                           '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-pix_fmt', 'yuv420p', '-tune', 'animation',
+                           str(out_dir / 'video.mp4')], stdin=subprocess.PIPE)
+
+    header = A.get('header', lambda: to_rgba(sticker_img(spec['header'], INK, size=STICKER_S - 8, pad=(26, 12), border=6)))
+    TRANS = 0.18
+
+    def render_scene(i, tt, frame):
+        ln = lines[i]; who = ln['who']; col = CAST[who]['color']
+        frame[:] = bgs[ln.get('bg', who) if ln['shot'] != 'wide' else 'gemini' if False else ln.get('bg', who)]
+        lt = tt - ln['start']
+        # scrolling outlined names (two rows, opposite directions)
+        st = strips[ln.get('bg', who)]
+        off = (tt * 90) % (st.shape[1] / 6)
+        blit(frame, st, -off, 300, anchor=(0, 0))
+        blit(frame, st, -(st.shape[1] / 6) + off - 200, 1080, anchor=(0, 0))
+        fi = int(max(lt, 0) * FPS)
+        env = float(ln['_env'][min(max(fi, 0), len(ln['_env']) - 1)]) if 0 <= lt <= ln['dur'] else 0.0
+
+        if ln['shot'] == 'solo':
+            hgt = 1700
+            spr = A.char_sprite(who, hgt)
+            push = 1.0 + 0.035 * ease_io(lt / max(ln['dur'], 0.1))
+            breathe = 0.006 * math.sin(tt * 2 * math.pi * 0.55)
+            sy = 1 + 0.018 * env + breathe; sx = 1 - 0.008 * env
+            shake = ln.get('shake', 0) * math.sin(tt * 55) * (1 if lt < 0.6 else 0)
+            x = W * ln.get('x', 0.5) + shake
+            # floor shadow
+            sh = A.get(('shadow', who), lambda: to_rgba(Image.new('RGBA', (1, 1))))
+            cv2.ellipse(frame, (int(x), 1845), (300, 46), 0, 0, 360, tuple(float(v) for v in (np.array(PAPER) / 255 * 0.86)), -1, cv2.LINE_AA)
+            blit(frame, spr, x, 1900 - 26 * env, scale=push, sx=sx, sy=sy, anchor=(0.5, 0.94))
+        else:  # wide: all three
+            order = [('gemini', 0.5, 0), ('gpt', 0.215, -3), ('claude', 0.785, 3)]   # GEMINI behind, so her tablet never covers a face
+            for k2, (wk, fx, rot) in enumerate(order):
+                spr = A.char_sprite(wk, 1060 if wk != 'gemini' else 1020)
+                pop_in = ease_out_back((lt - k2 * 0.12) / 0.35)
+                talk = env if wk == who else 0
+                b = 0.006 * math.sin(tt * 2 * math.pi * 0.55 + k2)
+                blit(frame, spr, W * fx, (1800 if wk != 'gemini' else 1740) - 20 * talk, scale=0.9 + 0.1 * pop_in, sy=1 + b + 0.015 * talk, alpha=min(1, pop_in + 0.0), anchor=(0.5, 0.97))
+
+        # decor sparkles near speaker (gentle float)
+        for j, (dx, dy, sz) in enumerate([(0.12, 0.30, 70), (0.86, 0.36, 54), (0.80, 0.62, 40), (0.16, 0.66, 46)]):
+            sp = A.get(('spark', who, sz), lambda: to_rgba(sparkle_img(sz, col if j % 2 == 0 else (255, 255, 255))))
+            blit(frame, sp, W * dx, H * dy + 12 * math.sin(tt * 2.2 + j), rot=tt * 40 * (1 if j % 2 else -1), alpha=0.9)
+
+        # props
+        for p in ln.get('props', []):
+            pt = tt - p['_t']
+            if pt < 0 and p['type'] != 'tablet':
+                continue
+            k = ease_out_back(pt / 0.32) if p['type'] != 'tablet' else 1.0
+            if p['type'] == 'sticker':
+                img = A.get(('st', p['text'], p.get('color', 'speaker'), who), lambda: to_rgba(sticker_img(
+                    p['text'], tuple(p['fill']) if 'fill' in p else col, fg=tuple(p.get('fg', (255, 255, 255))),
+                    size=STICKER_L if p.get('size', 'L') == 'L' else STICKER_S, icon=p.get('icon'))))
+                wob = 1.5 * math.sin(tt * 3 + p['_t'])
+                blit(frame, img, W * p['x'], H * p['y'], scale=k * p.get('scale', 1.0), rot=p.get('rot', 0) + wob)
+            elif p['type'] == 'traps':
+                for n in range(5):
+                    kk = ease_out_back((pt - n * 0.13) / 0.3)
+                    if kk <= 0: continue
+                    img = A.get(('trap', n), lambda: to_rgba(sticker_img(str(n + 1), (250, 196, 40), fg=INK, size=STICKER_L, icon='warn', pad=(26, 14), radius=26)))
+                    blit(frame, img, W * (0.14 + n * 0.18), H * p['y'] + (n % 2) * 40, scale=kk * 0.62, rot=(-6, 4, -3, 6, -4)[n])
+            elif p['type'] == 'checklist':
+                items = p['items']
+                for n, txt in enumerate(items):
+                    kk = ease_out_back((pt - n * 0.28) / 0.3)
+                    if kk <= 0: continue
+                    img = A.get(('chk', txt, who), lambda: to_rgba(sticker_img(txt, (255, 255, 255), fg=INK, size=STICKER_S, icon='check', radius=22)))
+                    blit(frame, img, W * p['x'], H * p['y'] + n * 120, scale=kk, rot=(-2, 2, -1)[n % 3], anchor=(0.5, 0.5))
+            elif p['type'] == 'scoreboard':
+                img = A.get('score', lambda: to_rgba(scoreboard_img()))
+                blit(frame, img, W / 2, H * p['y'], scale=k)
+            elif p['type'] == 'tablet':
+                pass
+
+        # name tag
+        tag = A.get(('tag', who), lambda: to_rgba(sticker_img(CAST[who]['name'], col, size=STICKER_S + 8, pad=(28, 12), border=7)))
+        kt = ease_out_back(lt / 0.3)
+        tx = 96 if ln.get('x', 0.5) >= 0.5 else W - 96
+        blit(frame, tag, tx, 300, scale=kt, rot=-4, anchor=(0 if tx < W / 2 else 1, 0.5))
+
+        # caption
+        if ln.get('caption'):
+            wt = ln['_wt']; act = int(np.searchsorted(wt, tt, 'right') - 1)
+            act = min(max(act, 0), len(ln['_words']) - 1) if tt < ln['start'] + ln['dur'] + gap else -1
+            cimg = A.get(('cap', id(ln), act), lambda: to_rgba(caption_img(ln['_words'], act, who)))
+            blit(frame, cimg, ln.get('cap_x', 468), ln.get('cap_y', 1420), anchor=(0.5, 0.5))  # left of the Shorts UI buttons
+
+    def scoreboard_img():
+        f = font(FONT_DISPLAY, 64, 800); f2 = font(FONT_TEXT, 30, 700)
+        img = Image.new('RGBA', (900, 250), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+        sh = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((40, 52, 860, 222), 40, fill=(20, 18, 30, 70))
+        img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(9)))
+        d.rounded_rectangle((31, 31, 869, 211), 48, fill=(255, 255, 255))
+        d.rounded_rectangle((40, 40, 860, 202), 40, fill=INK)
+        for n, k in enumerate(['gpt', 'gemini', 'claude']):
+            cx = 40 + 820 * (n + 0.5) / 3
+            d.text((cx, 96), CAST[k]['name'], font=f2, fill=CAST[k]['color'], anchor='mm')
+            d.text((cx, 152), '0', font=f, fill=(255, 255, 255), anchor='mm')
+        return img
+
+    frame = np.zeros((H, W, 3), np.float32); prev = np.zeros_like(frame)
+    import os
+    preview = os.environ.get('PREVIEW')
+    frames_to_do = range(nF)
+    if preview:
+        ff.stdin.close(); ff.wait()
+        frames_to_do = [int(float(x) * FPS) if x[0] != 'L' else int((lines[int(x[1:])]['start'] + lines[int(x[1:])]['dur'] * 0.8) * FPS) for x in preview.split(',')]
+    for n in frames_to_do:
+        tt = n / FPS
+        i = scene_at(tt)
+        render_scene(i, tt, frame)
+        ts = lines[i]['start'] - gap / 2
+        if i > 0 and tt - ts < TRANS:
+            render_scene(i - 1, tt, prev)
+            p = ease_io((tt - ts) / TRANS)
+            edge = int(W * 1.4 * (1 - p)) - int(W * 0.2)
+            yy = np.arange(H)[:, None]; xx = np.arange(W)[None, :]
+            mask = (xx > edge + (yy - H / 2) * 0.25).astype(np.float32)[..., None]
+            frame[:] = frame * mask + prev * (1 - mask)
+        # header + progress bar (always on top)
+        blit(frame, header, W / 2, 150)
+        col = np.array(CAST[lines[i]['who']]['color'], np.float32) / 255
+        frame[0:12, :int(W * tt / total)] = col
+        img8 = (np.clip(frame, 0, 1) * 255 + 0.5).astype(np.uint8)
+        if preview:
+            Image.fromarray(img8).save(out_dir / f'preview_{n:04d}.png'); continue
+        ff.stdin.write(img8.tobytes())
+    if preview:
+        print('timeline', [(round(l['start'], 2), round(l['dur'], 2)) for l in lines], round(total, 2)); return
+    ff.stdin.close(); ff.wait()
+
+    # --- audio mix
+    bed = synth_bed(total)
+    L = min(len(mix_voice), len(bed))
+    mix = mix_voice[:L] + 0.07 * bed[:L] + sfx[:L]
+    fade = int(SR * 0.5); mix[-fade:] *= np.linspace(1, 0, fade)
+    wav = out_dir / 'mix.f32'; mix.astype(np.float32).tofile(wav)
+    final = out_dir / f"{spec['id']}.mp4"
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(out_dir / 'video.mp4'), '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', str(wav),
+                    '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', str(SR), '-shortest', str(final)], check=True)
+    print('wrote', final, f'{total:.2f}s', nF, 'frames')
+
+
+if __name__ == '__main__':
+    main()
