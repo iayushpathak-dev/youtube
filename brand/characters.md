@@ -59,6 +59,17 @@ Top of sheet title text: "AI MADE USABLE — CAST". Original designs only, no re
 - Models tried in the flow: Kling 3 Pro (1080p, audio on, rendered, generation `xf1QWwIDoRdLgwdmSZTC`) and Veo 3.1 Fast (720p, not run yet).
 - Character dialogue for the real videos is voiced with each character's ElevenLabs voice (DEC-025), not the video model's built-in audio, so the voices stay the same across videos.
 
+## Copyright and trademark rule (the creator, 2026-11-29: "copyright na aaye bas yeh dhyan rakhna")
+Checked on every video before upload:
+1. **Designs:** only our own original characters. No existing anime/cartoon characters, no copying a known art style of a specific show or artist by name.
+2. **Logos and marks:** no ChatGPT, OpenAI, Google, Gemini or Anthropic logos, icons or brand colours used as a logo on characters, sets or thumbnails. The names GPT/GEMINI/CLAUDE are only labels that say which product is being tested (comparison/commentary use). Never imply the companies made or endorse the video. Description line on every video: "Independent comparison. Not affiliated with or endorsed by OpenAI, Google or Anthropic."
+3. **Voices:** only the creator's own clone or ElevenLabs Voice Library voices (licensed for commercial use under ElevenLabs' terms). Never clone a real person, a celebrity, or the real voices of the ChatGPT/Gemini apps.
+4. **Music and SFX:** only the YouTube Audio Library or sounds with a commercial licence. Note the source in the content file. No popular songs, not even a few seconds.
+5. **Screens:** screen recordings of our own AI chats are fine. No clips from other creators, films, TV or news.
+6. **AI-made video/images:** generated in our own ElevenLabs account (Kling, Veo, gpt-image) from our own prompts. Mark altered or synthetic content in YouTube Studio where it asks ("altered or synthetic content").
+7. **Thumbnails and titles:** product names in text are fine for comparison. No company logos in thumbnails.
+If something is unclear, leave it out. This is a practical checklist, not legal advice.
+
 ## Production notes
 - Render pipeline: `production/` (PIL/ffmpeg frame renderer, 1080x1920, 30 fps, 1.15x pacing, captions at y≈1400 safe zone, low music, SFX).
 - ElevenLabs audio: Claude writes the lines. The creator generates and exports the mp3s (downloads from Claude's workspace are blocked) and attaches them.
