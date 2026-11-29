@@ -93,3 +93,7 @@ If something is unclear, leave it out. This is a practical checklist, not legal 
 - Motion is made in our own free render pipeline (`production/shorts/render_short.py`: HTML/Playwright → PNG → ffmpeg):
   speaker zoom and bounce, idle breathing, a talk shake synced to the voice loudness, reaction pops, captions, props (tablet, scoreboard).
 - New poses or expressions are added to `brand/assets/characters/` first, generated from the cast sheet, then reused. Never generate a character from scratch per video.
+
+## Disclosure rule update (2026-11-29, creator decision)
+- Character Shorts are fully animated and non-realistic, so the YouTube "altered or synthetic content" box is set to **No** (YouTube help 14328491: animation and own-voice cloning are exempt). Set it to **Yes** if a video ever shows a realistic person, real footage altered by AI, a realistic fake scene, or AI music as the main focus.
+- Descriptions keep: "Independent comparison. Not affiliated with or endorsed by OpenAI, Google or Anthropic. The animated characters are original." (no "voices are AI-generated" line).

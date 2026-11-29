@@ -28,8 +28,8 @@ updated: 2026-11-29
 
 ## Packaging (as published 2026-11-29 ~18:52 IST)
 - Title: This code charges MINUS ₹1000. ChatGPT, Gemini or Claude?
-- Description: task summary, "Pick your fighter" question, disclaimer (independent comparison, not affiliated; original characters; AI voices), #chatgpt #gemini #claude #coding #ai #shorts.
-- Not made for kids. AI use / altered content: **Yes**. Language English. Subtitles: English SRT uploaded (published).
+- Description: task summary, "Pick your fighter" question, disclaimer (independent comparison, not affiliated; original characters). The "Voices are AI-generated." sentence was removed 19:30 IST, #chatgpt #gemini #claude #coding #ai #shorts.
+- Not made for kids. AI use / altered content: Yes at publish, changed to **No** on 2026-11-29 19:30 IST (see below). Language English. Subtitles: English SRT uploaded (published).
 - Related video: SWAI-L001 "I made ChatGPT, Claude and Gemini compete in 5 real tasks".
 - Pinned comment: "Pick your fighter: GPT, GEMINI or CLAUDE? Who falls for the minus ₹1000 trap first? Round 1 drops tomorrow." (pinned by @aimadeusable)
 - Visibility: Public. Copyright check was still running at publish time (music/SFX are synthesized in our script).
@@ -39,3 +39,9 @@ updated: 2026-11-29
 
 ## Lessons learned
 - _After data._
+
+## Metadata change 2026-11-29 ~19:30 IST
+- Creator: "yeh hata doh \"Voices are AI-generated.\" ... or youtube se no krdo kyun ki hum video ai se nhi bana rahe hai bas help le reh hai voice bhi meri hai".
+- Done in Studio (Changes saved, verified): description sentence removed; AI use set to No.
+- Basis (FACT, support.google.com/youtube/answer/14328491, read 2026-11-29): fully animated, non-realistic content and cloning one's own voice for voice-overs do not need the disclosure. The Studio question lists realistic cases only (real person saying something they didn't, altered real footage, realistic fake scene, AI music as main focus); none apply to this cartoon video.
+- Note: in this video the narrator (Tyler) and GEMINI (Annika) are ElevenLabs library voices, not the creator's voice; the exemption rests on the video being fully animated.
