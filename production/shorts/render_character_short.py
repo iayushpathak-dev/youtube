@@ -25,6 +25,7 @@ CAST = {
     'gpt':    {'name': 'GPT',    'color': (18, 150, 140), 'dark': (10, 92, 88)},
     'gemini': {'name': 'GEMINI', 'color': (92, 72, 220),  'dark': (52, 38, 140)},
     'claude': {'name': 'CLAUDE', 'color': (214, 108, 60), 'dark': (140, 62, 30)},
+    'narrator': {'name': 'NARRATOR', 'strip': 'SHOWDOWN', 'color': (58, 62, 84), 'dark': (30, 32, 44)},   # voice-over host, never on screen
 }
 RIG = {k: v for k, v in json.load(open(ROOT / 'brand/assets/characters/face-rig.json')).items() if not k.startswith('_')}
 CAPTION_PX = 66          # the one caption size used everywhere
@@ -218,6 +219,7 @@ class Assets:
     def __init__(self):
         self.char = {}
         for k in CAST:
+            if k == 'narrator': continue
             hi = ROOT / f'brand/assets/characters/{k}@4x.png'
             p = hi if hi.exists() else ROOT / f'brand/assets/characters/{k}.png'
             self.char[k] = Image.open(p).convert('RGBA')
@@ -295,7 +297,7 @@ def make_background(who):
 
 def name_strip(who, size=270):
     f = font(FONT_DISPLAY, size, 800)
-    word = (CAST[who]['name'] + '  ') * 6
+    word = (CAST[who].get('strip', CAST[who]['name']) + '  ') * 6
     bb = f.getbbox(word)
     img = Image.new('RGBA', (bb[2] + 40, bb[3] + 40), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
@@ -409,7 +411,7 @@ def main():
 
     # --- precompute props timing
     for i, ln in enumerate(lines):
-        if i > 0: add_sfx(whoosh, ln['start'] - 0.16, 0.35)
+        if i > 0 and not ln.get('cont'): add_sfx(whoosh, ln['start'] - 0.16, 0.35)
         for p in ln.get('props', []):
             if 'at_word' in p:
                 p['_t'] = float(ln['_wt'][p['at_word']])
@@ -459,7 +461,7 @@ def main():
             cv2.ellipse(frame, (int(x), 1845), (300, 46), 0, 0, 360, tuple(float(v) for v in (np.array(PAPER) / 255 * 0.86)), -1, cv2.LINE_AA)
             sway = 1.6 * env * math.sin(tt * 4.2)
             if ln['shot'] == 'intro':
-                slide = (1 - ease_io(lt / 0.35)) * 160 * (1 if ln.get('x', 0.5) < 0.5 else -1)
+                slide = 0 if ln.get('cont') else (1 - ease_io(lt / 0.35)) * 160 * (1 if ln.get('x', 0.5) < 0.5 else -1)
                 blit(frame, spr, x - slide, 2560 - 20 * env, scale=push, sx=sx, sy=sy, rot=sway, anchor=(0.5, 0.94))
             else:
                 blit(frame, spr, x, 1900 - 26 * env, scale=push, sx=sx, sy=sy, rot=sway, anchor=(0.5, 0.94))
@@ -467,7 +469,7 @@ def main():
             order = [('gemini', 0.5, 0), ('gpt', 0.215, -3), ('claude', 0.785, 3)]   # GEMINI behind, so her tablet never covers a face
             for k2, (wk, fx, rot) in enumerate(order):
                 spr = A.char_sprite(wk, 1060 if wk != 'gemini' else 1020, mouth if wk == who else 'rest', blinking(wk, tt))
-                pop_in = ease_out_back((lt - k2 * 0.12) / 0.35)
+                pop_in = ease_out_back((lt - k2 * 0.12) / 0.35) if ln.get('pop', True) else 1.0
                 talk = env if wk == who else 0
                 b = 0.006 * math.sin(tt * 2 * math.pi * 0.55 + k2)
                 blit(frame, spr, W * fx, (1800 if wk != 'gemini' else 1740) - 20 * talk, scale=0.9 + 0.1 * pop_in, sy=1 + b + 0.015 * talk, alpha=min(1, pop_in + 0.0), anchor=(0.5, 0.97))
@@ -519,7 +521,7 @@ def main():
                 if pt > 0.3: blit(frame, st, W * p['x'], H * p['y'] + 250, scale=ease_out_back((pt - 0.3) / 0.3), rot=2)
 
         # name tag
-        if ln['shot'] != 'intro':
+        if ln['shot'] != 'intro' and show != 'narrator':
             tag = A.get(('tag', show), lambda: to_rgba(sticker_img(CAST[show]['name'], CAST[show]['color'], size=STICKER_S + 8, pad=(28, 12), border=7)))
             kt = ease_out_back(lt / 0.3)
             tx = 96 if ln.get('x', 0.5) >= 0.5 else W - 96
@@ -559,7 +561,7 @@ def main():
         i = scene_at(tt)
         render_scene(i, tt, frame)
         ts = lines[i]['start'] - gap / 2
-        if i > 0 and tt - ts < TRANS:
+        if i > 0 and tt - ts < TRANS and not lines[i].get('cont'):
             render_scene(i - 1, tt, prev)
             p = ease_io((tt - ts) / TRANS)
             edge = int(W * 1.4 * (1 - p)) - int(W * 0.2)

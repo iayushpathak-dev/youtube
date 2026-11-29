@@ -198,3 +198,12 @@ Never delete entries. Mark superseded ones with `SUPERSEDED by DEC-###`.
 - **Date:** 2026-11-29
 - **Description:** DEC-024 says the characters are introduced first. Claude proposes publishing the Character intro Short first (next 18:30 IST slot), then R1 the day after, and moving the rest of week 2 back by one day. The Roast Battle Short can take a 13:30 Visual Battle slot.
 - **Status:** PROPOSED. Changing the publishing schedule needs the creator's approval.
+
+### DEC-027 · 2026-11-29 · PROPOSED · Narrator / host voice
+- Creator (18:23 IST): "gemini he bol rahi hai hume ek voice or chaheye character nhi bolega character apne time peh he bolega".
+- Proposal: narrator = ElevenLabs library voice "Tyler – Arena Announcer & Event Host" `GyIXYY876myKNtA1j8NI` (not a clone, works on the current plan). Narrator does hooks, PLAYER intros, scores and CTA; characters speak only their own lines. Used in teaser v4.
+- Needs: creator OK on the voice.
+
+### DEC-028 · 2026-11-29 · PROPOSED · Week-2 round order
+- Proposal: lead with the strongest stories: Mon R4 (−₹1000), Tue R5 (fast but broken), Wed R2, Thu R3, Fri R1 (tie). Evidence: LES-008, LES-009, `reports/research/2026-11-29-character-format-analysis.md`.
+- Needs: creator approval (schedule/content order change).

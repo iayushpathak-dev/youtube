@@ -1,0 +1,314 @@
+{
+ "id": "W2-TEASER-29NOV-v4",
+ "header": "3 AIs · 5 CODING TRAPS · 1 WINNER",
+ "speed": 1.12,
+ "gap": 0.08,
+ "lead": 0.05,
+ "tail": 0.7,
+ "lines": [
+  {
+   "who": "narrator",
+   "bg": "narrator",
+   "audio": "production/week-2/teaser/audio/v4-narr-hook.mp3",
+   "shot": "wide",
+   "caption": "This code charges a customer minus 1000 rupees. Three AIs. Five traps. Who falls first?",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "−₹1000",
+     "fill": [
+      222,
+      52,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.255,
+     "rot": -4,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "traps",
+     "y": 0.335,
+     "at_word": 10
+    }
+   ],
+   "pop": false
+  },
+  {
+   "who": "gpt",
+   "audio": "production/week-2/teaser/audio/teaser-L2-gpt.mp3",
+   "shot": "solo",
+   "x": 0.4,
+   "shake": 9,
+   "caption": "Not my fault! Probably.",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "NOT ME",
+     "icon": "cross",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.73,
+     "y": 0.3,
+     "rot": 7,
+     "at_word": 0
+    },
+    {
+     "type": "sticker",
+     "text": "probably...",
+     "size": "S",
+     "fill": [
+      255,
+      255,
+      255
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.72,
+     "y": 0.38,
+     "rot": -5,
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "show": "gemini",
+   "audio": "production/week-2/teaser/audio/v4-narr-p1.mp3",
+   "shot": "intro",
+   "x": 0.34,
+   "caption": "Player one!",
+   "props": [
+    {
+     "type": "intro",
+     "char": "gemini",
+     "player": 1,
+     "x": 0.7,
+     "y": 0.4,
+     "at": 0.0,
+     "stats": [
+      [
+       "SPEED",
+       9
+      ],
+      [
+       "SASS",
+       10
+      ],
+      [
+       "PATIENCE",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "cont": true,
+   "audio": "production/week-2/teaser/audio/v2-gemini-intro.mp3",
+   "shot": "intro",
+   "x": 0.34,
+   "caption": "Hi, I'm GEMINI. I find the answer before you finish typing.",
+   "props": [
+    {
+     "type": "intro",
+     "char": "gemini",
+     "player": 1,
+     "x": 0.7,
+     "y": 0.4,
+     "at": -5,
+     "stats": [
+      [
+       "SPEED",
+       9
+      ],
+      [
+       "SASS",
+       10
+      ],
+      [
+       "PATIENCE",
+       3
+      ]
+     ],
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "show": "gpt",
+   "audio": "production/week-2/teaser/audio/v4-narr-p2.mp3",
+   "shot": "intro",
+   "x": 0.34,
+   "caption": "Player two!",
+   "props": [
+    {
+     "type": "intro",
+     "char": "gpt",
+     "player": 2,
+     "x": 0.7,
+     "y": 0.4,
+     "at": 0.0,
+     "stats": [
+      [
+       "CONFIDENCE",
+       10
+      ],
+      [
+       "SPEED",
+       8
+      ],
+      [
+       "ACCURACY",
+       "??"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "cont": true,
+   "audio": "production/week-2/teaser/audio/teaser-L5-gpt.mp3",
+   "shot": "intro",
+   "x": 0.34,
+   "caption": "Easy! I'll win all five. Absolutely!",
+   "props": [
+    {
+     "type": "intro",
+     "char": "gpt",
+     "player": 2,
+     "x": 0.7,
+     "y": 0.4,
+     "at": -5,
+     "stats": [
+      [
+       "CONFIDENCE",
+       10
+      ],
+      [
+       "SPEED",
+       8
+      ],
+      [
+       "ACCURACY",
+       "??"
+      ]
+     ],
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "show": "claude",
+   "audio": "production/week-2/teaser/audio/v4-narr-p3.mp3",
+   "shot": "intro",
+   "x": 0.34,
+   "caption": "Player three!",
+   "props": [
+    {
+     "type": "intro",
+     "char": "claude",
+     "player": 3,
+     "x": 0.7,
+     "y": 0.4,
+     "at": 0.0,
+     "stats": [
+      [
+       "CAUTION",
+       10
+      ],
+      [
+       "POLITENESS",
+       10
+      ],
+      [
+       "SPEED",
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "cont": true,
+   "audio": "production/week-2/teaser/audio/teaser-L6-claude.mp3",
+   "shot": "intro",
+   "x": 0.34,
+   "caption": "I'd like to check the answers first.",
+   "props": [
+    {
+     "type": "intro",
+     "char": "claude",
+     "player": 3,
+     "x": 0.7,
+     "y": 0.4,
+     "at": -5,
+     "stats": [
+      [
+       "CAUTION",
+       10
+      ],
+      [
+       "POLITENESS",
+       10
+      ],
+      [
+       "SPEED",
+       4
+      ]
+     ],
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "bg": "narrator",
+   "audio": "production/week-2/teaser/audio/v4-narr-outro.mp3",
+   "shot": "wide",
+   "caption": "Round one drops tomorrow. Pick your fighter!",
+   "props": [
+    {
+     "type": "scoreboard",
+     "y": 0.245,
+     "at": -0.3,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "ROUND 1 · TOMORROW",
+     "size": "S",
+     "fill": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.5,
+     "y": 0.335,
+     "rot": -2,
+     "at_word": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "id": "W2-TEASER-29NOV-v3",
+ "header": "3 AIs · 5 CODING TRAPS · 1 WINNER",
+ "speed": 1.16,
+ "gap": 0.08,
+ "lead": 0.05,
+ "tail": 0.6,
+ "lines": [
+  {
+   "who": "gemini",
+   "audio": "production/week-2/teaser/audio/v2-gemini-five-traps.mp3",
+   "shot": "solo",
+   "x": 0.4,
+   "caption": "This week, five coding traps. One charges a customer minus 1000 rupees.",
+   "props": [
+    {
+     "type": "traps",
+     "y": 0.535,
+     "at_word": 2
+    },
+    {
+     "type": "sticker",
+     "text": "−₹1000",
+     "fill": [
+      222,
+      52,
+      64
+     ],
+     "x": 0.72,
+     "y": 0.3,
+     "rot": 5,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "audio": "production/week-2/teaser/audio/teaser-L2-gpt.mp3",
+   "shot": "solo",
+   "x": 0.4,
+   "shake": 9,
+   "caption": "Not my fault! Probably.",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "NOT ME",
+     "icon": "cross",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.73,
+     "y": 0.3,
+     "rot": 7,
+     "at_word": 0
+    },
+    {
+     "type": "sticker",
+     "text": "probably...",
+     "size": "S",
+     "fill": [
+      255,
+      255,
+      255
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.72,
+     "y": 0.38,
+     "rot": -5,
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "audio": "production/week-2/teaser/audio/v2-gemini-intro.mp3",
+   "shot": "intro",
+   "x": 0.34,
+   "caption": "Hi, I'm GEMINI. I find the answer before you finish typing.",
+   "props": [
+    {
+     "type": "intro",
+     "char": "gemini",
+     "player": 1,
+     "x": 0.7,
+     "y": 0.4,
+     "at": 0.0,
+     "stats": [
+      [
+       "SPEED",
+       9
+      ],
+      [
+       "SASS",
+       10
+      ],
+      [
+       "PATIENCE",
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gpt",
+   "audio": "production/week-2/teaser/audio/v2-gemini-this-is-gpt.mp3",
+   "shot": "intro",
+   "x": 0.34,
+   "caption": "This is GPT. Confident about everything.",
+   "props": [
+    {
+     "type": "intro",
+     "char": "gpt",
+     "player": 2,
+     "x": 0.7,
+     "y": 0.4,
+     "at": 0.0,
+     "stats": [
+      [
+       "CONFIDENCE",
+       10
+      ],
+      [
+       "SPEED",
+       8
+      ],
+      [
+       "ACCURACY",
+       "??"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "audio": "production/week-2/teaser/audio/teaser-L5-gpt.mp3",
+   "shot": "solo",
+   "x": 0.38,
+   "caption": "Easy! I'll win all five. Absolutely!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "100% SURE",
+     "icon": "bolt",
+     "x": 0.72,
+     "y": 0.3,
+     "rot": -6,
+     "at_word": 0
+    },
+    {
+     "type": "sticker",
+     "text": "5 / 5",
+     "size": "S",
+     "fill": [
+      255,
+      255,
+      255
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.76,
+     "y": 0.38,
+     "rot": 5,
+     "at_word": 4
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "claude",
+   "audio": "production/week-2/teaser/audio/v2-gemini-this-is-claude.mp3",
+   "shot": "intro",
+   "x": 0.34,
+   "caption": "And this is CLAUDE. He double-checks everything.",
+   "props": [
+    {
+     "type": "intro",
+     "char": "claude",
+     "player": 3,
+     "x": 0.7,
+     "y": 0.4,
+     "at": 0.0,
+     "stats": [
+      [
+       "CAUTION",
+       10
+      ],
+      [
+       "POLITENESS",
+       10
+      ],
+      [
+       "SPEED",
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "audio": "production/week-2/teaser/audio/teaser-L6-claude.mp3",
+   "shot": "solo",
+   "x": 0.36,
+   "caption": "I'd like to check the answers first.",
+   "props": [
+    {
+     "type": "checklist",
+     "items": [
+      "READ THE CODE",
+      "RUN THE TESTS",
+      "THEN ANSWER"
+     ],
+     "x": 0.7,
+     "y": 0.235,
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "audio": "production/week-2/teaser/audio/teaser-L7-gemini.mp3",
+   "shot": "wide",
+   "caption": "Round one, tomorrow. Pick your fighter.",
+   "props": [
+    {
+     "type": "scoreboard",
+     "y": 0.245,
+     "at": -0.3,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "ROUND 1 · TOMORROW",
+     "size": "S",
+     "fill": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.5,
+     "y": 0.335,
+     "rot": -2,
+     "at_word": 0
+    }
+   ]
+  }
+ ]
+}
