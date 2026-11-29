@@ -13,7 +13,7 @@ Source of truth for the designs: ElevenLabs flow `dbpZ9LLhfBGuGvOCm56y` (https:/
 ## Roster
 | Character | Stands for | Look | Personality (how they talk) | Voice ID |
 |---|---|---|---|---|
-| **GPT** | ChatGPT | Young man, messy teal-green hair, big grin, thumbs up. Teal and white hoodie with an abstract hexagon-knot pattern (not a logo), black joggers, white and teal sneakers. | Overeager and over-confident. Says "Absolutely!" before he has checked anything. Fast, loud, likeable. Funny because he is sure even when wrong. | TBD: creator picking from the library shortlist below |
+| **GPT** | ChatGPT | Young man, messy teal-green hair, big grin, thumbs up. Teal and white hoodie with an abstract hexagon-knot pattern (not a logo), black joggers, white and teal sneakers. | Overeager and over-confident. Says "Absolutely!" before he has checked anything. Fast, loud, likeable. Funny because he is sure even when wrong. | TBD: custom clone from the creator (recording guide: `brand/voice-clone.md`) |
 | **GEMINI** | Gemini | Young woman, long blue-to-purple gradient hair, star hair clip, round glasses. Blue and violet jacket with a twin-star motif, black outfit, purple boots. Holds a glowing tablet with search results. | Sharp know-it-all. Smug smirk, quick sarcastic one-liners, always "checked the latest info". Funny because she roasts the others. | TBD: library shortlist below |
 | **CLAUDE** | Claude | Young man, neat terracotta-orange hair, round glasses, soft thoughtful face, one finger raised. Cream cable-knit sweater with orange trim, beige trousers. Holds a notebook full of notes. | Calm, polite, careful. Starts with a disclaimer or "Before I answer…". Funny because he apologises and over-explains while the others rush. | `pm90bpkUxKb7610rgiaR` (the creator's own voice clone, decided 2026-11-29) |
 | Narrator / host | The channel (Ayush) | Off-screen voice, or a small on-screen title card. Not drawn yet. | Sets up the task, reveals the answer key and scores. | `pm90bpkUxKb7610rgiaR` |
@@ -21,7 +21,9 @@ Source of truth for the designs: ElevenLabs flow `dbpZ9LLhfBGuGvOCm56y` (https:/
 Voice plan:
 - **CLAUDE = the creator's voice** (`pm90bpkUxKb7610rgiaR`). The creator, 2026-11-29: "claude ki voice meri wali hai chat gpt ki voice upload krni hai".
 - Narrator: the same voice for now. Because CLAUDE now uses it too, the narrator should be clearly separated (title cards, or a different delivery). Open question for the creator.
-- **GPT and GEMINI**: ElevenLabs Voice Library voices (licensed for use, no cloning of real people or of the real ChatGPT/Gemini app voices). Shortlist checked 2026-11-29 with the ElevenLabs connector, all English, American unless noted:
+- **GPT**: a custom Instant Voice Clone the creator provides (2026-11-29: "mai custom voice dunga for gpt"). Recording guide and script: `brand/voice-clone.md`. The library rows below for GPT are only a backup.
+- **GEMINI** (the female character): decided later. Options: library voices below, or the default voices already in the account (Jessica, Playful & Bright / Laura, Enthusiast & Quirky).
+- Library voices (licensed for use, no cloning of real people or of the real ChatGPT/Gemini app voices). Shortlist checked 2026-11-29 with the ElevenLabs connector, all English, American unless noted:
 
 | For | Voice (library) | voice_id | Why |
 |---|---|---|---|

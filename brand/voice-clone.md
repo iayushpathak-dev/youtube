@@ -55,3 +55,36 @@ Decision: DEC-008 + DEC-013 (b). The creator asked on 2026-11-21: "so lets set u
 - Budget: a 45–60 s Short ≈ 600–750 characters per take, and the connector defaults to 2 takes ≈ 1,500 characters. A week of 7 Shorts ≈ 10,000 of the 40,000 monthly characters.
 - 2026-11-21 · Re-checked the connector's full node list: "voice-creation" = **Voice Design from a text description** (eleven_ttv_v3), not cloning from audio. Voice Changer, Isolator and TTS exist. **There is no Instant Voice Clone tool**, so even if the creator sends the recording to Claude, Claude cannot create the clone through the connector. The creator uploads the sample on elevenlabs.io once (or adds an API key, which was declined earlier).
 - 2026-11-21 · **Clone created** by the creator (voice_id `pm90bpkUxKb7610rgiaR`). First use: SWAI-S001 voiceover, model eleven_v4, 2 takes (591 credits each; 40.6 s and 41.2 s). Audio check (ffmpeg): no clipping (peak −1.6/−1.2 dBFS), no silences > 0.7 s, LRA 3.0/3.7. Final mix normalised to ≈ −16 LUFS. Network: `elevenlabsusercontent.com` added to the environment's allowed hosts (approved 2026-11-21) to download generations.
+
+---
+
+# Character voice: GPT (custom clone, 2026-11-29)
+The creator, 2026-11-29: "mai custom voice dunga for gpt". GEMINI's voice is decided later. CLAUDE uses the creator's clone above.
+
+## Rules (same as above, plus the copyright checklist in `brand/characters.md`)
+- The voice must be the creator's own or a person who has agreed to have their voice cloned for this channel. Never a celebrity, a YouTuber, or the real ChatGPT app voice.
+- In ElevenLabs: Voices → Create voice → Instant Voice Clone → name `GPT` → the rights checkbox is ticked by the creator.
+- Record the voice_id in `brand/characters.md` (GPT row) as soon as it exists.
+
+## How to record (for whoever voices GPT)
+- 1.5 to 3 minutes total, one file. Quiet room, no fan/AC, phone 20 to 30 cm from the mouth, same distance throughout.
+- **Act the character the whole time.** The clone copies the energy of the sample. GPT is young, fast, loud, over-confident and happy. Smile while talking. A bit faster than normal speech.
+- Keep it clean: no music, no effects, no filters, no other voices. Export the original file (m4a/wav/mp3).
+- If someone else records it, they should be a different-sounding voice from the creator (CLAUDE already uses the creator's voice), so viewers can tell the characters apart.
+
+### GPT sample script (≈2 minutes, read with a big grin)
+> Hi! I'm GPT! And yes, I already know the answer. I don't know the question yet, but trust me, I know the answer.
+>
+> Okay, okay, let's go! Today's task is easy. Super easy. Fix a bug? Done. Build a website? Done. Write a song about a broken timer? Already done, twice!
+>
+> Absolutely! I love this. Give me the hardest problem you've got. Spreadsheets, code, emails, recipes, I do everything. Fast. Really fast. Like, faster than you can finish this sentence.
+>
+> Wait. Wait, wait, wait. What do you mean it's wrong? It can't be wrong. I was so sure! ...Oh. Oh no. Okay, fine, small mistake. Tiny. Nobody saw that, right?
+>
+> Gemini says I'm too confident. Claude says I should double-check. Double-check? Ha! Checking is for people who aren't me.
+>
+> Alright, here's a bonus tip nobody asked for! When your code doesn't work, turn it off and on again. When it still doesn't work, blame the internet. Works every time. Probably.
+>
+> Let's do this! Round one! Three, two, one, go! Yes! Yes! I'm winning! ...Am I winning? Someone tell me I'm winning!
+>
+> Thanks for watching! Smash that subscribe button, and remember: I'm always right. Except when I'm not. Which is never. Mostly.
