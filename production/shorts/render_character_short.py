@@ -357,6 +357,49 @@ def blinking(who, tt):
     ph = (tt + {'gpt': 0.4, 'gemini': 1.3, 'claude': 2.0}[who]) % period
     return ph < 0.11
 
+def screenshot_card(p):
+    im = Image.open(ROOT / p['path']).convert('RGB').crop(tuple(p['crop']))
+    w = p.get('w', 960); h = int(im.height * w / im.width)
+    im = im.resize((w, h), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.2, 60, 2))
+    b, m = 12, 30
+    out = Image.new('RGBA', (w + 2 * (b + m), h + 2 * (b + m) + 14), (0, 0, 0, 0))
+    sh = Image.new('RGBA', out.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((m, m + 14, m + w + 2 * b, m + h + 2 * b + 14), 28, fill=(20, 18, 30, 70))
+    out.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
+    d = ImageDraw.Draw(out)
+    d.rounded_rectangle((m, m, m + w + 2 * b, m + h + 2 * b), 28, fill=(255, 255, 255))
+    mask = Image.new('L', (w, h), 0); ImageDraw.Draw(mask).rounded_rectangle((0, 0, w, h), 18, fill=255)
+    out.paste(im, (m + b, m + b), mask)
+    if p.get('label'):
+        tag = sticker_img(p['label'], CAST[p.get('label_who', 'narrator')]['color'], size=30, pad=(18, 6), border=5)
+        out.alpha_composite(tag, (m + 10, 0)) if tag.width < out.width else None
+    return out
+
+def terminal_card(lines, red=''):
+    f = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf', 46)
+    fb = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf', 150)
+    w, pad = 900, 40
+    hs = [62 if not l.startswith('!') else 170 for l in lines]
+    h = sum(hs) + pad * 2 + 50
+    m = 30
+    out = Image.new('RGBA', (w + 2 * m, h + 2 * m + 14), (0, 0, 0, 0))
+    sh = Image.new('RGBA', out.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((m, m + 14, m + w, m + h + 14), 30, fill=(20, 18, 30, 80))
+    out.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
+    d = ImageDraw.Draw(out)
+    d.rounded_rectangle((m - 9, m - 9, m + w + 9, m + h + 9), 38, fill=(255, 255, 255))
+    d.rounded_rectangle((m, m, m + w, m + h), 30, fill=(22, 24, 32))
+    for i, c in enumerate([(255, 95, 86), (255, 189, 46), (39, 201, 63)]):
+        d.ellipse((m + 30 + i * 34, m + 22, m + 52 + i * 34, m + 44), fill=c)
+    y = m + pad + 30
+    for l, hh in zip(lines, hs):
+        if l.startswith('!'):
+            d.text((m + pad, y), l[1:], font=fb, fill=(255, 84, 96))
+        else:
+            d.text((m + pad, y), l, font=f, fill=(140, 230, 160) if l.startswith('$') else (230, 232, 240))
+        y += hh
+    return out
+
 def stats_img(stats, who, p):
     f = font(FONT_TEXT, 34, 700); col = CAST[who]['color']
     rows = len(stats); w, rh = 460, 70; h = rows * rh + 40
@@ -448,7 +491,7 @@ def main():
         show = ln.get('show', who)
         mouth = ln['_mouth'][min(max(fi, 0), len(ln['_mouth']) - 1)] if 0 <= lt <= ln['dur'] else 'rest'
         if ln['shot'] in ('solo', 'intro'):
-            hgt = 1700 if ln['shot'] == 'solo' else 2500
+            hgt = ln.get('h', 1700 if ln['shot'] == 'solo' else 2500)
             spr = A.char_sprite(show, hgt, mouth if show == who else 'rest', blinking(show, tt))
             if show != who: env = 0.0
             push = 1.0 + 0.035 * ease_io(lt / max(ln['dur'], 0.1))
@@ -464,7 +507,7 @@ def main():
                 slide = 0 if ln.get('cont') else (1 - ease_io(lt / 0.35)) * 160 * (1 if ln.get('x', 0.5) < 0.5 else -1)
                 blit(frame, spr, x - slide, 2560 - 20 * env, scale=push, sx=sx, sy=sy, rot=sway, anchor=(0.5, 0.94))
             else:
-                blit(frame, spr, x, 1900 - 26 * env, scale=push, sx=sx, sy=sy, rot=sway, anchor=(0.5, 0.94))
+                blit(frame, spr, x, ln.get('foot', 1900) - 26 * env, scale=push, sx=sx, sy=sy, rot=sway, anchor=(0.5, 0.94))
         else:  # wide: all three
             order = [('gemini', 0.5, 0), ('gpt', 0.215, -3), ('claude', 0.785, 3)]   # GEMINI behind, so her tablet never covers a face
             for k2, (wk, fx, rot) in enumerate(order):
@@ -486,7 +529,7 @@ def main():
                 continue
             k = ease_out_back(pt / 0.32)
             if p['type'] == 'sticker':
-                img = A.get(('st', p['text'], p.get('color', 'speaker'), who), lambda: to_rgba(sticker_img(
+                img = A.get(('st', p['text'], tuple(p.get('fill', ())), tuple(p.get('fg', ())), p.get('size', 'L'), p.get('icon'), who), lambda: to_rgba(sticker_img(
                     p['text'], tuple(p['fill']) if 'fill' in p else col, fg=tuple(p.get('fg', (255, 255, 255))),
                     size=STICKER_L if p.get('size', 'L') == 'L' else STICKER_S, icon=p.get('icon'))))
                 wob = 1.5 * math.sin(tt * 3 + p['_t'])
@@ -505,8 +548,15 @@ def main():
                     img = A.get(('chk', txt, who), lambda: to_rgba(sticker_img(txt, (255, 255, 255), fg=INK, size=STICKER_S, icon='check', radius=22)))
                     blit(frame, img, W * p['x'], H * p['y'] + n * 120, scale=kk, rot=(-2, 2, -1)[n % 3], anchor=(0.5, 0.5))
             elif p['type'] == 'scoreboard':
-                img = A.get('score', lambda: to_rgba(scoreboard_img()))
+                vals = tuple(p.get('values', [0, 0, 0]))
+                img = A.get(('score', vals), lambda: to_rgba(scoreboard_img(vals)))
                 blit(frame, img, W / 2, H * p['y'], scale=k)
+            elif p['type'] == 'screenshot':
+                img = A.get(('shot', p['path'], tuple(p['crop']), p.get('w', 960)), lambda: to_rgba(screenshot_card(p)))
+                blit(frame, img, W * p['x'], H * p['y'], scale=k, rot=p.get('rot', 0))
+            elif p['type'] == 'terminal':
+                img = A.get(('term', tuple(p['lines'])), lambda: to_rgba(terminal_card(p['lines'], p.get('red', ''))))
+                blit(frame, img, W * p['x'], H * p['y'], scale=k * p.get('scale', 1.0), rot=p.get('rot', 0))
             elif p['type'] == 'intro':
                 c2 = CAST[p['char']]
                 pl = A.get(('pl', p['player']), lambda: to_rgba(sticker_img(f"PLAYER {p['player']}", INK, size=STICKER_S - 4, pad=(24, 10), border=6)))
@@ -536,7 +586,7 @@ def main():
             spk = A.get(('spk', who), lambda: to_rgba(sticker_img(CAST[who]['name'], CAST[who]['color'], size=30, pad=(18, 6), border=5)))
             blit(frame, spk, ln.get('cap_x', 468) - 300, ln.get('cap_y', 1420) - cimg.shape[0] / 2 + 34, rot=-3)
 
-    def scoreboard_img():
+    def scoreboard_img(vals=(0, 0, 0)):
         f = font(FONT_DISPLAY, 64, 800); f2 = font(FONT_TEXT, 30, 700)
         img = Image.new('RGBA', (900, 250), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
         sh = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((40, 52, 860, 222), 40, fill=(20, 18, 30, 70))
@@ -546,7 +596,7 @@ def main():
         for n, k in enumerate(['gpt', 'gemini', 'claude']):
             cx = 40 + 820 * (n + 0.5) / 3
             d.text((cx, 96), CAST[k]['name'], font=f2, fill=CAST[k]['color'], anchor='mm')
-            d.text((cx, 152), '0', font=f, fill=(255, 255, 255), anchor='mm')
+            d.text((cx, 152), str(vals[n]), font=f, fill=(255, 255, 255), anchor='mm')
         return img
 
     frame = np.zeros((H, W, 3), np.float32); prev = np.zeros_like(frame)
