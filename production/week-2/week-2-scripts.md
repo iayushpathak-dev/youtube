@@ -51,6 +51,28 @@ Audio: comedic whoosh on cuts, light crowd "ooh".
 Pinned comment: Who won the roast? Write the next roast line and I'll make them say it 👇
 
 ---------------------------------------------------------------------
+### CHARACTER TEASER SHORT (25s, today 29 Nov) | Title: I hid 5 traps in my code. Which AI falls first?
+---------------------------------------------------------------------
+(Replaces the logo version of the Sun 29 Nov teaser below: no logos, characters only. Doubles as the cast intro.)
+[0:00 | GEMINI close-up, tablet shows "-₹1000" in red]
+GEMINI: [sarcastic] This code charges a customer minus one thousand rupees.
+[0:04 | GPT wide anime eyes, hands up]
+GPT: Not my fault! ...Probably.
+[0:07 | CLAUDE calm, one finger raised]
+CLAUDE: Before we blame anyone, there are five traps hidden this week.
+[0:12 | GEMINI pushes glasses up]
+GEMINI: Five coding tasks. Same prompt. No re-runs.
+[0:16 | GPT grin, thumbs up]
+GPT: Easy! I'll win all five. Absolutely!
+[0:19 | CLAUDE polite smile]
+CLAUDE: I'd like to check the answers first.
+[0:21 | wide shot, all three, scoreboard 0 | 0 | 0]
+GEMINI: Round one, tomorrow. Pick your fighter.
+Captions: 2–4 words, burned in. Music: YouTube Audio Library only. Mark "altered or synthetic content" on upload.
+Pinned comment: Pick your fighter: GPT, GEMINI or CLAUDE? 👇
+Description: Three AI characters, five real coding tasks, same prompt, no re-runs. Round 1 tomorrow. Independent comparison. Not affiliated with or endorsed by OpenAI, Google or Anthropic. #ai #coding #chatgpt #claude #gemini
+
+---------------------------------------------------------------------
 ### R1 character lines (result known: 3-way tie, 10/10/10, `scores.md`)
 ---------------------------------------------------------------------
 [0:06 | GPT, screen shows setCount(prev => prev + 1)]
