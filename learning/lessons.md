@@ -43,3 +43,11 @@ Append-only. A lesson needs evidence (data, link or content ID). If a later less
 - Evidence: Banner v3 looked fine at full size, but the 1546×423 safe-area crop showed the logo circle touching the left edge.
 - Lesson: Always check banners at the safe-area crop (the phone view), not just at full size. Centre content with margin inside 1546×423.
 - Applies to: `brand/assets/src/banner.html`, any future banner.
+
+### LES-008 · 2026-11-27 · content (week-1 Shorts data)
+- Evidence (FACT, Studio 26 Nov + Windsor 7d): task-first opening (R1 "I gave three AIs my messy notes…") 44% stayed to watch; joke opening (R2 "AI links are like gym memberships") 27%; teaser 39%. R2 with low music had the best average % viewed (64–68% vs ~48%). Search brought ~9% of views.
+- Lesson: Open with the task or the broken result, never a joke. Music helps retention once people stay but does not fix a weak hook. Keep AI brand names + the task word in titles.
+
+### LES-009 · 2026-11-29 · production
+- Evidence: Running the R1 prompt in ChatGPT, Claude (incognito) and Gemini on the creator's accounts and testing each fix locally (react-test-renderer, 5 simulated seconds) gave a verified 10/10/10 tie in ~15 minutes, with no screen recording needed.
+- Lesson: Easy planted bugs end in ties. For a showdown, harder or trap tasks (R4/R5 style) make a better story. Paste prompts into ChatGPT/Gemini via a paste event (Enter submits early). Never show the creator's chat sidebar (private chat titles) in a video.

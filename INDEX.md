@@ -40,3 +40,6 @@ One home per type of information. If you are about to create a file that duplica
 | — | Handoff summary prompt (paste into a new session) | `status/handoff-prompt.md` | Refresh after major milestones |
 | — | Tools & integrations inventory | `status/integrations.md` | What works, what's missing, minimum access needed |
 | — | Scripts | `tools/` | `content_index.py`, `render-branding.js` |
+
+- `brand/characters.md`: the channel's animated characters + voices (DEC-024/025). Every video uses them.
+- `production/week-2/`: week-2 coding showdown kit, scripts, planted-bug files, scores, learning log.

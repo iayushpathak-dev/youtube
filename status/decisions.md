@@ -172,3 +172,22 @@ Never delete entries. Mark superseded ones with `SUPERSEDED by DEC-###`.
 ### DEC-022: Topic for SWAI-L002 (Tue 2026-12-08)
 - **Recommendation:** "Build your first useful AI agent, no code (an engineer's honest test)" (OPP-007). Evidence: Jeff Su "AI Agents, Clearly Explained" 5.79M, Metics "Build Your First AI Agent (No Coding)" 877K. It fits the Automate pillar and is the natural next step after the showdown. Alternative: OPP-008 "Learn 80% of Claude Code for non-developers".
 - **Status:** PROPOSED.
+
+### DEC-023: Week 2 = "3 AIs, 1 Coding Task" showdown; edit rules from week-1 data
+- **Date:** 2026-11-25 → 2026-11-27
+- **Description:** Week 2 (teaser Sun 11-29, R1–R5 Mon 11-30 → Fri 12-04, long video Sat 12-05) is a coding showdown with planted, verifiable bugs (`production/week-2/week-2-kit.md`). Edit rules: 1.15x speed, burned-in captions, low music under the voice, frame 1 = the broken result, CTA matches the publish date. Week 1 stays unedited as the baseline.
+- **Approval record:** The creator: "Hume 15% fast chalani hogi video" · "krle jo bhi suitable ho" · "tu khud he choose krle".
+- **Status:** APPROVED → IN PROGRESS.
+
+### DEC-024: Every video from now on uses animated characters (introduce the characters first)
+- **Date:** 2026-11-29
+- **Description:** From now on the channel uploads only animated videos built around the channel's own characters. The characters must be introduced to viewers first (an intro Short) before the rounds. The R1 Short that was rendered without characters (motion graphics only) is **not scheduled**. It sits in Studio as a private draft and will be remade with the characters.
+- **Approval record:** The creator, 2026-11-29: "from now we only updload animation video first we need to introduce our characater that we have … from now everything with animation character got it?"
+- **Open:** The character designs and names were discussed outside this repo and are **not recorded here yet**. They need to be added to `brand/characters.md` before production.
+- **Status:** APPROVED → BLOCKED on the character spec.
+
+### DEC-025: One voice per character
+- **Date:** 2026-11-29
+- **Description:** Each character gets its own ElevenLabs voice. The current narrator voice (pm90bpkUxKb7610rgiaR) stays. The creator is adding 2 more voices. ElevenLabs downloads can't be done from Claude's workspace, so the creator generates/exports the lines Claude writes and attaches the mp3s.
+- **Approval record:** The creator, 2026-11-29: "i provide you 2 more voice so that every character have its own voice for upcoming videos".
+- **Status:** APPROVED → waiting for the voice IDs.

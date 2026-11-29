@@ -17,6 +17,8 @@ Anything not written here is not known to the next session. Read this file in fu
 
 - One YouTube Short every day, 45–60 s, AI-assisted narration.
 - One long-form video every Tuesday. **Faceless; all narration (long + Shorts) in the creator's ElevenLabs voice clone** (DEC-020). Claude produces the videos. The creator screen-records AI-app tests and uploads.
+- **Animated characters only (DEC-024, 2026-11-29, locked).** Every new video (Shorts + long) is an animated video built around the channel's own characters. The characters are introduced to viewers first. Each character has its own ElevenLabs voice (DEC-025). Character spec: `brand/characters.md`. Motion-graphics-only videos without characters are not published any more.
+- **This repo is the production source (2026-11-29, locked).** Every script, render script, asset, schedule and result is created and kept here first. Nothing is produced from chat-only notes or other folders. If something was decided elsewhere, write it here before producing.
 - These can only change with the creator's approval (see §5).
 
 ## 3. Session protocol
