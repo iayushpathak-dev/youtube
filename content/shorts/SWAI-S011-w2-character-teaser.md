@@ -1,0 +1,41 @@
+---
+id: SWAI-S011
+format: short
+topic: "Week 2 teaser: meet the 3 AI characters, 5 coding traps (character format, DEC-024)"
+segments: [DEV, SWE, STU, BEG]
+pillar: "Discover (DEC-010 proposed)"
+objective: reach
+hypothesis: "Opening on the broken result (-₹1000) with a narrator hook keeps more viewers in the first 2 s than a character self-intro (LES-008)."
+title: "This code charges MINUS ₹1000. ChatGPT, Gemini or Claude?"
+hook: "This code charges a customer minus one thousand rupees. Three AIs. Five traps. Who falls first?"
+production_status: PUBLISHED
+approval_status: APPROVED
+publish_date: "2026-11-29"
+video_url: "https://youtube.com/shorts/voaWqqi-bw4"
+experiments: []
+created: 2026-11-29
+updated: 2026-11-29
+---
+
+## Approval
+- 2026-11-29 18:47 IST, creator: "Ok upload kro pain comment daalo then subtitles daalo and please ek baar verify krle hooks and all muje ab reach chaheye jyada".
+
+## Production
+- Spec: `production/week-2/teaser/teaser-29nov-v4.json`. Renderer: `production/shorts/render_character_short.py`. Audio: `production/week-2/teaser/audio/`.
+- Voices: narrator Tyler `GyIXYY876myKNtA1j8NI` (DEC-027 PROPOSED), GEMINI Annika `j08RBkJwvXYv5AZ961JE`, GPT `ac8mWqm1ZDpHX0WWg7Ca`, CLAUDE `pm90bpkUxKb7610rgiaR`.
+- Uploaded file: 1080x1920, 24.95 s, 2-pass ~1.06 Mbps (3.7 MB, browser upload limit), visually checked against the CRF16 master.
+- Drafts v1 (static motion), v2 (GEMINI-only intros), v3 (hook-first) were not published.
+
+## Packaging (as published 2026-11-29 ~18:52 IST)
+- Title: This code charges MINUS ₹1000. ChatGPT, Gemini or Claude?
+- Description: task summary, "Pick your fighter" question, disclaimer (independent comparison, not affiliated; original characters; AI voices), #chatgpt #gemini #claude #coding #ai #shorts.
+- Not made for kids. AI use / altered content: **Yes**. Language English. Subtitles: English SRT uploaded (published).
+- Related video: SWAI-L001 "I made ChatGPT, Claude and Gemini compete in 5 real tasks".
+- Pinned comment: "Pick your fighter: GPT, GEMINI or CLAUDE? Who falls for the minus ₹1000 trap first? Round 1 drops tomorrow." (pinned by @aimadeusable)
+- Visibility: Public. Copyright check was still running at publish time (music/SFX are synthesized in our script).
+
+## Performance
+- _Pull after 24 h: Studio "viewed vs swiped away", avg % viewed, views, subs (Windsor + creator screenshot)._
+
+## Lessons learned
+- _After data._
