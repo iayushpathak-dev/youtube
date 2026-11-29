@@ -51,3 +51,26 @@ Append-only. A lesson needs evidence (data, link or content ID). If a later less
 ### LES-009 · 2026-11-29 · production
 - Evidence: Running the R1 prompt in ChatGPT, Claude (incognito) and Gemini on the creator's accounts and testing each fix locally (react-test-renderer, 5 simulated seconds) gave a verified 10/10/10 tie in ~15 minutes, with no screen recording needed.
 - Lesson: Easy planted bugs end in ties. For a showdown, harder or trap tasks (R4/R5 style) make a better story. Paste prompts into ChatGPT/Gemini via a paste event (Enter submits early). Never show the creator's chat sidebar (private chat titles) in a video.
+
+### LES-010 · 2026-11-29 · content (creator feedback on character draft 1)
+- Evidence: Creator on teaser draft 1 (still images with zoom/bounce): "mazza nhi aara ... yeh toh bas image ko motion karwa diya ... bahut basic". Draft 2 with lip-sync mouths, blinks and PLAYER intro cards: "theek hai for start".
+- Lesson: Characters must visibly talk (mouth + blink at minimum) and have a moment of their own (intro card, reaction). Moving a still image is not "animation" for this channel.
+- Applies to: `production/shorts/render_character_short.py`, every character Short.
+
+### LES-011 · 2026-11-29 · content (creator feedback)
+- Evidence: Creator: "gemini he bol rahi hai hume ek voice or chaheye character nhi bolega character apne time peh he bolega".
+- Lesson: A separate narrator/host voice does hooks, intros, scores and CTA. A character only speaks its own lines, in its own turn. Never let one character narrate for the others.
+- Applies to: all scripts (DEC-027).
+
+### LES-012 · 2026-11-29 · hook (HYPOTHESIS until 24 h data)
+- Evidence (FACT, Studio, 42 min after publish): SWAI-S011 got 79 views (60 from Shorts feed) but only 24.6% stayed to watch. Its opening was a 4-line caption and a 6.8 s narrator sentence over a static wide shot.
+- Lesson (to confirm): first 1.5 s = one big visual + max 1–2 caption lines + motion from frame 1. Long opening sentences lose the swipe test even when distribution is good.
+- Applies to: every Short's first scene. Recheck SWAI-S011 at 24 h.
+
+### LES-013 · 2026-11-29 · community
+- Evidence: Creator asked to add the commenter's handle: "@krke nane bhi likh na uska".
+- Lesson: Every comment reply starts with @handle and is written in plain casual words. Show the reply text to the creator before posting unless they already gave the words.
+
+### LES-014 · 2026-11-29 · tools
+- Evidence: (1) ElevenLabs tier changed starter→payg mid-session; instant clones (GPT, CLAUDE voices) then failed with "not available on your current plan", library voices kept working. (2) Chrome file_upload limit 3.8 MB per call; Drive connector ~3.1 MB per file. A 25 s Short at 2-pass ~1.06 Mbps = 3.7 MB with no visible loss vs CRF16.
+- Lesson: Check `account_get_usage` before a voice batch. For browser uploads, encode the upload copy to ≤3.7 MB (2-pass); keep the CRF16 master in `out/`. Drive backups of videos need the creator to upload or a smaller file.
