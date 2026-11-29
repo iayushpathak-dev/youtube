@@ -4,12 +4,17 @@
 
 **Last updated:** 2026-11-21 · **Phase:** 2, **Launch week production**: The AI Showdown (DEC-019). Long-form SWAI-L001 (~8–9 min, game show, jokes) on Tue 2026-11-24 19:30 IST + 7 Shorts cut from it (S001 Sun 11-22 → S010 Sat 11-28). Scripted, awaiting the creator's review + recording (test **Sunday**).
 
+## Update 2026-11-29 evening
+- **Characters recorded** (DEC-024): GPT, GEMINI, CLAUDE + narrator, from the creator's ElevenLabs flow `dbpZ9LLhfBGuGvOCm56y`. Spec, prompts and prompt rules: `brand/characters.md`.
+- **Week 2 character scripts**: Character intro Short, Roast Battle Short, R1 character lines (`production/week-2/week-2-scripts.md`, top section).
+- Next: creator adds `brand/assets/characters/cast-sheet-v1.png` (download from the flow) and the 2 character voice IDs. Approve DEC-026 (intro first, week shifts a day).
+
 ## Update 2026-11-29 (this supersedes older "pending" items below where they conflict)
 - Week 1 published (teaser 11-23, R1–R5 11-24..11-27, long video premiered Sat 11-28). Week-1 data and learnings: `learning/lessons.md` LES-008, `production/week-2/learning-log.md`.
 - Week 2 kit, scripts, planted-bug files, recording brief: `production/week-2/`. R1 test run done 11-29 (10/10/10 tie, `production/week-2/scores.md`).
 - **New rule DEC-024: animated character videos only, characters introduced first.** R1 motion-graphics Short uploaded as a **private draft only (not scheduled)**, to be remade with characters.
 - DEC-025: one voice per character; waiting for 2 more ElevenLabs voice IDs.
-- **Blockers:** character spec (names, look, personality) not in the repo yet; voice IDs; Chrome extension disconnects often (Studio tasks), Windsor data lags 1–2 days.
+- **Blockers:** ~~character spec~~ (recorded, see evening update); cast sheet PNG; voice IDs; Chrome extension disconnects often (Studio tasks), Windsor data lags 1–2 days.
 - Pending on the channel (needs Chrome): pin R3 + final-scores comments, link Shorts to long video, fix R5 pinned comment time.
 
 ## Channel state (FACT, Windsor.ai, 2026-11-21)

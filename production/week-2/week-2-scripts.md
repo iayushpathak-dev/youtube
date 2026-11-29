@@ -7,6 +7,63 @@ ENGAGEMENT (new): every Round Short has a "PAUSE & GUESS" beat right before the 
 Reply to every comment in the first hour.
 
 =====================================================================
+## CHARACTER VERSION (DEC-024, added 2026-11-29). This section wins where it conflicts with the scripts below.
+=====================================================================
+Cast: GPT, GEMINI, CLAUDE (looks, personalities, prompts: `brand/characters.md`). Narrator = the channel voice `pm90bpkUxKb7610rgiaR`.
+How the round scripts below change:
+- Every [AI 1/2/3] beat is acted by that AI's character on the anime stage, voiced with the character's own ElevenLabs voice. The real screen recording of the AI's answer shows on the glowing screen/tablet next to them, so the result is still visible in frame 1.
+- The narrator only sets up the task, says "PAUSE & GUESS", reveals the answer key and the scores.
+- Each character reacts in their personality: GPT over-confident ("Absolutely!"), GEMINI smug one-liners, CLAUDE polite disclaimers.
+- Video: cast sheet (`brand/assets/characters/cast-sheet-v1.png`, flow node "Cast sheet v1") as the start frame of every generation. Captions, 1.15x pacing and the rules at the top of this file stay.
+- Order: the Character intro Short goes out FIRST, before Round 1 (DEC-024). Moving the teaser/rounds back a day is a schedule change: PROPOSED until the creator OKs it.
+
+---------------------------------------------------------------------
+### CHARACTER INTRO SHORT (~30s, first upload) | Title: Meet the 3 AIs that will fight every week on this channel
+---------------------------------------------------------------------
+[0:00 | all three on the ROAST BATTLE stage, GPT thumbs up, GEMINI tablet glowing, CLAUDE finger raised]
+NARRATOR: Three AIs. One stage. Every week they fight over a real task.
+[0:03 | GPT close-up, grin, thumbs up]
+GPT: Hi! I'm GPT. I already know the answer. I haven't heard the question yet, but I know it.
+[0:08 | GEMINI close-up, pushes glasses up, tablet glows]
+GEMINI: I'm GEMINI. I checked the internet before he finished his sentence.
+[0:12 | CLAUDE close-up, calm, finger raised]
+CLAUDE: Hello, I'm CLAUDE. Before we begin, I'd like to say I might be wrong. Politely.
+[0:17 | GPT and GEMINI both groan, CLAUDE smiles]
+[0:18 | wide shot, scoreboard appears: GPT 0 | CLAUDE 0 | GEMINI 0]
+NARRATOR: Same task. Same prompt. No re-runs. I know every answer, so nobody gets to bluff.
+[0:24 | GEMINI points at GPT, GPT points at himself confused]
+NARRATOR: Round one is tomorrow: a timer that's stuck at one forever. Who fixes it? Comment your pick.
+Pinned comment: Pick your fighter: GPT, GEMINI or CLAUDE? 👇
+Description: Meet the cast of AI Made Usable. Every week GPT, GEMINI and CLAUDE get the same real task. Round 1 tomorrow. #chatgpt #claude #gemini #ai
+
+---------------------------------------------------------------------
+### ROAST BATTLE SHORT (~10s loop, from the flow) | Title: I asked 3 AIs to roast each other
+---------------------------------------------------------------------
+(Rendered once in Kling 3 Pro, generation `xf1QWwIDoRdLgwdmSZTC`. Final version re-voiced with the character voices.)
+[0:00-0:04 | GEMINI medium close-up, smug, adjusts glasses]
+GEMINI: GPT, you're so confident, you'd give wrong directions to Google Maps.
+[0:04-0:07 | GPT wide shocked anime eyes, then grin + thumbs up]
+GPT: Absolutely! ...wait, that was an insult?
+[0:07-0:10 | CLAUDE calm, raises one finger]
+CLAUDE: Before you roast me, I want to acknowledge everyone's feelings.
+[GPT and GEMINI groan off-screen. CLAUDE settles back. Cut back to frame 1 for the loop.]
+Audio: comedic whoosh on cuts, light crowd "ooh".
+Pinned comment: Who won the roast? Write the next roast line and I'll make them say it 👇
+
+---------------------------------------------------------------------
+### R1 character lines (result known: 3-way tie, 10/10/10, `scores.md`)
+---------------------------------------------------------------------
+[0:06 | GPT, screen shows setCount(prev => prev + 1)]
+GPT: Fixed it! And here's a free interview tip nobody asked for. Absolutely!
+[0:12 | CLAUDE, screen shows setCount(c => c + 1)]
+CLAUDE: I fixed it too. I'd also like to explain why, if that's alright.
+[0:18 | GEMINI, screen shows setCount(prev => prev + 1), shortest answer]
+GEMINI: Same fix. Fewer words. You're welcome.
+[0:24 | NARRATOR, scoreboard 10 | 10 | 10]
+NARRATOR: A three-way tie. The timer only remembered zero. Zero plus one is one, forever.
+R2 to R5: write the character lines after each recording, from `scores.md`, in the same style (one line per character, max ~6 words of reaction after the result).
+
+=====================================================================
 ## Sun 29 Nov — TEASER (~35s)  | Title: I hid 5 traps in my code. Let's see which AI falls for them.
 =====================================================================
 [0:00 | screen: price showing "−₹1000"]

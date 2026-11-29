@@ -184,10 +184,16 @@ Never delete entries. Mark superseded ones with `SUPERSEDED by DEC-###`.
 - **Description:** From now on the channel uploads only animated videos built around the channel's own characters. The characters must be introduced to viewers first (an intro Short) before the rounds. The R1 Short that was rendered without characters (motion graphics only) is **not scheduled**. It sits in Studio as a private draft and will be remade with the characters.
 - **Approval record:** The creator, 2026-11-29: "from now we only updload animation video first we need to introduce our characater that we have … from now everything with animation character got it?"
 - **Open:** The character designs and names were discussed outside this repo and are **not recorded here yet**. They need to be added to `brand/characters.md` before production.
-- **Status:** APPROVED → BLOCKED on the character spec.
+- **Update 2026-11-29:** The creator shared the ElevenLabs flow `dbpZ9LLhfBGuGvOCm56y` ("these are charactrer please store in a github and all those are saved in a week 2 script"). Roster recorded in `brand/characters.md`: GPT, GEMINI, CLAUDE (+ narrator). Character intro, Roast Battle and R1 character lines added to `production/week-2/week-2-scripts.md`. Cast sheet PNG still to be added to `brand/assets/characters/` (ElevenLabs downloads are blocked from Claude's workspace).
+- **Status:** APPROVED → spec recorded. Remaining blockers: cast sheet file, character voice IDs (DEC-025).
 
 ### DEC-025: One voice per character
 - **Date:** 2026-11-29
 - **Description:** Each character gets its own ElevenLabs voice. The current narrator voice (pm90bpkUxKb7610rgiaR) stays. The creator is adding 2 more voices. ElevenLabs downloads can't be done from Claude's workspace, so the creator generates/exports the lines Claude writes and attaches the mp3s.
 - **Approval record:** The creator, 2026-11-29: "i provide you 2 more voice so that every character have its own voice for upcoming videos".
 - **Status:** APPROVED → waiting for the voice IDs.
+
+### DEC-026: Character intro goes out before Round 1 (week 2 shifts by one day)
+- **Date:** 2026-11-29
+- **Description:** DEC-024 says the characters are introduced first. Claude proposes publishing the Character intro Short first (next 18:30 IST slot), then R1 the day after, and moving the rest of week 2 back by one day. The Roast Battle Short can take a 13:30 Visual Battle slot.
+- **Status:** PROPOSED. Changing the publishing schedule needs the creator's approval.
