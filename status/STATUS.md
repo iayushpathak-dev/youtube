@@ -15,7 +15,7 @@
 - Week 2 kit, scripts, planted-bug files, recording brief: `production/week-2/`. R1 test run done 11-29 (10/10/10 tie, `production/week-2/scores.md`).
 - **New rule DEC-024: animated character videos only, characters introduced first.** R1 motion-graphics Short uploaded as a **private draft only (not scheduled)**, to be remade with characters.
 - DEC-025: one voice per character; waiting for 2 more ElevenLabs voice IDs.
-- **Blockers:** ~~character spec~~ (recorded, see evening update); cast sheet PNG; voice IDs; Chrome extension disconnects often (Studio tasks), Windsor data lags 1–2 days.
+- **Blockers:** ~~character spec~~ (recorded); ~~cast sheet PNG~~ (added 29 Nov); ~~voice IDs~~ (set); Chrome extension disconnects often (Studio tasks), Windsor data lags 1–2 days.
 - Pending on the channel (needs Chrome): pin R3 + final-scores comments, link Shorts to long video, fix R5 pinned comment time.
 
 ## Channel state (FACT, Windsor.ai, 2026-11-21)
@@ -76,7 +76,7 @@ The working branch is `claude/adoring-pasteur-aywagg`. The repo's default branch
 - FACT: 7 teaser voice lines generated in ElevenLabs flow dbpZ9LLhfBGuGvOCm56y (eleven_v4, 2 takes each, ~776 credits). Take 1 of each pinned as audio nodes "Teaser L1..L7" (total 26.4s).
 - FACT: ElevenLabs plan = Starter, ~9.8k of 40k credits left (account_get_usage, 2026-11-29). Seedance 2.5 lip-sync shot estimate: 6s 720p = 16,806 credits, 6s 480p = 7,814 credits. A full 7-shot animated teaser does not fit the plan.
 - Video nodes "Teaser S1 GEMINI -1000" (720p) and "(cheap test)" (480p) are wired (cast sheet as reference image + L1 audio), NOT run.
-- BLOCKER: creator decides: upgrade ElevenLabs (paid, needs approval) or use still + motion render. Creator must export the 7 MP3s + cast sheet PNG (downloads blocked from the workspace).
+- ~~BLOCKER~~ resolved 17:40–17:50 IST: no upgrade (creator), still + motion render; files downloaded and stored (see below).
 - 2026-11-29 17:40 IST, creator: "nhi abhi nhi upgrade krna bro chala lega tu 9.8k se is week". No ElevenLabs upgrade. Week 2 budget plan: ElevenLabs for voice only, 1 take per line, no video generations; video = local still + motion render. Estimate: Shorts lines ~1.5k credits, long video narration ~5.5k (≈1 credit/char/take, observed today), ~2.5k buffer. Credits reset ~22 Dec.
 - 2026-11-29 17:50 IST: cast sheet + 7 teaser MP3s downloaded (Chrome, creator's ElevenLabs account) and staged. Cast sheet and 3 transparent cutouts committed to `brand/assets/characters/` (GPT hoodie logo-like emblem replaced with a lightning bolt). Backup in Drive: Week 2 - Coding Showdown → `3 - Characters (cast sheet + cutouts)` and `4 - Teaser 29 Nov (character voices)` (MP3s live in Drive, not git). ElevenLabs balance after voices: 8,855 credits.
 - Next: render the 25s teaser with `render_short.py` (character mode), show the creator, then upload only after approval.
