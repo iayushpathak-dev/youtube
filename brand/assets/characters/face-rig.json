@@ -1,0 +1,6 @@
+{
+ "_note": "Mouth and eye positions in the *@4x.png files, used by production/shorts/render_character_short.py for lip-sync and blinks. m = mouth centre, w = mouth width, slant = mouth angle, eyes = eye centres, erx/ery = eye radius.",
+ "gemini": {"m": [574, 283], "w": 52, "slant": -17, "eyes": [[531, 218], [628, 198]], "erx": 24, "ery": 17},
+ "claude": {"m": [434, 292], "w": 58, "slant": 12, "eyes": [[396, 220], [484, 226]], "erx": 24, "ery": 17},
+ "gpt":    {"m": [507, 297], "w": 88, "slant": -8, "eyes": [[447, 216], [536, 203]], "erx": 21, "ery": 15}
+}

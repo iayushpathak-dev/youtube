@@ -26,6 +26,7 @@ CAST = {
     'gemini': {'name': 'GEMINI', 'color': (92, 72, 220),  'dark': (52, 38, 140)},
     'claude': {'name': 'CLAUDE', 'color': (214, 108, 60), 'dark': (140, 62, 30)},
 }
+RIG = {k: v for k, v in json.load(open(ROOT / 'brand/assets/characters/face-rig.json')).items() if not k.startswith('_')}
 CAPTION_PX = 66          # the one caption size used everywhere
 STICKER_L, STICKER_S = 84, 44   # the two sticker text sizes
 
@@ -222,10 +223,45 @@ class Assets:
             self.char[k] = Image.open(p).convert('RGBA')
         self.cache = {}
 
-    def char_sprite(self, who, height):
-        key = ('c', who, height)
+    def face_variant(self, who, mouth, blink):
+        """Lip-sync / blink frame drawn on the 4x art (vector mouth shapes, original)."""
+        key = ('v', who, mouth, blink)
+        if key in self.cache: return self.cache[key]
+        im = self.char[who].copy()
+        if im.width < 600 or (mouth == 'rest' and not blink):
+            self.cache[key] = im; return im
+        c = RIG[who]; mx, my = c['m']; w = c['w']
+        arr = np.array(im.convert('RGB')).astype(int)
+        sx_, sy_ = mx - int(w * 0.2), my + int(w * 0.45)
+        skin = tuple(int(v) for v in np.median(arr[sy_ - 6:sy_ + 6, sx_ - 6:sx_ + 6].reshape(-1, 3), 0))
+        if mouth != 'rest':
+            pm = Image.new('L', im.size, 0); ImageDraw.Draw(pm).ellipse((mx - w * 0.66, my - w * 0.36, mx + w * 0.66, my + w * 0.36), fill=255)
+            pm = pm.filter(ImageFilter.GaussianBlur(4))
+            base_a = im.split()[3]
+            im = Image.composite(Image.new('RGBA', im.size, skin + (255,)), im, pm); im.putalpha(base_a)
+            h = w * (0.34 if mouth == 'small' else 0.62); ww = w * (0.62 if mouth == 'small' else 0.78)
+            m2 = Image.new('RGBA', (int(w * 2), int(w * 2)), (0, 0, 0, 0)); d2 = ImageDraw.Draw(m2); cx = cy = w
+            box = (cx - ww / 2, cy - h / 2, cx + ww / 2, cy + h / 2)
+            d2.chord((box[0], box[1] - h * 0.5, box[2], box[3]), 0, 180, fill=(92, 30, 36, 255), outline=(60, 24, 28, 255), width=4)
+            if mouth == 'wide':
+                d2.chord((cx - ww * 0.32, cy + h * 0.05, cx + ww * 0.32, cy + h * 0.62), 180, 360, fill=(214, 96, 98, 255))
+                d2.rectangle((box[0] + ww * 0.14, cy - 2, box[2] - ww * 0.14, cy + h * 0.10), fill=(250, 248, 244, 255))
+            m2 = m2.rotate(-c['slant'] * 0.6, resample=Image.BICUBIC)
+            im.alpha_composite(m2, (int(mx - w), int(my - w)))
+        if blink:
+            base_a = im.split()[3]
+            for ex, ey in c['eyes']:
+                pm = Image.new('L', im.size, 0); ImageDraw.Draw(pm).ellipse((ex - c['erx'], ey - c['ery'], ex + c['erx'], ey + c['ery']), fill=255)
+                pm = pm.filter(ImageFilter.GaussianBlur(2))
+                im = Image.composite(Image.new('RGBA', im.size, skin + (255,)), im, pm)
+                r = c['erx']; ImageDraw.Draw(im).arc((ex - r, ey - r * 0.55, ex + r, ey + r * 0.55), 10, 170, fill=(55, 35, 40, 255), width=5)
+            im.putalpha(base_a)
+        self.cache[key] = im; return im
+
+    def char_sprite(self, who, height, mouth='rest', blink=False):
+        key = ('c', who, height, mouth, blink)
         if key not in self.cache:
-            im = self.char[who]
+            im = self.face_variant(who, mouth, blink)
             w = int(im.width * height / im.height)
             im = im.resize((w, height), Image.LANCZOS)
             self.cache[key] = to_rgba(im)
@@ -303,6 +339,41 @@ def caption_img(words, active, who, max_w=770):
     return img
 
 
+def mouth_track(env):
+    """Envelope -> mouth states with hysteresis (rest/small/wide), min hold 2 frames."""
+    out, cur, hold = [], 'rest', 0
+    for i, e in enumerate(env):
+        want = 'rest' if e < 0.13 else ('small' if e < 0.48 else 'wide')
+        if want == 'wide' and i % 5 == 4: want = 'small'      # syllable variety
+        if want != cur and hold <= 0:
+            cur, hold = want, 2
+        hold -= 1; out.append(cur)
+    return out
+
+def blinking(who, tt):
+    period = {'gpt': 3.1, 'gemini': 3.7, 'claude': 2.9}[who]
+    ph = (tt + {'gpt': 0.4, 'gemini': 1.3, 'claude': 2.0}[who]) % period
+    return ph < 0.11
+
+def stats_img(stats, who, p):
+    f = font(FONT_TEXT, 34, 700); col = CAST[who]['color']
+    rows = len(stats); w, rh = 460, 70; h = rows * rh + 40
+    img = Image.new('RGBA', (w + 60, h + 60), (0, 0, 0, 0))
+    sh = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((30, 42, 30 + w, 42 + h), 30, fill=(20, 18, 30, 60))
+    img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(9)))
+    d = ImageDraw.Draw(img); d.rounded_rectangle((22, 22, 38 + w, 38 + h), 36, fill=(255, 255, 255)); d.rounded_rectangle((30, 30, 30 + w, 30 + h), 30, fill=INK)
+    for i, (lab, val) in enumerate(stats):
+        y = 50 + i * rh
+        d.text((56, y), lab, font=f, fill=(255, 255, 255))
+        bx0, bx1, by = 56, 30 + w - 26, y + 42
+        d.rounded_rectangle((bx0, by, bx1, by + 14), 7, fill=(70, 72, 84))
+        q = min(max(p * 1.6 - i * 0.25, 0), 1)
+        frac = (val / 10 if isinstance(val, (int, float)) else (0.5 + 0.45 * math.sin(p * 40))) * q
+        if frac > 0.02: d.rounded_rectangle((bx0, by, bx0 + (bx1 - bx0) * min(frac, 1.0), by + 14), 7, fill=col)
+        txt = (str(val) if not isinstance(val, (int, float)) else (f'{int(round(val * q))}' if val <= 10 else f'{int(round(val * q))}'))
+        d.text((bx1, y), txt, font=f, fill=col, anchor='ra')
+    return img
+
 # ---------------------------------------------------------------- main render
 def main():
     spec_path = pathlib.Path(sys.argv[1]); spec = json.load(open(spec_path))
@@ -320,6 +391,7 @@ def main():
     for ln in lines:
         s = int(ln['start'] * SR); mix_voice[s:s + len(ln['_a'])] += ln['_a']
         ln['_env'] = envelope(ln['_a'], int(math.ceil(ln['dur'] * FPS)) + 2)
+        ln['_mouth'] = mouth_track(ln['_env'])
         words = ln['caption'].split()
         weights = np.array([len(wd.strip('.,!?')) + 2 for wd in words], np.float32)
         speak = ln['dur'] - 0.12
@@ -343,7 +415,7 @@ def main():
                 p['_t'] = float(ln['_wt'][p['at_word']])
             else:
                 p['_t'] = ln['start'] + p.get('at', 0.0) * ln['dur']
-            if p.get('sfx', 'pop') == 'pop' and p['type'] not in ('tablet',):
+            if p.get('sfx', 'pop') == 'pop':
                 add_sfx(pop, p['_t'], 0.28)
 
     def scene_at(tt):
@@ -361,19 +433,22 @@ def main():
 
     def render_scene(i, tt, frame):
         ln = lines[i]; who = ln['who']; col = CAST[who]['color']
-        frame[:] = bgs[ln.get('bg', who) if ln['shot'] != 'wide' else 'gemini' if False else ln.get('bg', who)]
+        frame[:] = bgs[ln.get('bg', ln.get('show', who))]
         lt = tt - ln['start']
         # scrolling outlined names (two rows, opposite directions)
-        st = strips[ln.get('bg', who)]
+        st = strips[ln.get('bg', ln.get('show', who))]
         off = (tt * 90) % (st.shape[1] / 6)
         blit(frame, st, -off, 300, anchor=(0, 0))
         blit(frame, st, -(st.shape[1] / 6) + off - 200, 1080, anchor=(0, 0))
         fi = int(max(lt, 0) * FPS)
         env = float(ln['_env'][min(max(fi, 0), len(ln['_env']) - 1)]) if 0 <= lt <= ln['dur'] else 0.0
 
-        if ln['shot'] == 'solo':
-            hgt = 1700
-            spr = A.char_sprite(who, hgt)
+        show = ln.get('show', who)
+        mouth = ln['_mouth'][min(max(fi, 0), len(ln['_mouth']) - 1)] if 0 <= lt <= ln['dur'] else 'rest'
+        if ln['shot'] in ('solo', 'intro'):
+            hgt = 1700 if ln['shot'] == 'solo' else 2500
+            spr = A.char_sprite(show, hgt, mouth if show == who else 'rest', blinking(show, tt))
+            if show != who: env = 0.0
             push = 1.0 + 0.035 * ease_io(lt / max(ln['dur'], 0.1))
             breathe = 0.006 * math.sin(tt * 2 * math.pi * 0.55)
             sy = 1 + 0.018 * env + breathe; sx = 1 - 0.008 * env
@@ -382,11 +457,16 @@ def main():
             # floor shadow
             sh = A.get(('shadow', who), lambda: to_rgba(Image.new('RGBA', (1, 1))))
             cv2.ellipse(frame, (int(x), 1845), (300, 46), 0, 0, 360, tuple(float(v) for v in (np.array(PAPER) / 255 * 0.86)), -1, cv2.LINE_AA)
-            blit(frame, spr, x, 1900 - 26 * env, scale=push, sx=sx, sy=sy, anchor=(0.5, 0.94))
+            sway = 1.6 * env * math.sin(tt * 4.2)
+            if ln['shot'] == 'intro':
+                slide = (1 - ease_io(lt / 0.35)) * 160 * (1 if ln.get('x', 0.5) < 0.5 else -1)
+                blit(frame, spr, x - slide, 2560 - 20 * env, scale=push, sx=sx, sy=sy, rot=sway, anchor=(0.5, 0.94))
+            else:
+                blit(frame, spr, x, 1900 - 26 * env, scale=push, sx=sx, sy=sy, rot=sway, anchor=(0.5, 0.94))
         else:  # wide: all three
             order = [('gemini', 0.5, 0), ('gpt', 0.215, -3), ('claude', 0.785, 3)]   # GEMINI behind, so her tablet never covers a face
             for k2, (wk, fx, rot) in enumerate(order):
-                spr = A.char_sprite(wk, 1060 if wk != 'gemini' else 1020)
+                spr = A.char_sprite(wk, 1060 if wk != 'gemini' else 1020, mouth if wk == who else 'rest', blinking(wk, tt))
                 pop_in = ease_out_back((lt - k2 * 0.12) / 0.35)
                 talk = env if wk == who else 0
                 b = 0.006 * math.sin(tt * 2 * math.pi * 0.55 + k2)
@@ -400,9 +480,9 @@ def main():
         # props
         for p in ln.get('props', []):
             pt = tt - p['_t']
-            if pt < 0 and p['type'] != 'tablet':
+            if pt < 0:
                 continue
-            k = ease_out_back(pt / 0.32) if p['type'] != 'tablet' else 1.0
+            k = ease_out_back(pt / 0.32)
             if p['type'] == 'sticker':
                 img = A.get(('st', p['text'], p.get('color', 'speaker'), who), lambda: to_rgba(sticker_img(
                     p['text'], tuple(p['fill']) if 'fill' in p else col, fg=tuple(p.get('fg', (255, 255, 255))),
@@ -425,14 +505,25 @@ def main():
             elif p['type'] == 'scoreboard':
                 img = A.get('score', lambda: to_rgba(scoreboard_img()))
                 blit(frame, img, W / 2, H * p['y'], scale=k)
-            elif p['type'] == 'tablet':
-                pass
+            elif p['type'] == 'intro':
+                c2 = CAST[p['char']]
+                pl = A.get(('pl', p['player']), lambda: to_rgba(sticker_img(f"PLAYER {p['player']}", INK, size=STICKER_S - 4, pad=(24, 10), border=6)))
+                blit(frame, pl, W * p['x'], H * p['y'] - 120, scale=ease_out_back(pt / 0.25), rot=-3)
+                big = A.get(('big', p['char']), lambda: to_rgba(sticker_img(c2['name'], c2['color'], size=128, pad=(46, 14), border=12)))
+                slam = 1 + 0.6 * (1 - ease_io((pt - 0.05) / 0.22)) if pt < 0.27 else 1.0
+                shake = 7 * math.sin(pt * 70) * max(0, 1 - pt / 0.4)
+                blit(frame, big, W * p['x'] + shake, H * p['y'], scale=slam * 0.9, rot=-4, alpha=min(1, max(pt, 0) / 0.08))
+                q = min(max((pt - 0.35) / 1.2, 0), 1); qk = round(q * 24) / 24
+                st = A.get(('stats', p['char'], qk, int(pt * 12) if any(not isinstance(v, (int, float)) for _, v in p['stats']) else 0),
+                           lambda: to_rgba(stats_img(p['stats'], p['char'], qk if qk < 1 else 1.0)))
+                if pt > 0.3: blit(frame, st, W * p['x'], H * p['y'] + 250, scale=ease_out_back((pt - 0.3) / 0.3), rot=2)
 
         # name tag
-        tag = A.get(('tag', who), lambda: to_rgba(sticker_img(CAST[who]['name'], col, size=STICKER_S + 8, pad=(28, 12), border=7)))
-        kt = ease_out_back(lt / 0.3)
-        tx = 96 if ln.get('x', 0.5) >= 0.5 else W - 96
-        blit(frame, tag, tx, 300, scale=kt, rot=-4, anchor=(0 if tx < W / 2 else 1, 0.5))
+        if ln['shot'] != 'intro':
+            tag = A.get(('tag', show), lambda: to_rgba(sticker_img(CAST[show]['name'], CAST[show]['color'], size=STICKER_S + 8, pad=(28, 12), border=7)))
+            kt = ease_out_back(lt / 0.3)
+            tx = 96 if ln.get('x', 0.5) >= 0.5 else W - 96
+            blit(frame, tag, tx, 300, scale=kt, rot=-4, anchor=(0 if tx < W / 2 else 1, 0.5))
 
         # caption
         if ln.get('caption'):
@@ -440,6 +531,8 @@ def main():
             act = min(max(act, 0), len(ln['_words']) - 1) if tt < ln['start'] + ln['dur'] + gap else -1
             cimg = A.get(('cap', id(ln), act), lambda: to_rgba(caption_img(ln['_words'], act, who)))
             blit(frame, cimg, ln.get('cap_x', 468), ln.get('cap_y', 1420), anchor=(0.5, 0.5))  # left of the Shorts UI buttons
+            spk = A.get(('spk', who), lambda: to_rgba(sticker_img(CAST[who]['name'], CAST[who]['color'], size=30, pad=(18, 6), border=5)))
+            blit(frame, spk, ln.get('cap_x', 468) - 300, ln.get('cap_y', 1420) - cimg.shape[0] / 2 + 34, rot=-3)
 
     def scoreboard_img():
         f = font(FONT_DISPLAY, 64, 800); f2 = font(FONT_TEXT, 30, 700)

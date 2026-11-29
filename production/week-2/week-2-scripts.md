@@ -74,6 +74,26 @@ Pinned comment: Pick your fighter: GPT, GEMINI or CLAUDE? 👇
 Description: Three AI characters, five real coding tasks, same prompt, no re-runs. Round 1 tomorrow. Independent comparison. Not affiliated with or endorsed by OpenAI, Google or Anthropic. #ai #coding #chatgpt #claude #gemini
 
 ---------------------------------------------------------------------
+### CHARACTER TEASER v2 (25s, 29 Nov) | Title: Meet the 3 AIs fighting over my code this week
+---------------------------------------------------------------------
+(Creator feedback on draft 1, 2026-11-29 18:09: "mazza nhi aara", characters must actually talk, introduce each one first, stronger hook. v2 = intro format + lip-sync mouths + blinks.)
+[0:00 | GEMINI close-up, "PLAYER 1" card slams in, stat bars fill]
+GEMINI: Hi, I'm GEMINI. I find the answer before you finish typing.
+[0:04 | GPT close-up, "PLAYER 2" card]
+GPT: I'm GPT! Always confident. Sometimes even correct!
+[0:08 | CLAUDE close-up, "PLAYER 3" card]
+CLAUDE: And I'm CLAUDE. I double-check everything. Twice.
+[0:12 | GEMINI, "-₹1000" bill sticker + 5 trap badges]
+GEMINI: This week, five coding traps. One charges a customer minus one thousand rupees.
+[0:18 | GPT, "100% SURE"]
+GPT: Easy! I'll win all five. Absolutely!
+[0:21 | CLAUDE, checklist]
+CLAUDE: Let's see who falls first.
+[0:23 | wide, scoreboard 0 | 0 | 0]
+GEMINI: Round one, tomorrow. Pick your fighter.
+Pinned comment: Pick your fighter: GPT, GEMINI or CLAUDE?
+
+---------------------------------------------------------------------
 ### R1 character lines (result known: 3-way tie, 10/10/10, `scores.md`)
 ---------------------------------------------------------------------
 [0:06 | GPT, screen shows setCount(prev => prev + 1)]
