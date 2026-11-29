@@ -71,3 +71,9 @@
 
 ## Branch
 The working branch is `claude/adoring-pasteur-aywagg`. The repo's default branch is `claude/gifted-gates-6r6omc` (no `main`). PR #1 merged. Phase 1 work is on the working branch. Merging needs a new PR when the creator asks.
+
+## 2026-11-29 17:40 IST: teaser production
+- FACT: 7 teaser voice lines generated in ElevenLabs flow dbpZ9LLhfBGuGvOCm56y (eleven_v4, 2 takes each, ~776 credits). Take 1 of each pinned as audio nodes "Teaser L1..L7" (total 26.4s).
+- FACT: ElevenLabs plan = Starter, ~9.8k of 40k credits left (account_get_usage, 2026-11-29). Seedance 2.5 lip-sync shot estimate: 6s 720p = 16,806 credits, 6s 480p = 7,814 credits. A full 7-shot animated teaser does not fit the plan.
+- Video nodes "Teaser S1 GEMINI -1000" (720p) and "(cheap test)" (480p) are wired (cast sheet as reference image + L1 audio), NOT run.
+- BLOCKER: creator decides: upgrade ElevenLabs (paid, needs approval) or use still + motion render. Creator must export the 7 MP3s + cast sheet PNG (downloads blocked from the workspace).
