@@ -35,7 +35,9 @@ updated: 2026-11-29
 - Visibility: Public. Copyright check was still running at publish time (music/SFX are synthesized in our script).
 
 ## Performance
-- _Pull after 24 h: Studio "viewed vs swiped away", avg % viewed, views, subs (Windsor + creator screenshot)._
+- FACT (Studio, 2026-11-29 19:34 IST, 42 min after publish): 79 views (60 from Shorts feed, 7 other YouTube features, 12 other), 1 like, 0 subs, 1 comment ("Gemini !", replied). **Stayed to watch 24.6%, swiped away 75.4%.** Retention curve: not enough data.
+- HYPOTHESIS: the opening is too heavy: a 4-line caption and a 6.8 s narrator sentence before anything moves. Week-1 comparison: teaser 39% stayed, task-first R1 44% (LES-008). Recheck at 24 h before drawing a conclusion.
+- _Pull again after 24 h._
 
 ## Lessons learned
 - _After data._
