@@ -45,7 +45,8 @@ Record the final IDs in the table above when the creator picks.
 
 ## Cast sheet (the reference image)
 - **v1** (picked): generation `A7YR4S8zQvQbrzuSxfSv`, gpt-image-2, 1280x720, title "AI MADE USABLE, CAST", the three characters full body with name labels.
-  - File in this repo: `brand/assets/characters/cast-sheet-v1.png` (**pending**: Claude's workspace can't download from ElevenLabs. The creator downloads it from the flow node "Cast sheet v1" and adds it, or attaches it in chat for Claude to commit.)
+  - File in this repo: `brand/assets/characters/cast-sheet-v1.png` (added 2026-11-29, 1024x576, plus cutouts `gpt.png`, `gemini.png`, `claude.png`; see `brand/assets/characters/README.md`).
+  - Trademark fix (2026-11-29): GPT's hoodie emblem in the sheet was a hexagon knot close to a real logo. In our cutout it is replaced with a plain lightning bolt. Any future GPT art must use the bolt, never the knot.
   - Alternate renders of the same prompt (not picked): `KiuLAwbaOe33Sle9WANK`, `BaNe4hIuTx3fAWXRCNOF`, `FU6t1inQcbkHVoxllUOw`.
 - Every video generation uses the cast sheet as the **start frame / reference image**, so the designs stay the same in every video.
 

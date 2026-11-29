@@ -69,6 +69,7 @@ CLAUDE: I'd like to check the answers first.
 [0:21 | wide shot, all three, scoreboard 0 | 0 | 0]
 GEMINI: Round one, tomorrow. Pick your fighter.
 Captions: 2–4 words, burned in. Music: YouTube Audio Library only. Mark "altered or synthetic content" on upload.
+Assets (2026-11-29): voices L1–L7 (take 1, eleven_v4, total 26.4s) are in Drive → Week 2 - Coding Showdown → `4 - Teaser 29 Nov (character voices)`, file names `teaser-L1-gemini.mp3` … `teaser-L7-gemini.mp3`. Characters: `brand/assets/characters/`.
 Pinned comment: Pick your fighter: GPT, GEMINI or CLAUDE? 👇
 Description: Three AI characters, five real coding tasks, same prompt, no re-runs. Round 1 tomorrow. Independent comparison. Not affiliated with or endorsed by OpenAI, Google or Anthropic. #ai #coding #chatgpt #claude #gemini
 
