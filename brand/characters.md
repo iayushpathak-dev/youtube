@@ -12,9 +12,12 @@ Every video uses these characters. The creator said the characters already exist
 ## Roster (to fill from the creator)
 | Character | Role | Look (image path) | Personality | Voice ID |
 |---|---|---|---|---|
-| TBD | Host / narrator | TBD | TBD | pm90bpkUxKb7610rgiaR |
-| TBD | TBD | TBD | TBD | TBD (creator adding) |
-| TBD | TBD | TBD | TBD | TBD (creator adding) |
+| Usable | Host / narrator (channel mascot, arrow antenna like the logo) | `brand/assets/cast-v1.png` (left) | Hides traps in real code, cheeky game-show host | pm90bpkUxKb7610rgiaR |
+| ChatGPT | Contestant (green bot, round antenna) | cast-v1.png | Confident, always adds a bonus tip | TBD (creator providing 2026-11-29) |
+| Claude | Contestant (terracotta bot, two antennae) | cast-v1.png | Polite overthinker, double-checks | TBD |
+| Gemini | Contestant (blue bot, lightning antenna) | cast-v1.png | Speedster, answers before you blink | TBD |
+
+v1 designed by Claude on 2026-11-29 (the creator asked for the animated teaser the same evening: "woh teasure ko delete kr animation wala teasure dalenge"). Code: `production/characters/cast.py`. Personalities come from real week-1/2 behaviour (ChatGPT's bonus tips, Claude double-checking, Gemini fastest). Status: **PROPOSED** until the creator confirms the look and names.
 
 ## Production notes
 - Render pipeline: `production/` (PIL/ffmpeg frame renderer, 1080x1920, 30 fps, 1.15x pacing, captions at y≈1400 safe zone, low music, SFX).
