@@ -84,3 +84,11 @@ If something is unclear, leave it out. This is a practical checklist, not legal 
 ## Production notes
 - Render pipeline: `production/` (PIL/ffmpeg frame renderer, 1080x1920, 30 fps, 1.15x pacing, captions at y≈1400 safe zone, low music, SFX).
 - ElevenLabs audio: Claude writes the lines. The creator generates and exports the mp3s (downloads from Claude's workspace are blocked) and attaches them.
+
+## Animation method (2026-11-29, creator: "animation yahan se use mat krna ... taaki hamesa character same he rahe")
+- No AI video generation (ElevenLabs/Kling/Seedance) for character animation. ElevenLabs is used for voices only.
+- Single source of truth for the look: `brand/assets/characters/cast-sheet-v1.png` plus the per-character cutouts made from it
+  (`gpt.png`, `gemini.png`, `claude.png`, transparent background). Every video uses only these files, so the characters never drift.
+- Motion is made in our own free render pipeline (`production/shorts/render_short.py`: HTML/Playwright → PNG → ffmpeg):
+  speaker zoom and bounce, idle breathing, a talk shake synced to the voice loudness, reaction pops, captions, props (tablet, scoreboard).
+- New poses or expressions are added to `brand/assets/characters/` first, generated from the cast sheet, then reused. Never generate a character from scratch per video.
