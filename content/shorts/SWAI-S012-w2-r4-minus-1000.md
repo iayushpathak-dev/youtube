@@ -24,7 +24,8 @@ updated: 2026-11-29
 ## Production
 - Spec `production/week-2/r4-short/r4-30nov.json`, renderer `production/shorts/render_character_short.py`, audio `production/week-2/r4-short/audio/`.
 - Voices: narrator Tyler (DEC-027), GEMINI Annika (new line "I was being thorough."), GPT reused line "Easy! I'll win all five. Absolutely!" (creator choice: reuse old GPT/CLAUDE lines while clones are blocked).
-- Output: `out/W2-R4-30NOV/W2-R4-30NOV.mp4` (31.2 s, CRF16), upload copy `upload.mp4` (3.5 MB, 2-pass), subtitles `W2-R4-30NOV.en.srt`.
+- v1 `out/W2-R4-30NOV/` rejected by creator 19:55 IST: "claude toh kuch bola he nhi thats wrong hooks peh dhyan doh".
+- v2 (current): spec `production/week-2/r4-short/r4-30nov-v2.json`. Frame 1 = GPT panicking "Not my fault! Probably." over the -1000 terminal + NOT ME sticker; each character speaks once (GPT hook, CLAUDE "I'd like to check the answers first." in his scene, GEMINI "I was being thorough."). Output `out/W2-R4-30NOV-v2/W2-R4-30NOV-v2.mp4` (32.2 s), upload copy `upload.mp4` 3.5 MB, SRT `W2-R4-30NOV-v2.en.srt`.
 
 ## Packaging (proposed)
 - Title: My code charges MINUS ₹1000. Did ChatGPT, Claude or Gemini catch it?

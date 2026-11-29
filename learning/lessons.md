@@ -74,3 +74,7 @@ Append-only. A lesson needs evidence (data, link or content ID). If a later less
 ### LES-014 · 2026-11-29 · tools
 - Evidence: (1) ElevenLabs tier changed starter→payg mid-session; instant clones (GPT, CLAUDE voices) then failed with "not available on your current plan", library voices kept working. (2) Chrome file_upload limit 3.8 MB per call; Drive connector ~3.1 MB per file. A 25 s Short at 2-pass ~1.06 Mbps = 3.7 MB with no visible loss vs CRF16.
 - Lesson: Check `account_get_usage` before a voice batch. For browser uploads, encode the upload copy to ≤3.7 MB (2-pass); keep the CRF16 master in `out/`. Drive backups of videos need the creator to upload or a smaller file.
+
+### LES-015 · 2026-11-29 · content (creator feedback)
+- Evidence: R4 Short v1, CLAUDE never spoke (only the narrator described his answer). Creator: "claude toh kuch bola he nhi thats wrong hooks peh dhyan doh".
+- Lesson: In every round Short, each of the three characters speaks at least once, in their own scene. A character's first frame on screen should be them reacting, not just the narrator describing them. Frame 1 works best as a character reacting to the broken result.
