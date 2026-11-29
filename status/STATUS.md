@@ -7,7 +7,8 @@
 ## Update 2026-11-29 evening
 - **Characters recorded** (DEC-024): GPT, GEMINI, CLAUDE + narrator, from the creator's ElevenLabs flow `dbpZ9LLhfBGuGvOCm56y`. Spec, prompts and prompt rules: `brand/characters.md`.
 - **Week 2 character scripts**: Character intro Short, Roast Battle Short, R1 character lines (`production/week-2/week-2-scripts.md`, top section).
-- Next: creator adds `brand/assets/characters/cast-sheet-v1.png` (download from the flow) and the 2 character voice IDs. Approve DEC-026 (intro first, week shifts a day).
+- **Voices set**: CLAUDE = creator, GPT = `ac8mWqm1ZDpHX0WWg7Ca`, GEMINI = Annika `j08RBkJwvXYv5AZ961JE` (`brand/characters.md`).
+- Next: creator adds `brand/assets/characters/cast-sheet-v1.png` (download from the flow). Approve DEC-026 (intro first, week shifts a day). Decide the narrator voice.
 
 ## Update 2026-11-29 (this supersedes older "pending" items below where they conflict)
 - Week 1 published (teaser 11-23, R1–R5 11-24..11-27, long video premiered Sat 11-28). Week-1 data and learnings: `learning/lessons.md` LES-008, `production/week-2/learning-log.md`.

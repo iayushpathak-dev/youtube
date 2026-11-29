@@ -191,7 +191,8 @@ Never delete entries. Mark superseded ones with `SUPERSEDED by DEC-###`.
 - **Date:** 2026-11-29
 - **Description:** Each character gets its own ElevenLabs voice. The current narrator voice (pm90bpkUxKb7610rgiaR) stays. The creator is adding 2 more voices. ElevenLabs downloads can't be done from Claude's workspace, so the creator generates/exports the lines Claude writes and attaches the mp3s.
 - **Approval record:** The creator, 2026-11-29: "i provide you 2 more voice so that every character have its own voice for upcoming videos".
-- **Status:** APPROVED → waiting for the voice IDs.
+- **Update 2026-11-29:** Voices set. CLAUDE = creator clone `pm90bpkUxKb7610rgiaR`. GPT = custom clone `ac8mWqm1ZDpHX0WWg7Ca` (created by the creator). GEMINI = library voice Annika `j08RBkJwvXYv5AZ961JE` (creator asked Claude to choose: "tu dekh kya fit rahega?"). Open: narrator voice (same as CLAUDE right now).
+- **Status:** APPROVED → IMPLEMENTED (narrator still open).
 
 ### DEC-026: Character intro goes out before Round 1 (week 2 shifts by one day)
 - **Date:** 2026-11-29

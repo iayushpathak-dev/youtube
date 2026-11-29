@@ -14,7 +14,7 @@ Source of truth for the designs: ElevenLabs flow `dbpZ9LLhfBGuGvOCm56y` (https:/
 | Character | Stands for | Look | Personality (how they talk) | Voice ID |
 |---|---|---|---|---|
 | **GPT** | ChatGPT | Young man, messy teal-green hair, big grin, thumbs up. Teal and white hoodie with an abstract hexagon-knot pattern (not a logo), black joggers, white and teal sneakers. | Overeager and over-confident. Says "Absolutely!" before he has checked anything. Fast, loud, likeable. Funny because he is sure even when wrong. | `ac8mWqm1ZDpHX0WWg7Ca` (ElevenLabs name `chat-gpt`, Instant Voice Clone, young male, Indian English, created by the creator 2026-11-29) |
-| **GEMINI** | Gemini | Young woman, long blue-to-purple gradient hair, star hair clip, round glasses. Blue and violet jacket with a twin-star motif, black outfit, purple boots. Holds a glowing tablet with search results. | Sharp know-it-all. Smug smirk, quick sarcastic one-liners, always "checked the latest info". Funny because she roasts the others. | TBD: library shortlist below |
+| **GEMINI** | Gemini | Young woman, long blue-to-purple gradient hair, star hair clip, round glasses. Blue and violet jacket with a twin-star motif, black outfit, purple boots. Holds a glowing tablet with search results. | Sharp know-it-all. Smug smirk, quick sarcastic one-liners, always "checked the latest info". Funny because she roasts the others. | `j08RBkJwvXYv5AZ961JE` (Library voice "Annika, Warm, Witty & Conversational", American, added to My Voices 2026-11-29) |
 | **CLAUDE** | Claude | Young man, neat terracotta-orange hair, round glasses, soft thoughtful face, one finger raised. Cream cable-knit sweater with orange trim, beige trousers. Holds a notebook full of notes. | Calm, polite, careful. Starts with a disclaimer or "Before I answer…". Funny because he apologises and over-explains while the others rush. | `pm90bpkUxKb7610rgiaR` (the creator's own voice clone, decided 2026-11-29) |
 | Narrator / host | The channel (Ayush) | Off-screen voice, or a small on-screen title card. Not drawn yet. | Sets up the task, reveals the answer key and scores. | `pm90bpkUxKb7610rgiaR` |
 
@@ -24,11 +24,14 @@ Voice plan:
 - **GPT**: a custom Instant Voice Clone the creator provides (2026-11-29: "mai custom voice dunga for gpt"). Recording guide and script: `brand/voice-clone.md`. The library rows below for GPT are only a backup.
 - **GEMINI** (the female character): the creator asked on 2026-11-29 for "a girl voice … original type without showing ai and copyrights" (natural, human-sounding, licensed). Shortlist checked 2026-11-29 (ElevenLabs Voice Library, professional voices, commercial use under ElevenLabs' terms):
 
+**Picked 2026-11-29: Annika** (the creator: "tu dekh kya fit rahega?", Claude chose). Why: dry, deadpan wit suits a calm, smug know-it-all, the voice sounds natural (not robotic), and her American accent keeps the three characters easy to tell apart (GPT = Indian English, CLAUDE = the creator). Weak point: warm and relaxed, not loud. For sharper roasts, use the expressive model with tags like `[sarcastic]`. Backup if she sounds too soft: Kathie.
+
 | GEMINI option | voice_id | Why |
 |---|---|---|
-| **Alisha, Energetic, Expressive, Upbeat** (recommended) | `Il939H7Tb0RZSUrCI3Wm` | Young, bright, fast, natural urban Indian English. Matches GPT's Indian English, sounds like a real Reels creator, not robotic. |
+| Alisha, Energetic, Expressive, Upbeat | `Il939H7Tb0RZSUrCI3Wm` | Young, bright, fast, natural urban Indian English. Matches GPT's Indian English, sounds like a real Reels creator, not robotic. |
 | Esha | `NxYGDTZngCTtbvawEZyg` | Natural, conversational Indian English. Calmer "smart friend" version of GEMINI. |
-| Kathie, Sassy & Playful | `o9B86nZP8mMLaT5FBEzP` | American, sarcastic, strong comedy timing for roast lines. |
+| Kathie, Sassy & Playful | `o9B86nZP8mMLaT5FBEzP` | American, sarcastic, strong comedy timing for roast lines. Backup. |
+| **Annika, Warm, Witty & Conversational** (picked) | `j08RBkJwvXYv5AZ961JE` | Natural American voice with dry amusement. |
 - Library voices (licensed for use, no cloning of real people or of the real ChatGPT/Gemini app voices). Shortlist checked 2026-11-29 with the ElevenLabs connector, all English, American unless noted:
 
 | For | Voice (library) | voice_id | Why |
