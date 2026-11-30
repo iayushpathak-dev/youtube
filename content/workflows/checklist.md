@@ -76,3 +76,11 @@ Weekly (Saturday, before making next week): review the week, research trending A
 | Date | Change | Why |
 |---|---|---|
 | 2026-11-30 | Created from LES-005..019 and the creator's rules | Creator asked for one checklist that every task follows |
+
+## AI Game Shorts (main format from 30 Nov 2026)
+Mirror of the Master Checklist doc section; evidence in reports/research/2026-11-30-research-and-data.md and production/week-3/.
+1. Test before making: same rules + questions in ChatGPT, Claude, Gemini (temporary/incognito chat, default model, one question at a time); save transcripts word for word before leaving the page; check replies by script; at least 2 of 3 AIs must fail, else change rule/questions and retest; never publish a tie.
+2. Make: frame 1 = funniest fail in the chat card + rule sticker; only real replies, banned letter in red; characters voice only their own real replies; lives scoreboard at start and end; 25-32 s, speed 1.2; end "Which letter should I ban next?".
+3. Package: title "I Banned the Letter X. [what the funniest AI did]." (<60 chars, no emoji); description story + real-replies disclosure + comment question; hashtags #chatgpt #claude #gemini #aichallenge #chatgptfunny #chatgptvsgemini #ai #shorts; ~14 tags; custom thumbnail; not made for kids; upload copy <3.7 MB; pinned comment right after public; captions burned in + auto-captions on; Ayush shares in 5-10 WhatsApp groups in the first hour.
+Do not: Hindi-only or emoji-only games; letters PROMPT PANIC used (I, C, E, A) without a new twist; any day/time CTA that does not match the real schedule.
+Next: Tue 1 Dec "I Banned the Letter O" (backup N), plan in the research book section 16.
