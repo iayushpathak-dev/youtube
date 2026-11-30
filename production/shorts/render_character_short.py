@@ -275,7 +275,9 @@ class Assets:
         return self.cache[key]
 
 
-def make_background(who):
+def make_background(who, theme=None, banned=None):
+    if theme == 'game':
+        return make_game_background(who, banned)
     col = np.array(CAST[who]['color'], np.float32) / 255
     paper = np.array(PAPER, np.float32) / 255
     bg = np.ones((H, W, 3), np.float32) * paper
@@ -294,6 +296,35 @@ def make_background(who):
     dots = cv2.GaussianBlur(dots, (3, 3), 0)[..., None]
     bg = bg * (1 - 0.10 * dots) + col * 0.10 * dots
     return bg
+
+def make_game_background(who, banned=None):
+    """Game-show theme: dark stage, strong colour spotlight, faint crossed-out banned letter."""
+    col = np.array(CAST[who]['color'] if who != 'narrator' else (200, 150, 30), np.float32) / 255
+    base = np.array((20, 22, 34), np.float32) / 255
+    bg = np.ones((H, W, 3), np.float32) * base
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    d = np.sqrt(((xx - W / 2) / W) ** 2 + ((yy - H * 0.55) / H) ** 2)
+    wash = np.clip(1 - d * 1.7, 0, 1)[..., None] ** 1.4
+    bg = bg * (1 - 0.55 * wash) + col * 0.55 * wash
+    # light rays from the top
+    ang = np.arctan2(xx - W / 2, yy + 300)
+    rays = (np.sin(ang * 22) > 0.55).astype(np.float32)
+    rays = cv2.GaussianBlur(rays, (31, 31), 0)[..., None] * np.clip(1 - yy / H, 0, 1)[..., None]
+    bg = bg + 0.06 * rays
+    if banned:
+        img = Image.new('L', (W, H), 0); dr = ImageDraw.Draw(img)
+        f = font(FONT_DISPLAY, 900, 800)
+        bb = f.getbbox(banned)
+        cx, cy = W / 2, H * 0.60
+        dr.text((cx - (bb[0] + bb[2]) / 2, cy - (bb[1] + bb[3]) / 2), banned, font=f, fill=255)
+        r = 470
+        dr.ellipse((cx - r, cy - r, cx + r, cy + r), outline=255, width=60)
+        dx = r * 0.707
+        dr.line((cx - dx, cy - dx, cx + dx, cy + dx), fill=255, width=60)
+        m = np.asarray(img, np.float32)[..., None] / 255
+        red = np.array((230, 60, 70), np.float32) / 255
+        bg = bg * (1 - 0.10 * m) + red * 0.10 * m
+    return np.clip(bg, 0, 1)
 
 def name_strip(who, size=270):
     f = font(FONT_DISPLAY, size, 800)
@@ -530,7 +561,7 @@ def main():
         if 0 <= s < len(sfx): sfx[s:e] += g * sig[: e - s]
 
     A = Assets()
-    bgs = {k: make_background(k) for k in CAST}
+    bgs = {k: make_background(k, spec.get('theme'), spec.get('banned')) for k in CAST}
     strips = {k: name_strip(k) for k in CAST}
 
     # --- precompute props timing
@@ -554,7 +585,7 @@ def main():
                            '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-pix_fmt', 'yuv420p', '-tune', 'animation',
                            str(out_dir / 'video.mp4')], stdin=subprocess.PIPE)
 
-    header = A.get('header', lambda: to_rgba(sticker_img(spec['header'], INK, size=STICKER_S - 8, pad=(26, 12), border=6)))
+    header = A.get('header', lambda: to_rgba(sticker_img(spec['header'], (250, 196, 40), fg=INK, size=STICKER_S - 8, pad=(26, 12), border=6) if spec.get('theme') == 'game' else sticker_img(spec['header'], INK, size=STICKER_S - 8, pad=(26, 12), border=6)))
     TRANS = 0.18
 
     def render_scene(i, tt, frame):
