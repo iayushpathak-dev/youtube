@@ -78,3 +78,23 @@ Append-only. A lesson needs evidence (data, link or content ID). If a later less
 ### LES-015 · 2026-11-29 · content (creator feedback)
 - Evidence: R4 Short v1, CLAUDE never spoke (only the narrator described his answer). Creator: "claude toh kuch bola he nhi thats wrong hooks peh dhyan doh".
 - Lesson: In every round Short, each of the three characters speaks at least once, in their own scene. A character's first frame on screen should be them reacting, not just the narrator describing them. Frame 1 works best as a character reacting to the broken result.
+
+### LES-016 · 2026-11-30 · content (teaser day-1)
+- Evidence (FACT, Windsor public view counts, 2026-11-30): "This code charges MINUS ₹1000. ChatGPT, Gemini or Claude?" (25 s, published 2026-11-29 18:52 IST) = 487 views in ~16 h. Previous best "I made ChatGPT, Claude and Gemini fight over a spreadsheet" (41 s) = 335 views in 7 days. Retention not yet available (analytics lag).
+- Lesson (HYPOTHESIS until day-3 retention): a 25 s Short with a concrete amount in the title outperforms 41–51 s Shorts. Keep 25–35 s and a number in the title.
+- Applies to: `content/workflows/checklist.md` §2.
+
+### LES-017 · 2026-11-30 · process
+- Evidence (FACT): a second version "Which AI catches the -₹1000 bug?" (34 s) was published 2026-11-30 01:12 IST and is now private, 0 views.
+- Lesson: one version per idea; never publish a duplicate and never make a published video private. Private/deleted Shorts views never count toward YPP (support.google.com/youtube/answer/72851).
+- Applies to: checklist §4.
+
+### LES-018 · 2026-11-30 · process
+- Evidence (FACT): the Short uploaded 2026-11-25 05:52 IST (owPoYKLxGOE) got 5 views / 0 engaged views; all 18:30 IST Shorts that week got 68–335. It no longer appears in the channel's public list. Also: Windsor analytics showed 0 views for SWAI-L001 (6:04) while its public count was 43 — analytics lags 1–2 days.
+- Lesson: publish only at 18:30 IST. Day-1 checks use public view counts; analytics on day 3.
+- Applies to: checklist §1, §4.
+
+### LES-019 · 2026-11-30 · monetization / policy (research)
+- Evidence (FACT): YouTube blog (2026-08) — from 2027-02-01 new YPP applicants need 1,000 subs + 8,000 watch hours or 20M Shorts views in 90 days (https://www.exchange4media.com/industry-briefing-news/youtube-sets-10-million-shorts-views-for-monetisation-from-2027-157245.html); fan funding stays at 500 subs + 3 uploads + 3,000 h or 3M Shorts views (TubeFilter 2026-08-10). YouTube demonetizes "AI-generated content made with generic or unoriginal templates" (TubeFilter 2026-07-13). Channel = 8 subs (2026-11-30).
+- Lesson: ads cannot reach the creator's ~$500 in 2 months; first income must come from affiliate links / sponsors. Every video must differ from the last 3 to avoid the inauthentic-content template flag.
+- Applies to: checklist §2 Idea; `strategy/proposals/2026-11-21-monetization-v2.md` (re-check).

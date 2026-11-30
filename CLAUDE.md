@@ -24,7 +24,7 @@ Anything not written here is not known to the next session. Read this file in fu
 ## 3. Session protocol
 
 **At the start of every session:**
-1. Read this file and `INDEX.md`.
+1. Read this file and `INDEX.md`, then **`content/workflows/checklist.md`** (creator rule 2026-11-30: every YouTube task starts and ends on the checklist; update it after every day-1 analysis).
 2. Run `git status` and `git log --oneline -15` to see recent changes.
 3. Read `status/STATUS.md`, including its pending tasks and blockers.
 4. Read `status/decisions.md` and note every PROPOSED decision awaiting approval.
