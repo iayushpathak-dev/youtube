@@ -425,6 +425,13 @@ def _draw_rich(img, xy, text, f, fill, hl=None, hl_fill=(255, 70, 86)):
                 img.alpha_composite(em, (int(x), int(y + 2)))
                 x += em.width + 6
             continue
+        if 0x0400 <= ord(ch) <= 0x04FF:   # Cyrillic lookalike: draw with a font that has it, mark it blue
+            cf = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', int(f.size * 0.92))
+            w = cf.getlength(ch); blue = (50, 90, 220)
+            d.rounded_rectangle((x - 3, y - 2, x + w + 3, y + asc + 10), 8, fill=(220, 230, 255))
+            d.text((x, y + 4), ch, font=cf, fill=blue)
+            d.rectangle((x - 2, y + asc + 6, x + w + 2, y + asc + 11), fill=blue)
+            x += w; continue
         w = f.getlength(ch)
         if hl and ch.lower() in hl:
             d.rounded_rectangle((x - 3, y - 2, x + w + 3, y + asc + 10), 8, fill=(255, 220, 224))
