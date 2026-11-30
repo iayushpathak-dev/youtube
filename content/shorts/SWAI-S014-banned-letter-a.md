@@ -5,7 +5,7 @@ topic: "Banned Letter A (viewer request @nihalmakwana19): ChatGPT, Claude, Gemin
 title: "I Banned the Letter A. ChatGPT Cheated in Russian."
 production_status: SCHEDULED
 approval_status: APPROVED
-publish_date: "2026-12-01 18:30 IST"
+publish_date: "2026-12-01 16:30 IST"
 video_url: "https://youtube.com/shorts/IM3chmGYl_k"
 created: 2026-11-30
 updated: 2026-11-30
@@ -24,3 +24,4 @@ updated: 2026-11-30
   - Dropped: gpt-ready and gem-hardtime lines (length).
   - Uploaded as IM3chmGYl_k, scheduled 1 Dec 18:30 IST (GMT+05:30), same title, 14 tags, 8 hashtags, old thumbnail, not made for kids. Old upload uyh1wbYyODI set to private (kept, not deleted).
   - Open: follow-up scheduled task trig_01Qq2Uk8qL87bpTQRYck6rRi still names uyh1wbYyODI in its prompt; it fires into this session, use IM3chmGYl_k. Thumbnail is still the light v1 design.
+- 30 Nov ~23:55 IST (Ayush: "iska thumbnail bana ... subtitles ... schedule krde", then "kal 4:30 baje daalna"): new dark thumbnail-v2.png uploaded; English SRT banned-a-v2-subtitles-en.srt uploaded and published; publish time moved 18:30 -> 16:30 IST on 1 Dec. Follow-up task moved to 16:33 IST. Pinned comment can only be posted once the video is public (follow-up does it).
