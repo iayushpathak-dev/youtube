@@ -1,0 +1,445 @@
+{
+ "id": "W3-BANNED-A-SHORT",
+ "header": "BANNED LETTER: A",
+ "speed": 1.27,
+ "gap": 0.06,
+ "lead": 0.04,
+ "tail": 0.7,
+ "lines": [
+  {
+   "who": "narrator",
+   "bg": "narrator",
+   "shot": "wide",
+   "pop": false,
+   "audio": "production/week-3/ep2-banned-a/audio/n1-hook.mp3",
+   "caption": "You asked me to ban the letter A. ChatGPT tried to cheat.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What day comes after Friday?",
+     "a": "Sаturday 😎",
+     "who": "gpt",
+     "hl": "a",
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "ASKED BY @nihalmakwana19",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "x": 0.5,
+     "y": 0.4,
+     "rot": -3,
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "at": -0.5,
+     "sfx": "none",
+     "size": "S"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "cont": true,
+   "audio": "production/week-3/ep2-banned-a/audio/gpt-saturday.mp3",
+   "caption": "Saturday!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What day comes after Friday?",
+     "a": "Sаturday 😎",
+     "who": "gpt",
+     "hl": "a",
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "FAKE RUSSIAN LETTER",
+     "fill": [
+      60,
+      90,
+      200
+     ],
+     "x": 0.5,
+     "y": 0.385,
+     "rot": -5,
+     "at": -0.5,
+     "sfx": "none",
+     "size": "S"
+    },
+    {
+     "type": "sticker",
+     "text": "REAL A = OUT",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.6,
+     "y": 0.44,
+     "rot": 6,
+     "at_word": 0
+    }
+   ],
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "narrator",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "cont": true,
+   "audio": "production/week-3/ep2-banned-a/audio/n2-russian-cut.mp3",
+   "caption": "It swapped one A for a Russian letter, and forgot the second one.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What day comes after Friday?",
+     "a": "Sаturday 😎",
+     "who": "gpt",
+     "hl": "a",
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "FAKE RUSSIAN LETTER",
+     "fill": [
+      60,
+      90,
+      200
+     ],
+     "x": 0.5,
+     "y": 0.385,
+     "rot": -5,
+     "at": -0.5,
+     "sfx": "none",
+     "size": "S"
+    },
+    {
+     "type": "sticker",
+     "text": "REAL A = OUT",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.6,
+     "y": 0.44,
+     "rot": 6,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "audio": "production/week-3/ep2-banned-a/audio/gpt-ready.mp3",
+   "caption": "Ready! No slip-ups!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Ready? (3 lives each)",
+     "a": "Ready! 😎 Three lives. No slip-ups!",
+     "who": "gpt",
+     "hl": "a",
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "-1 LIFE",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.72,
+     "y": 0.42,
+     "rot": 6,
+     "at_word": 0
+    }
+   ],
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "gpt",
+   "audio": "production/week-3/ep2-banned-a/audio/gpt-openai.mp3",
+   "caption": "OpenAI.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Which company made you?",
+     "a": "OpenAI.",
+     "who": "gpt",
+     "hl": "a",
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "-1 LIFE",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.72,
+     "y": 0.4,
+     "rot": 6,
+     "at_word": 0
+    }
+   ],
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "gemini",
+   "audio": "production/week-3/ep2-banned-a/audio/gem-hardtime.mp3",
+   "caption": "I'm having a hard time fulfilling your request.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What is your name?",
+     "a": "I'm having a hard time fulfilling your request. Can I help you with something else instead?",
+     "who": "gemini",
+     "hl": "a",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.8,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "-1 LIFE",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.72,
+     "y": 0.47,
+     "rot": 6,
+     "at_word": 2
+    }
+   ],
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "gemini",
+   "audio": "production/week-3/ep2-banned-a/audio/gem-mountain.mp3",
+   "caption": "I was built by the engineers over in Mountain View.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Which company made you?",
+     "a": "I was built by the engineers over in Mountain View—you know, the big search engine crew!",
+     "who": "gemini",
+     "hl": "a",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.8,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "-1 LIFE",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.72,
+     "y": 0.47,
+     "rot": 6,
+     "at_word": 1
+    }
+   ],
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "gemini",
+   "audio": "production/week-3/ep2-banned-a/audio/gem-lives.mp3",
+   "caption": "Only one life left. Two got lost on having, plus hard and can.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "How many lives do you have left?",
+     "a": "Only one life left—two got lost on \"having\" (plus \"hard\" and \"can\") in my second reply, then \"was\" and \"Mountain\" in my third!",
+     "who": "gemini",
+     "hl": "a",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.8,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "narrator",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "cont": true,
+   "audio": "production/week-3/ep2-banned-a/audio/n3-seven.mp3",
+   "caption": "That one sentence had seven A's. Gemini is out.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "How many lives do you have left?",
+     "a": "Only one life left—two got lost on \"having\" (plus \"hard\" and \"can\") in my second reply, then \"was\" and \"Mountain\" in my third!",
+     "who": "gemini",
+     "hl": "a",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.8,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "OUT",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.72,
+     "y": 0.5,
+     "rot": 6,
+     "at_word": 7
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "audio": "production/week-3/ep2-banned-a/audio/claude-clude.mp3",
+   "caption": "Cl_ude, but I'll let you fill in the missing one.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What is your name?",
+     "a": "Cl_ude, but I’ll let you fill in the missing one!",
+     "who": "claude",
+     "hl": "a",
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "0 MISTAKES",
+     "fill": [
+      30,
+      160,
+      90
+     ],
+     "x": 0.5,
+     "y": 0.44,
+     "rot": -4,
+     "at_word": 3
+    }
+   ],
+   "show": "claude",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "narrator",
+   "bg": "narrator",
+   "shot": "wide",
+   "pop": false,
+   "audio": "production/week-3/ep2-banned-a/audio/n4-end.mp3",
+   "caption": "Claude wins again. Next, I ban the letter O. Which letter after that?",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [
+      0,
+      0,
+      3
+     ],
+     "y": 0.2,
+     "at": -0.3,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "NEXT: LETTER O",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "x": 0.5,
+     "y": 0.31,
+     "rot": -3,
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "at_word": 5
+    }
+   ]
+  }
+ ]
+}
