@@ -400,6 +400,80 @@ def terminal_card(lines, red=''):
         y += hh
     return out
 
+
+EMOJI_FONT = '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf'
+
+def _is_emoji(ch):
+    o = ord(ch)
+    return o >= 0x1F000 or 0x2600 <= o <= 0x27BF or o in (0x2764, 0x2B50, 0x2705)
+
+def _draw_rich(img, xy, text, f, fill, hl=None, hl_fill=(255, 70, 86)):
+    """Draw text with color-emoji support; letters in `hl` (lower-case set) drawn red with a red underline."""
+    d = ImageDraw.Draw(img); x, y = xy
+    asc = f.getbbox('Hg')[3]
+    ef = ImageFont.truetype(EMOJI_FONT, 109)
+    for ch in text:
+        if ch in ('️', '‍'):
+            continue
+        if _is_emoji(ch):
+            em = Image.new('RGBA', (140, 140), (0, 0, 0, 0))
+            ImageDraw.Draw(em).text((0, 0), ch, font=ef, embedded_color=True)
+            bb = em.getbbox()
+            if bb:
+                em = em.crop(bb); sz = int(asc * 1.05)
+                em = em.resize((max(1, int(em.width * sz / em.height)), sz), Image.LANCZOS)
+                img.alpha_composite(em, (int(x), int(y + 2)))
+                x += em.width + 6
+            continue
+        w = f.getlength(ch)
+        if hl and ch.lower() in hl:
+            d.rounded_rectangle((x - 3, y - 2, x + w + 3, y + asc + 10), 8, fill=(255, 220, 224))
+            d.text((x, y), ch, font=f, fill=hl_fill)
+            d.rectangle((x - 2, y + asc + 6, x + w + 2, y + asc + 11), fill=hl_fill)
+        else:
+            d.text((x, y), ch, font=f, fill=fill)
+        x += w
+    return x
+
+def chat_card(q, a, who, hl=None):
+    """Chat screenshot-style card: the question (user bubble) and the AI's real reply (AI bubble)."""
+    fq = font(FONT_TEXT, 44, 600); fa = font(FONT_TEXT, 66, 700)
+    W0 = 960; pad = 34
+    col = CAST[who]['color']
+    def wrap(t, f, maxw):
+        words, lines, cur = t.split(' '), [], ''
+        for wd in words:
+            tr = (cur + ' ' + wd).strip()
+            if f.getlength(tr) + 60 * sum(_is_emoji(c) for c in tr) * 0.6 > maxw and cur:
+                lines.append(cur); cur = wd
+            else:
+                cur = tr
+        lines.append(cur); return lines
+    ql = wrap(q, fq, W0 - 260); al = wrap(a, fa, W0 - 120)
+    qh = len(ql) * 58 + 2 * 22; ah = len(al) * 84 + 2 * 30
+    H0 = qh + ah + 3 * pad + 76
+    img = Image.new('RGBA', (W0 + 40, H0 + 40), (0, 0, 0, 0))
+    sh = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((20, 34, 20 + W0, 34 + H0), 40, fill=(20, 18, 30, 90))
+    img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(12)))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((12, 12, 28 + W0, 28 + H0), 44, fill=(255, 255, 255))
+    d.rounded_rectangle((20, 20, 20 + W0, 20 + H0), 38, fill=(18, 19, 26))
+    # user bubble (right)
+    qw = max(fq.getlength(l) for l in ql) + 2 * 30
+    x1 = 20 + W0 - pad; x0 = x1 - qw; y0 = 20 + pad
+    d.rounded_rectangle((x0, y0, x1, y0 + qh), 30, fill=(52, 54, 66))
+    for i, l in enumerate(ql):
+        d.text((x0 + 30, y0 + 22 + i * 58), l, font=fq, fill=(236, 238, 245))
+    # AI bubble (left)
+    y1 = y0 + qh + pad + 56
+    d.rounded_rectangle((20 + pad, y1, 20 + W0 - pad, y1 + ah), 32, fill=(255, 255, 255))
+    d.rounded_rectangle((20 + pad, y1, 20 + pad + 14, y1 + ah), 7, fill=col)
+    tag = sticker_img(CAST[who]['name'], col, size=30, pad=(16, 6), border=5)
+    img.alpha_composite(tag, (20 + pad - 6, y1 - 40))
+    for i, l in enumerate(al):
+        _draw_rich(img, (20 + pad + 46, y1 + 30 + i * 84), l, fa, INK, hl=hl)
+    return img
+
 def stats_img(stats, who, p):
     f = font(FONT_TEXT, 34, 700); col = CAST[who]['color']
     rows = len(stats); w, rh = 460, 70; h = rows * rh + 40
@@ -554,6 +628,9 @@ def main():
             elif p['type'] == 'screenshot':
                 img = A.get(('shot', p['path'], tuple(p['crop']), p.get('w', 960)), lambda: to_rgba(screenshot_card(p)))
                 blit(frame, img, W * p['x'], H * p['y'], scale=k, rot=p.get('rot', 0))
+            elif p['type'] == 'chat':
+                img = A.get(('chat', p['q'], p['a'], p.get('who', who), p.get('hl')), lambda: to_rgba(chat_card(p['q'], p['a'], p.get('who', who), set(p['hl']) if p.get('hl') else None)))
+                blit(frame, img, W * p.get('x', 0.5), H * p.get('y', 0.25), scale=k * p.get('scale', 1.0), rot=p.get('rot', 0))
             elif p['type'] == 'terminal':
                 img = A.get(('term', tuple(p['lines'])), lambda: to_rgba(terminal_card(p['lines'], p.get('red', ''))))
                 blit(frame, img, W * p['x'], H * p['y'], scale=k * p.get('scale', 1.0), rot=p.get('rot', 0))
@@ -571,7 +648,7 @@ def main():
                 if pt > 0.3: blit(frame, st, W * p['x'], H * p['y'] + 250, scale=ease_out_back((pt - 0.3) / 0.3), rot=2)
 
         # name tag
-        if ln['shot'] != 'intro' and show != 'narrator':
+        if ln['shot'] != 'intro' and show != 'narrator' and not any(pp['type'] == 'chat' for pp in ln.get('props', [])):
             tag = A.get(('tag', show), lambda: to_rgba(sticker_img(CAST[show]['name'], CAST[show]['color'], size=STICKER_S + 8, pad=(28, 12), border=7)))
             kt = ease_out_back(lt / 0.3)
             tx = 96 if ln.get('x', 0.5) >= 0.5 else W - 96
