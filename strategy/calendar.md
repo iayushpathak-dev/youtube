@@ -69,7 +69,7 @@ One remaining video per day, started when the creator says "bachi hui video bana
 2. Day 2 (Wed 25): **SWAI-S003** (Round 3 Short).
 3. Day 3 (Thu 26): **SWAI-S010** (cheat sheet Short).
 
-## Week 2 (planned 2026-12-01)
+## Week 2 (planned 2026-12-01 on the out-of-date pasteur branch; SUPERSEDED by the week-2 / AI Game Night plan, DEC-029)
 | Date | Day | Slot | Content ID | Note | State |
 |---|---|---|---|---|---|
 | 2026-12-02 | Wed | Short | ~~SWAI-S011~~ SWAI-S015 | KILLED 1 Dec (no characters, breaks DEC-024). Week-2 plan from the other session applies | KILLED |
