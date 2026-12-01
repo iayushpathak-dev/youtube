@@ -212,6 +212,10 @@ Never delete entries. Mark superseded ones with `SUPERSEDED by DEC-###`.
 - Needs: creator approval (schedule/content order change).
 
 
+### DEC-029 · 2026-12-01 · APPROVED (delegated) · Retention + audience plan "AI Game Night"
+- Creator, 2026-12-01 ~19:45 IST: "Aap smjdaar ho khud he and ab toh lagatar 2 video acha perform kar Rahi hai now you decide kaise peoples ko roke and audience banayen". Read as: Claude decides the format, ideas and retention/audience tactics. Still needs the creator: publishing each video (quick yes on the final render), paid tools, brand changes.
+- Plan: `strategy/content-strategy.md` § "AI Game Night (DEC-029)". Evidence: LES-020, `research/competitors/snapshots/2026-12-01-ai-game-shorts-scan.md`.
+
 ## Channel Decisions board (artifact, 2026-11-19) — synced 2026-12-01
 Board: https://claude.ai/artifact/JKCtrJWFDbs5cKa7QYgd1W (db collection `decisions`). Answered by the creator on 2026-11-19, before this register existed. Kept as history; later DECs supersede where noted.
 | ID | Question | Creator's answer (2026-11-19) | Status now |
