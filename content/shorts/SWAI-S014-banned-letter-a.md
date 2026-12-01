@@ -2,8 +2,13 @@
 id: SWAI-S014
 format: short
 topic: "Banned Letter A (viewer request @nihalmakwana19): ChatGPT, Claude, Gemini, 3 lives, real app replies"
+hook: "Result-first: the AI's real fail in the chat card on frame 1"
+hypothesis: "A real AI fail on frame 1 keeps 50%+ of viewers past the first seconds"
+objective: "Retention + comments (next-letter requests)"
+pillar: "AI Game Shorts"
+segments: [ai-users, students]
 title: "I Banned the Letter A. ChatGPT Cheated in Russian."
-production_status: SCHEDULED
+production_status: PUBLISHED
 approval_status: APPROVED
 publish_date: "2026-12-01 16:30 IST"
 video_url: "https://youtube.com/shorts/IM3chmGYl_k"

@@ -2,6 +2,11 @@
 id: SWAI-S013
 format: short
 topic: "Banned Letter T: ChatGPT, Claude and Gemini play a no-T game with 3 lives (real app replies)"
+hook: "Result-first: the AI's real fail in the chat card on frame 1"
+hypothesis: "A real AI fail on frame 1 keeps 50%+ of viewers past the first seconds"
+objective: "Retention + comments (next-letter requests)"
+pillar: "AI Game Shorts"
+segments: [ai-users, students]
 title: "I Banned the Letter T. ChatGPT Deleted Tuesday."
 production_status: PUBLISHED
 approval_status: APPROVED

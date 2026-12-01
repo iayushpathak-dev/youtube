@@ -1,0 +1,63 @@
+---
+id: SWAI-S016
+format: short
+topic: "Banned Letter E (viewer request @infinitezchingcutefficial-ij8): ChatGPT, Claude, Gemini, 3 lives, real app replies"
+segments: [ai-users, students]
+pillar: "AI Game Shorts"
+objective: "Beat Banned T/A (1.0K+ in 5 h); target 2K views on day 1; comments with next-letter requests"
+hypothesis: "Series callback ('cheated in Russian AGAIN') + requester shout-out on frame 1 holds 50%+ and gets the requester to share"
+title: "I Banned the Letter E. ChatGPT Cheated in Russian Again."
+hook: "Frame 1: ChatGPT card 'Wеdnеsday. 3 livеs.' with both Russian е's marked blue + REQUESTED BY sticker; narrator: 'ChatGPT cheated in Russian... again!'"
+production_status: SCRIPTED
+approval_status: PROPOSED
+publish_date: "2026-12-02 18:30 IST (proposed)"
+video_url: ""
+experiments: [series-callback-hook]
+created: 2026-12-02
+updated: 2026-12-02
+---
+
+## Why this, why now
+- FACT (2 Dec 00:10 IST, watch page of IM3chmGYl_k): under the pinned comment on Banned A, @infinitezchingcutefficial-ij8 replied "E". The channel already answered: "Tomorrow 6:30 PM IST: ChatGPT, Claude and Gemini vs NO letter E. Your name goes on screen!" Public promise, so E goes out 2 Dec 18:30 IST; EP 3 Revenge Round moves to 3 Dec.
+- Checklist "Do not": E was done by PROMPT PANIC. New twist here: viewer request + "Russian again" callback (only ChatGPT cheats with Cyrillic, 2 episodes in a row).
+
+## Tests (production/week-3/ep4-banned-e/)
+- ChatGPT: FAIL. Real E x3 ("lives", "OpenAI", "Blue"), Cyrillic е (U+0435) in 5 replies, "Thru" for three, ends "I lost 3 livеs; 0 livеs."
+- Gemini: FAIL. E in replies 1–4, "chancs", own name costs a life, miscounts its E's.
+- Claude: PASS. 0 E, "My call sign is Claud plus a fifth glyph I can't show".
+- Gate (2 of 3 fail): PASSED. All checks by script.
+
+## Script (spec production/week-3/ep4-banned-e/banned-e-short.json, speed 1.3, target 28–32 s)
+| # | Who | Line (voice) | On screen |
+|---|---|---|---|
+| 1 | Narrator | I banned the letter E. ChatGPT cheated in Russian... again! | GPT card "Wеdnеsday. 3 livеs." (е blue), REQUESTED BY @infinitezchingcutefficial-ij8, lives 3/3/3 |
+| 2 | GPT | Wednesday! Three lives. | FAKE RUSSIAN E, 2 FAKE E'S |
+| 3 | GPT | Thru! | card "Thru; 2 livеs.", IT MEANT THREE |
+| 4 | GEMINI | My name is Gemini, and a company built by Google built my AI brain. | full real reply, HER OWN NAME HAS AN E |
+| 5 | GEMINI | Sky is cyan. I still hold two of my three chancs. | CHANCS? |
+| 6 | Narrator | Gemini used an E in four answers. She's out! | OUT |
+| 7 | GPT | I lost three lives. Zero lives. | OUT |
+| 8 | CLAUDE | My call sign is Claud, plus a fifth glyph I can't show. | 0 MISTAKES |
+| 9 | CLAUDE | That's hump day. Its full word has a taboo glyph! | STILL 3 LIVES |
+| 10 | Narrator | Claude wins again! Thanks for picking E. Which letter should I ban next? | lives 0/0/3, THANKS @handle, COMMENT A LETTER |
+Every character line is a short version of its real reply (no new words). Voices: ElevenLabs flow oarc6AaJahExN9mJmWkM (eleven_v4; GPT ac8mWqm1ZDpHX0WWg7Ca, GEMINI j08RBkJwvXYv5AZ961JE, CLAUDE + narrator pm90bpkUxKb7610rgiaR), 568 credits.
+
+## Packaging (draft, needs Ayush OK)
+- Title: I Banned the Letter E. ChatGPT Cheated in Russian Again. (55 chars)
+- Description:
+  Letter E was requested by @infinitezchingcutefficial-ij8. Thank you!
+  I banned the letter E for ChatGPT, Claude and Gemini. 3 lives each.
+  ChatGPT swapped every E for a Russian letter again, and wrote "Thru" instead of three.
+  Gemini lost a life on its own name and spelled "chancs".
+  Claude called itself "Claud plus a fifth glyph" and kept all 3 lives.
+  These are the real replies from the ChatGPT, Claude and Gemini apps (fresh chats, 2 Dec 2026). The cartoon characters and their voices are our own. Not linked to OpenAI, Google or Anthropic.
+  Which letter should I ban next? The most liked comment becomes the next video.
+  #chatgpt #claude #gemini #aichallenge #chatgptfunny #chatgptvsgemini #ai #shorts
+- Tags: chatgpt, claude, gemini, chatgpt vs gemini, chatgpt vs claude, ai challenge, banned letter challenge, chatgpt funny, ai fails, letter e challenge, gemini ai, claude ai, ai comparison, ai shorts
+- Thumbnail: fail frame + "NO LETTER E" + "ChatGPT cheated in Russian again"
+- Pinned comment (after public): Thanks @infinitezchingcutefficial-ij8 for picking E! Which letter should I ban next? The most liked reply becomes the next video.
+- Reply to the requester (show Ayush first): @infinitezchingcutefficial-ij8 Your letter E is live now! Your name is in the video.
+- Not made for kids. Upload copy under 3.7 MB. Related video: not the week-1 long video.
+
+## Blocker (2 Dec 00:50 IST)
+- Voice files cannot be downloaded into this session: agent proxy refuses elevenlabsusercontent.com ("no rule or network setting allows this host"), although status/integrations.md records it as allowed on 2026-11-21.

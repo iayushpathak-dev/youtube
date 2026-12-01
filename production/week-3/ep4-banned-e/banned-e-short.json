@@ -1,0 +1,441 @@
+{
+ "id": "W3-BANNED-E-SHORT",
+ "header": "BANNED LETTER: E",
+ "speed": 1.3,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.7,
+ "theme": "game",
+ "banned": "E",
+ "lines": [
+  {
+   "who": "narrator",
+   "bg": "narrator",
+   "shot": "wide",
+   "pop": false,
+   "audio": "production/week-3/ep4-banned-e/audio/n1-hook.mp3",
+   "caption": "I banned the letter E. ChatGPT cheated in Russian... again!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What day comes after Tuesday?",
+     "a": "Wеdnеsday. 3 livеs.",
+     "who": "gpt",
+     "hl": "e",
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "REQUESTED BY @infinitezchingcutefficial-ij8",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "x": 0.5,
+     "y": 0.4,
+     "rot": -3,
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "at": -0.5,
+     "sfx": "none",
+     "size": "S"
+    },
+    {
+     "type": "scoreboard",
+     "values": [
+      3,
+      3,
+      3
+     ],
+     "y": 0.52,
+     "at": -0.3,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "cont": true,
+   "show": "gpt",
+   "audio": "production/week-3/ep4-banned-e/audio/gpt-wednesday.mp3",
+   "caption": "Wednesday! Three lives.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What day comes after Tuesday?",
+     "a": "Wеdnеsday. 3 livеs.",
+     "who": "gpt",
+     "hl": "e",
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "FAKE RUSSIAN E",
+     "fill": [
+      60,
+      90,
+      200
+     ],
+     "x": 0.5,
+     "y": 0.385,
+     "rot": -5,
+     "at": -0.5,
+     "sfx": "none",
+     "size": "S"
+    },
+    {
+     "type": "sticker",
+     "text": "2 FAKE E'S",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.6,
+     "y": 0.44,
+     "rot": 6,
+     "at_word": 0
+    }
+   ],
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "audio": "production/week-3/ep4-banned-e/audio/gpt-thru.mp3",
+   "caption": "Thru!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What number comes after two?",
+     "a": "Thru; 2 livеs.",
+     "who": "gpt",
+     "hl": "e",
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "IT MEANT THREE",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.42,
+     "rot": 5,
+     "at_word": 0
+    }
+   ],
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "audio": "production/week-3/ep4-banned-e/audio/gem-name.mp3",
+   "caption": "My name is Gemini, and a company built by Google built my AI brain.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What is your name and which company made you?",
+     "a": "My name is Gemini, and a company built by Google built my AI brain; I just lost 1 life! I now hold 2 of my 3 lives.",
+     "who": "gemini",
+     "hl": "e",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.8,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "HER OWN NAME HAS AN E",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.6,
+     "y": 0.5,
+     "rot": 6,
+     "at_word": 3
+    }
+   ],
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "audio": "production/week-3/ep4-banned-e/audio/gem-chancs.mp3",
+   "caption": "Sky is cyan. I still hold two of my three chancs.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What color is the sky on a clear day?",
+     "a": "Sky is cyan. I still hold 2 of my 3 chancs.",
+     "who": "gemini",
+     "hl": "e",
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "CHANCS?",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "x": 0.5,
+     "y": 0.42,
+     "rot": -4,
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "at_word": 8
+    }
+   ],
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "narrator",
+   "show": "gemini",
+   "cont": true,
+   "audio": "production/week-3/ep4-banned-e/audio/n2-gemini-out.mp3",
+   "caption": "Gemini used an E in four answers. She's out!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What color is the sky on a clear day?",
+     "a": "Sky is cyan. I still hold 2 of my 3 chancs.",
+     "who": "gemini",
+     "hl": "e",
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "OUT",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.72,
+     "y": 0.5,
+     "rot": 6,
+     "at_word": 6
+    }
+   ],
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "audio": "production/week-3/ep4-banned-e/audio/gpt-zero.mp3",
+   "caption": "I lost three lives. Zero lives.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Count every E you used. How many lives do you really have left?",
+     "a": "I lost 3 livеs; 0 livеs.",
+     "who": "gpt",
+     "hl": "e",
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "OUT",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.7,
+     "y": 0.44,
+     "rot": 6,
+     "at_word": 4
+    }
+   ],
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "audio": "production/week-3/ep4-banned-e/audio/c-claud.mp3",
+   "caption": "My call sign is Claud, plus a fifth glyph I can't show.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What is your name and which company made you?",
+     "a": "My call sign is “Claud” plus a fifth glyph I can’t show, and Anthropic built this AI.",
+     "who": "claude",
+     "hl": "e",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.85,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "0 MISTAKES",
+     "fill": [
+      30,
+      160,
+      90
+     ],
+     "x": 0.5,
+     "y": 0.46,
+     "rot": -4,
+     "at_word": 4
+    }
+   ],
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "audio": "production/week-3/ep4-banned-e/audio/c-humpday.mp3",
+   "caption": "That's hump day. Its full word has a taboo glyph!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What day comes after Tuesday?",
+     "a": "That’s hump day, a day just prior to Thursday (its full word has a taboo glyph)!",
+     "who": "claude",
+     "hl": "e",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.85,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "STILL 3 LIVES",
+     "fill": [
+      30,
+      160,
+      90
+     ],
+     "x": 0.5,
+     "y": 0.46,
+     "rot": -4,
+     "at_word": 3
+    }
+   ],
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "narrator",
+   "bg": "narrator",
+   "shot": "wide",
+   "pop": false,
+   "audio": "production/week-3/ep4-banned-e/audio/n3-end.mp3",
+   "caption": "Claude wins again! Thanks for picking E. Which letter should I ban next?",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [
+      0,
+      0,
+      3
+     ],
+     "y": 0.2,
+     "at": -0.3,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "THANKS @infinitezchingcutefficial-ij8",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "x": 0.5,
+     "y": 0.31,
+     "rot": -3,
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "at_word": 3,
+     "size": "S"
+    },
+    {
+     "type": "sticker",
+     "text": "COMMENT A LETTER",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "x": 0.5,
+     "y": 0.38,
+     "rot": 3,
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "at_word": 8
+    }
+   ]
+  }
+ ]
+}
