@@ -5,3 +5,6 @@ __pycache__/
 *.mov
 *.wav
 out/
+
+# Publish-time copies of brand/assets for the hub artifact
+hub/assets/
