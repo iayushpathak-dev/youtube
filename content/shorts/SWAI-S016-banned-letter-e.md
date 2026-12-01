@@ -8,10 +8,10 @@ objective: "Beat Banned T/A (1.0K+ in 5 h); target 2K views on day 1; comments w
 hypothesis: "Series callback ('cheated in Russian AGAIN') + requester shout-out on frame 1 holds 50%+ and gets the requester to share"
 title: "I Banned the Letter E. ChatGPT Cheated in Russian Again."
 hook: "Frame 1: ChatGPT card 'Wеdnеsday. 3 livеs.' with both Russian е's marked blue + REQUESTED BY sticker; narrator: 'ChatGPT cheated in Russian... again!'"
-production_status: PACKAGED
-approval_status: PROPOSED
-publish_date: "2026-12-02 18:30 IST (proposed)"
-video_url: ""
+production_status: PUBLISHED
+approval_status: APPROVED
+publish_date: "2026-12-02 17:00 IST"
+video_url: "https://youtube.com/shorts/MSXLlyTMcAU"
 experiments: [series-callback-hook]
 created: 2026-12-02
 updated: 2026-12-02
@@ -65,3 +65,9 @@ Every character line is a short version of its real reply (no new words). Voices
 
 ## Blocker (resolved 00:49 IST)
 - Voice files cannot be downloaded into this session: agent proxy refuses elevenlabsusercontent.com ("no rule or network setting allows this host"), although status/integrations.md records it as allowed on 2026-11-21.
+
+## Upload (2 Dec 01:20 IST)
+- Approval: Ayush 2 Dec 01:12 IST "krde schedule kal 5 pm" (read as 2 Dec 17:00 IST, before the 6:30 PM promise in the pinned-comment reply).
+- Uploaded via Ayush's Chrome (Studio channel UCa2_ah_ehFCOyIn_QUt8t-w) as MSXLlyTMcAU, scheduled 2 Dec 2026 17:00 GMT+05:30. Title, description, custom thumbnail, 14 tags, not made for kids. YouTube checks: no issues.
+- Still to do after it goes public: pinned comment, reply to @infinitezchingcutefficial-ij8 (show Ayush first), 1 h and 5 h checks vs Banned T (1.0K / 52.6%) and Banned A (1,141 views at 01:15 IST 2 Dec).
+- Note: publish time 17:00 differs from the checklist's 18:30 slot (Ayush's call for this video).

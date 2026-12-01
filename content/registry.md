@@ -22,4 +22,4 @@ Next free IDs: **SWAI-S017** (Short) · **SWAI-L002** (long-form)
 | SWAI-S013 | I Banned the Letter T. ChatGPT Deleted Tuesday. | AI Game Shorts | [ai-users, students] | PUBLISHED | APPROVED | 2026-11-30 | `content/shorts/SWAI-S013-banned-letter-t.md` |
 | SWAI-S014 | I Banned the Letter A. ChatGPT Cheated in Russian. | AI Game Shorts | [ai-users, students] | PUBLISHED | APPROVED | 2026-12-01 16:30 IST | `content/shorts/SWAI-S014-banned-letter-a.md` |
 | SWAI-S015 | AI gave me the wrong price. Here's the 5-second check I use now. | Discover (DEC-010 proposed) | [STU, PRO, BEG] | KILLED | REJECTED | 2026-12-02 | `content/shorts/SWAI-S015-five-second-ai-check-killed.md` |
-| SWAI-S016 | I Banned the Letter E. ChatGPT Cheated in Russian Again. | AI Game Shorts | [ai-users, students] | PACKAGED | PROPOSED | 2026-12-02 18:30 IST (proposed) | `content/shorts/SWAI-S016-banned-letter-e.md` |
+| SWAI-S016 | I Banned the Letter E. ChatGPT Cheated in Russian Again. | AI Game Shorts | [ai-users, students] | PUBLISHED | APPROVED | 2026-12-02 17:00 IST | `content/shorts/SWAI-S016-banned-letter-e.md` |
