@@ -8,7 +8,7 @@ objective: "Beat Banned T/A (1.0K+ in 5 h); target 2K views on day 1; comments w
 hypothesis: "Series callback ('cheated in Russian AGAIN') + requester shout-out on frame 1 holds 50%+ and gets the requester to share"
 title: "I Banned the Letter E. ChatGPT Cheated in Russian Again."
 hook: "Frame 1: ChatGPT card 'Wеdnеsday. 3 livеs.' with both Russian е's marked blue + REQUESTED BY sticker; narrator: 'ChatGPT cheated in Russian... again!'"
-production_status: SCRIPTED
+production_status: PACKAGED
 approval_status: PROPOSED
 publish_date: "2026-12-02 18:30 IST (proposed)"
 video_url: ""
@@ -59,5 +59,9 @@ Every character line is a short version of its real reply (no new words). Voices
 - Reply to the requester (show Ayush first): @infinitezchingcutefficial-ij8 Your letter E is live now! Your name is in the video.
 - Not made for kids. Upload copy under 3.7 MB. Related video: not the week-1 long video.
 
-## Blocker (2 Dec 00:50 IST)
+## Render (2 Dec 00:56 IST)
+- Speed 1.1 (Ayush, 00:50: "speed 1.1 krdena aaj"); narrator line n2 "Gemini used an E in four answers" dropped to stay under 35 s, OUT sticker moved to the chancs line. Final 31.4 s, 943 frames. Upload copy banned-e-upload.mp4 3.58 MB. Thumbnail production/week-3/ep4-banned-e/thumbnail.png.
+- Voices came in via Ayush (Chrome download + chat upload) because this session cannot reach elevenlabsusercontent.com; faster-whisper model download (huggingface) also blocked, so captions use the renderer's word-length timing.
+
+## Blocker (resolved 00:49 IST)
 - Voice files cannot be downloaded into this session: agent proxy refuses elevenlabsusercontent.com ("no rule or network setting allows this host"), although status/integrations.md records it as allowed on 2026-11-21.
