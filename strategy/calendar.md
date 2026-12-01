@@ -72,5 +72,5 @@ One remaining video per day, started when the creator says "bachi hui video bana
 ## Week 2 (planned 2026-12-01)
 | Date | Day | Slot | Content ID | Note | State |
 |---|---|---|---|---|---|
-| 2026-12-02 | Wed | Short | SWAI-S011 | 5-second AI check (hook-first, from L001 Round 2). File: final-short-8 | PLANNED |
+| 2026-12-02 | Wed | Short | ~~SWAI-S011~~ SWAI-S015 | KILLED 1 Dec (no characters, breaks DEC-024). Week-2 plan from the other session applies | KILLED |
 | 2026-12-05 | Sat | **Long** | SWAI-L002 | Topic pending creator approval (DEC-022). Needs recordings by ~Thu 3 Dec | PLANNED |

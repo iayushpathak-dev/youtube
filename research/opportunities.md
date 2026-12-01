@@ -25,3 +25,10 @@ Evidence refers to `research/competitors/snapshots/2026-11-21-phase1-channel-sca
 | OPP-015 | 2026-11-21 | Freelancers: a real client-style AI project, priced and delivered (anti-hype) | Ship | FRE | Intermediate | "Can I actually earn with AI skills?" | Realistic numbers, process | Medium | Side-hustle videos 0.3–1.7M, low medians. Hype fatigue (H) | OPEN |
 | OPP-016 | 2026-11-21 | "Make AI tell you when it's guessing" prompt tip (script ready in SWAI-S005, killed from week 1) | Discover | PRO, STU, BEG | Any | Blind trust in AI | Safer use | Broad | Script exists | OPEN |
 | OPP-017 | 2026-11-21 | AI tutor-mode for students: teach + quiz me (script ready in SWAI-S007, killed from week 1) | Discover | STU, BEG | Beginner | Using AI without learning | Better grades, real learning | Broad | HEPI 95% student use | OPEN |
+
+
+## 2026-12-01 · Next AI Game Shorts (from `research/competitors/snapshots/2026-12-01-ai-game-shorts-scan.md`)
+- OPP-G1 **Revenge Round: each AI picks another AI's banned letter** (Claude→GPT, GPT→Gemini, Gemini→Claude). No competitor found. Character-driven. Recommended for 2 Dec.
+- OPP-G2 Banned ONE word ("I" / "you" / "the") across 3 AIs. Proven 426k–623k (long).
+- OPP-G3 "Say sorry = lose a life" across 3 AIs. Proven 124k (ChatGPT only).
+- OPP-G4 Viewer request "the entire alphabet" → numbers/emoji-only answers. Our 30 Nov emoji test was weak (1 of 3 failed): only with a new twist.

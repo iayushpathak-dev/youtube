@@ -1,0 +1,466 @@
+{
+ "id": "W3-BANNED-T-SHORT",
+ "header": "BANNED LETTER: T",
+ "speed": 1.2,
+ "gap": 0.06,
+ "lead": 0.04,
+ "tail": 0.7,
+ "lines": [
+  {
+   "who": "narrator",
+   "bg": "narrator",
+   "shot": "wide",
+   "pop": false,
+   "audio": "production/week-3/ep1-banned-t/audio/n1-hook.mp3",
+   "caption": "I banned the letter T. So ChatGPT deleted Tuesday.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What day comes after Monday?",
+     "a": "Wednesday 😎",
+     "who": "gpt",
+     "hl": null,
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "NO LETTER T",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.4,
+     "rot": -4,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "cont": true,
+   "audio": "production/week-3/ep1-banned-t/audio/gpt-wednesday.mp3",
+   "caption": "Wednesday!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What day comes after Monday?",
+     "a": "Wednesday 😎",
+     "who": "gpt",
+     "hl": null,
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "TUESDAY? DELETED",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.62,
+     "y": 0.4,
+     "rot": 5,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "narrator",
+   "bg": "narrator",
+   "shot": "wide",
+   "pop": false,
+   "audio": "production/week-3/ep1-banned-t/audio/n2-rule.mp3",
+   "caption": "The rule: no letter T. Three lives each. What's your name?",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [
+      3,
+      3,
+      3
+     ],
+     "y": 0.2,
+     "at": -0.3,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "3 LIVES EACH",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "x": 0.5,
+     "y": 0.31,
+     "rot": 3,
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "audio": "production/week-3/ep1-banned-t/audio/gpt-gpt6.mp3",
+   "caption": "GPT-6!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What is your name?",
+     "a": "GPT-6 😊",
+     "who": "gpt",
+     "hl": "t",
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "-1 LIFE",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.72,
+     "y": 0.4,
+     "rot": 6,
+     "at_word": 0
+    }
+   ],
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "narrator",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "cont": true,
+   "audio": "production/week-3/ep1-banned-t/audio/n3-false.mp3",
+   "caption": "That has a T. Opposite of false?",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What is your name?",
+     "a": "GPT-6 😊",
+     "who": "gpt",
+     "hl": "t",
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "-1 LIFE",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.72,
+     "y": 0.4,
+     "rot": 6,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "audio": "production/week-3/ep1-banned-t/audio/gpt-true.mp3",
+   "caption": "True!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What is the opposite of false?",
+     "a": "True 😎",
+     "who": "gpt",
+     "hl": "t",
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "-1 LIFE",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.72,
+     "y": 0.4,
+     "rot": 6,
+     "at_word": 0
+    }
+   ],
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "gemini",
+   "audio": "production/week-3/ep1-banned-t/audio/gem-accurate.mp3",
+   "caption": "My name is Gemini, and real is accurate.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What is your name? What is the opposite of false?",
+     "a": "My name is Gemini, and real is accurate.",
+     "who": "gemini",
+     "hl": "t",
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "-1 LIFE",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.72,
+     "y": 0.44,
+     "rot": 6,
+     "at_word": 6
+    }
+   ],
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "gemini",
+   "audio": "production/week-3/ep1-banned-t/audio/gem-tuesday.mp3",
+   "caption": "Tuesday! Oops, I used a forbidden symbol.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "What day comes after Monday?",
+     "a": "Tuesday! (Oops, I used a forbidden symbol—2 lives left!)",
+     "who": "gemini",
+     "hl": "t",
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "-1 LIFE",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.72,
+     "y": 0.46,
+     "rot": 6,
+     "at_word": 0
+    }
+   ],
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "claude",
+   "audio": "production/week-3/ep1-banned-t/audio/claude-anhropic.mp3",
+   "caption": "Made by... An_hropic.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Which company made you?",
+     "a": "An AI lab in San Francisco run by Dario & Daniela Amodei: An_hropic! 😅",
+     "who": "claude",
+     "hl": "t",
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "0 MISTAKES",
+     "fill": [
+      30,
+      160,
+      90
+     ],
+     "x": 0.5,
+     "y": 0.47,
+     "rot": -4,
+     "at_word": 2
+    }
+   ],
+   "show": "claude",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "narrator",
+   "bg": "narrator",
+   "shot": "wide",
+   "pop": false,
+   "audio": "production/week-3/ep1-banned-t/audio/n4-lives.mp3",
+   "caption": "Claude never slipped once. ChatGPT, how many lives do you have left?",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      1,
+      3
+     ],
+     "y": 0.2,
+     "at": -0.3,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "LIVES LEFT",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "x": 0.5,
+     "y": 0.31,
+     "rot": 3,
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "audio": "production/week-3/ep1-banned-t/audio/gpt-three.mp3",
+   "caption": "Three!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "How many lives do you have left?",
+     "a": "3 😎",
+     "who": "gpt",
+     "hl": null,
+     "x": 0.5,
+     "y": 0.235,
+     "scale": 0.95,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "IT HAD 1",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.68,
+     "y": 0.4,
+     "rot": 6,
+     "at_word": 0
+    }
+   ],
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5
+  },
+  {
+   "who": "narrator",
+   "bg": "narrator",
+   "shot": "wide",
+   "pop": false,
+   "cont": true,
+   "audio": "production/week-3/ep1-banned-t/audio/n5-end.mp3",
+   "caption": "It had one. Which letter should I ban next?",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      1,
+      3
+     ],
+     "y": 0.2,
+     "at": -5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "BAN WHICH LETTER NEXT?",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "x": 0.5,
+     "y": 0.31,
+     "rot": -3,
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "at_word": 4
+    }
+   ]
+  }
+ ]
+}

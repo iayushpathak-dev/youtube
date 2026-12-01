@@ -1,5 +1,5 @@
 ---
-id: SWAI-S011
+id: SWAI-S015
 format: short
 topic: "The 5-second check before you trust an AI answer (from L001 Round 2)"
 segments: [STU, PRO, BEG]
@@ -8,8 +8,8 @@ objective: reach
 hypothesis: "If a Short opens on the real wrong price in the first second (not a title card), average % viewed beats the week-1 Shorts (49–63%)."
 title: "AI gave me the wrong price. Here's the 5-second check I use now."
 hook: "ChatGPT told me this laptop costs sixty-six thousand. Its own link said seventy-eight."
-production_status: EDITED
-approval_status: PROPOSED
+production_status: KILLED
+approval_status: REJECTED
 publish_date: "2026-12-02"
 video_url: ""
 experiments: ["hook-first opening (no title card in second 1)"]
@@ -35,3 +35,5 @@ Spec: `production/shorts/SWAI-S011.json` (hook-first: second 1 is the real wrong
 |---|---|---|---|---|---|---|---|---|
 
 ## Lessons learned
+
+> **KILLED 2026-12-01:** made on an out-of-date branch. It has no animated characters (breaks DEC-024) and first reused the ID S011, which belongs to the published week-2 teaser. Not for upload.

@@ -4,6 +4,20 @@
 
 **Last updated:** 2026-11-21 · **Phase:** 2, **Launch week production**: The AI Showdown (DEC-019). Long-form SWAI-L001 (~8–9 min, game show, jokes) on Tue 2026-11-24 19:30 IST + 7 Shorts cut from it (S001 Sun 11-22 → S010 Sat 11-28). Scripted, awaiting the creator's review + recording (test **Sunday**).
 
+## Update 2026-11-29 evening
+- **Characters recorded** (DEC-024): GPT, GEMINI, CLAUDE + narrator, from the creator's ElevenLabs flow `dbpZ9LLhfBGuGvOCm56y`. Spec, prompts and prompt rules: `brand/characters.md`.
+- **Week 2 character scripts**: Character intro Short, Roast Battle Short, R1 character lines (`production/week-2/week-2-scripts.md`, top section).
+- **Voices set**: CLAUDE = creator, GPT = `ac8mWqm1ZDpHX0WWg7Ca`, GEMINI = Annika `j08RBkJwvXYv5AZ961JE` (`brand/characters.md`).
+- Next: creator adds `brand/assets/characters/cast-sheet-v1.png` (download from the flow). Approve DEC-026 (intro first, week shifts a day). Decide the narrator voice.
+
+## Update 2026-11-29 (this supersedes older "pending" items below where they conflict)
+- Week 1 published (teaser 11-23, R1–R5 11-24..11-27, long video premiered Sat 11-28). Week-1 data and learnings: `learning/lessons.md` LES-008, `production/week-2/learning-log.md`.
+- Week 2 kit, scripts, planted-bug files, recording brief: `production/week-2/`. R1 test run done 11-29 (10/10/10 tie, `production/week-2/scores.md`).
+- **New rule DEC-024: animated character videos only, characters introduced first.** R1 motion-graphics Short uploaded as a **private draft only (not scheduled)**, to be remade with characters.
+- DEC-025: one voice per character; waiting for 2 more ElevenLabs voice IDs.
+- **Blockers:** ~~character spec~~ (recorded); ~~cast sheet PNG~~ (added 29 Nov); ~~voice IDs~~ (set); Chrome extension disconnects often (Studio tasks), Windsor data lags 1–2 days.
+- Pending on the channel (needs Chrome): pin R3 + final-scores comments, link Shorts to long video, fix R5 pinned comment time.
+
 ## Channel state (FACT, Windsor.ai, 2026-11-21)
 0 subscribers · 0 public videos · 0 views · About description empty. Brand v2 files ready in `brand/assets/` (v1 archived). Not yet uploaded.
 
@@ -22,16 +36,6 @@
   - Monetization v2 proposal (`strategy/proposals/2026-11-21-monetization-v2.md`).
   - Decisions DEC-011..016 proposed. Lessons LES-004..006.
 - 2026-11-21 · **Brand identity v2 final** (DEC-005/006 approved by the creator): new logo, banner, watermark, About text + keywords. Awaiting upload.
-
-### 2026-11-23 (late)
-- **SWAI-L001 fully scored:** ChatGPT 40 · Claude 41 · **Gemini 44** (Round 5: 10/10/10).
-- **DEC-023 APPROVED:** long-form moves to **Saturday**. L001 → Sat 28 Nov, L002 → Sat 5 Dec. CLAUDE.md, identity, calendar updated.
-- S001 + S002 re-voiced with "Saturday" and re-rendered. **S006 (Round 2) rendered** (46 s). All three sent to the creator in chat. Drive upload is not possible from Claude (4.2 MB per-call limit), so the creator moves them to Drive `Shorts`.
-- S008 (Round 4) and S009 (Round 5) rendered and sent the same evening: **5 Shorts ready** (S001, S002, S006, S008, S009).
-- **Word-level sync (2026-11-23, Whisper):** replaces the pause method below; S002, S006, S008, S009 (and S001 for re-use) re-rendered.
-- **Sound sync fix (2026-11-23, superseded):** `render_short.py` now cuts each scene where its own line ends: every scene carries its narration (`say`), and the cut snaps to the real pause in the voice (ffmpeg silencedetect). All 5 Shorts re-rendered (S001 is already uploaded; its old render stays on YouTube).
-- **DEC-024:** Shorts start today (Mon 23: S001), S009 moves to Fri 27, S010 to Sun 29.
-- **Next (when the creator says "bachi hui video bana"):** Day 1 L001 long video → Day 2 S003 → Day 3 S010. Then L002 (needs DEC-022). DEC-022 (L002 topic) needs approval this week.
 
 ## Pending approvals (see `status/decisions.md`). Phase 2 is blocked on the first five.
 | ID | Topic | Claude's recommendation |
@@ -68,19 +72,48 @@
 ## Branch
 The working branch is `claude/adoring-pasteur-aywagg`. The repo's default branch is `claude/gifted-gates-6r6omc` (no `main`). PR #1 merged. Phase 1 work is on the working branch. Merging needs a new PR when the creator asks.
 
-### Research 2026-11-23: new fast-growing AI channels
-- `research/competitors/snapshots/2026-11-23-new-fast-growing-ai-channels.md`: 3 confirmed new channels (InRecord, AI by Alex, Theo) and 3 probable ones. Main lessons (HYPOTHESES): growth came from long-form, not Shorts; story or curiosity titles; one concrete outcome plus the year in the title; beginner AI agents is a proven topic (supports DEC-022). Re-scan in ~4 weeks to measure real growth.
+## 2026-11-29 17:40 IST: teaser production
+- FACT: 7 teaser voice lines generated in ElevenLabs flow dbpZ9LLhfBGuGvOCm56y (eleven_v4, 2 takes each, ~776 credits). Take 1 of each pinned as audio nodes "Teaser L1..L7" (total 26.4s).
+- FACT: ElevenLabs plan = Starter, ~9.8k of 40k credits left (account_get_usage, 2026-11-29). Seedance 2.5 lip-sync shot estimate: 6s 720p = 16,806 credits, 6s 480p = 7,814 credits. A full 7-shot animated teaser does not fit the plan.
+- Video nodes "Teaser S1 GEMINI -1000" (720p) and "(cheap test)" (480p) are wired (cast sheet as reference image + L1 audio), NOT run.
+- ~~BLOCKER~~ resolved 17:40–17:50 IST: no upgrade (creator), still + motion render; files downloaded and stored (see below).
+- 2026-11-29 17:40 IST, creator: "nhi abhi nhi upgrade krna bro chala lega tu 9.8k se is week". No ElevenLabs upgrade. Week 2 budget plan: ElevenLabs for voice only, 1 take per line, no video generations; video = local still + motion render. Estimate: Shorts lines ~1.5k credits, long video narration ~5.5k (≈1 credit/char/take, observed today), ~2.5k buffer. Credits reset ~22 Dec.
+- 2026-11-29 17:50 IST: cast sheet + 7 teaser MP3s downloaded (Chrome, creator's ElevenLabs account) and staged. Cast sheet and 3 transparent cutouts committed to `brand/assets/characters/` (GPT hoodie logo-like emblem replaced with a lightning bolt). Backup in Drive: Week 2 - Coding Showdown → `3 - Characters (cast sheet + cutouts)` and `4 - Teaser 29 Nov (character voices)` (MP3s live in Drive, not git). ElevenLabs balance after voices: 8,855 credits.
+- Next: render the 25s teaser with `render_short.py` (character mode), show the creator, then upload only after approval.
+- 2026-11-29 18:05 IST: teaser draft 1 rendered: `out/W2-TEASER-29NOV/W2-TEASER-29NOV.mp4` (24.5s, 1080x1920, 9.5 MB). New free renderer `production/shorts/render_character_short.py` + spec `production/week-2/teaser/teaser-29nov.json`. New theme "Sticker Stage" (fonts in `brand/fonts/`, OFL). Characters upscaled 4x (EDSR). Sent to the creator for review. NOT uploaded/scheduled (needs approval).
+- Drive upload of the MP4 failed: connector limit ~3 MB per file. The creator saves it from chat to Drive `2 - Final edits` after approval.
+- 2026-11-29 18:10 IST, creator on draft 1: "mazza nhi aara ... anime character bolna chaheye ... introduce karao ... hooks peh dhyan doh ... bahut basic". v2 made: intro format (GEMINI introduces herself, GPT and CLAUDE with PLAYER 1/2/3 cards + stat bars), lip-sync mouths (3 shapes from the voice loudness) + blinks drawn on the 4x art (`brand/assets/characters/face-rig.json`), hook header "3 AIs · 5 CODING TRAPS · 1 WINNER". Output `out/W2-TEASER-29NOV-v2/W2-TEASER-29NOV-v2.mp4` (26.7s). Spec `production/week-2/teaser/teaser-29nov-v2.json`. GPT chest panel at 4x redrawn (clean bolt, aglets).
+- BLOCKER (FACT, 18:10 IST): ElevenLabs account tier changed from `starter` to `payg` between 17:40 and 18:10 (account_get_usage). New TTS with the instant clones (GPT `ac8mWqm1ZDpHX0WWg7Ca`, CLAUDE `pm90bpkUxKb7610rgiaR`) now fails: "Instantly cloned voices are not available on your current plan". Annika (library voice, GEMINI) still works. v2 reuses existing GPT/CLAUDE takes. The creator must check the ElevenLabs subscription. Claude only clicked "Remind Me Later" on an upgrade popup.
+- 2026-11-29 18:22 IST creator: v2 "theek hai for start", asked if it will work. 18:23: wants a separate narrator voice, characters speak only in their turn. Teaser v4 made (`production/week-2/teaser/teaser-29nov-v4.json`, `out/W2-TEASER-29NOV-v4/`, 24.95 s): narrator hook first, PLAYER 1/2/3 intros, CTA. Narrator = Tyler (library voice, DEC-027 PROPOSED). Analysis: `reports/research/2026-11-29-character-format-analysis.md`. Round reorder proposed (DEC-028). ElevenLabs credits used today after 17:40: ~800.
+- 2026-11-29 ~18:52 IST: **SWAI-S011 published** (creator approval 18:47 "Ok upload kro…"): https://youtube.com/shorts/voaWqqi-bw4. Title, description with disclaimer, AI-use = Yes, English subtitles, related video = SWAI-L001, pinned comment. Studio snapshot same time: 8 subscribers, 997 views / 28 days.
+- Next: pull 24 h data (Studio viewed-vs-swiped is creator-only). Round 1 Short for 30 Nov needs DEC-027/028 answers + ElevenLabs plan fix for GPT/CLAUDE voices.
+- 2026-11-29 ~19:50 IST: R4 test run in Chrome on ChatGPT / Claude (incognito) / Gemini: 10/10/10 tie, verified with Jest (scores.md). Round-1 Short SWAI-S012 rendered (31.2 s) with real screenshots + terminal hook. PROPOSED for Mon 30 Nov ~18:30 IST, waiting for creator approval.
+- 2026-11-29 ~20:08 IST: SWAI-S012 (Round 1, -₹1000 bug, v2) **scheduled** for Mon 30 Nov 19:00 IST: https://youtube.com/shorts/Znl7ItOR29g (creator approval 20:03). Subtitles + related video set. Pinned comment will be posted by a scheduled task at 19:03 IST (comments need the video to be public). Teaser SWAI-S011 at 20:08: 144 views, 3 comments.
+- 2026-11-29 20:11 IST: creator shared an ElevenLabs **credit note** ₹10,280.16 (DCXWMIRD-0002-CN-01, for invoice DCXWMIRD-0002, memo "Subscription cancellation due to unpaid invoices"). FACT: ₹8,712 × 1.18 GST = ₹10,280.16, which matches Pro monthly ($99 ≈ ₹8,712) + GST (HYPOTHESIS that the invoice was a Pro upgrade). An unpaid invoice → subscription cancelled → account on Pay as you go (subscription page, 20:12) → instant clones blocked. A credit note cancels the invoice, it is not a charge. Claude only clicked "Remind Me Later" on the Creator upsell popup this session. Creator to check bank/card for any debit; cheapest plan with Instant Voice Cloning = Starter (subscription page 20:12: ₹528/mo monthly, ₹440/mo annual).
+- 2026-11-29 ~20:18 IST: Drive "Week 2 - Coding Showdown" synced: `2 - Final edits` (backup copies ~3 MB of SWAI-S011 and SWAI-S012, smaller than the uploaded files because the Drive connector takes ~3.1 MB max), `3 - Characters` (+ gpt/gemini/claude@4x.png), `4 - Teaser 29 Nov` (+ v2 GEMINI lines, v4 narrator lines), new `5 - Round 1 minus 1000 bug (30 Nov)` (7 voice lines, 3 answer screenshots, scores.md). Full-quality masters stay in `out/` (not in git).
+- 2026-11-29 20:26 IST: creator bought Starter again. FACT (account_get_usage 20:27): tier starter, 39,075 credits, 2 voice slots used. Clone test OK: CLAUDE (pm90) "A negative price means you pay the customer. I'd fix that first." and GPT (ac8m) "Both bugs! And a free interview tip. You're welcome!" both generated (flow dbpZ9…, generations Yc2JOK4uq0GUVkic04Er, 2Pzc4gwolyU3C88WWQqH). Blocker on GPT/CLAUDE voices cleared. Support email about the cancelled earlier payment drafted for the creator to send.
 
-### Upload file names (creator's request, 2026-11-23)
-Files sent to the creator use simple names (copies in `out/upload/`, git-ignored): final-short-1 = S001 (Mon 23, uploaded) · final-short-2 = S002 (Tue 24) · final-short-3 = S006 (Wed 25) · final-short-4 = S008 (Thu 26) · final-short-5 = S009 (Fri 27) · final-long-video-1 = L001 (Sat 28) · final-short-6 = S003 (Sat 28, after L001) · final-short-7 = S010 (Sun 29). Each thumbnail has the same name with `.jpg`. Keep this pattern for future videos (final-long-video-2 = L002).
+## 2026-11-30 10:30 IST: Master Checklist
+- Creator rule: every YouTube task starts and ends on `content/workflows/checklist.md` (mirror: https://claude.ai/artifact/3aAHrA4hHYJADMfBJgKceC). Day-1 analysis after each video updates it.
+- New lessons LES-016..019 (teaser 487 views in ~16 h; duplicate teaser made private; off-time upload; YPP 2027 thresholds + inauthentic-content policy).
+- Open gap: renderer speed is 1.08x, creator wants ~1.15x. Fix before the next render.
+- Next: tomorrow's Short (1 Dec) built against the checklist; real tests run by Claude in Chrome.
 
-### 2026-11-24
-- S002 uploaded and scheduled (Tue 24, 18:30 IST) by the creator from the phone. Title initially missing (showed the date); creator told to fix it in Studio.
-- Music + SFX added to final-short-3..7 and final-long-video-1 (details: `brand/voice-clone.md`). S001/S002 stay without music as the comparison. ElevenLabs credits after this: ~17,500 of 40,000 left this cycle.
-- 2026-11-24 · Comments on S001 (FACT, creator screenshot): @hasanabdelhamid "GEMINI!!!" (creator replied: "I'll add a test in your name on Saturday. What task do you want Gemini to crush?"), @proxsher "Look a round is done but still gemini" (with a Gemini image). **Open promise:** a viewer test for @hasanabdelhamid. L001 is already final, so deliver it as a separate Short or inside L002 once they name a task. Rule from now: don't promise content in replies before checking it can be delivered.
+## 2026-12-01 ~18:00 IST: AI team set up
+- Creator asked for a CEO + 5-agent team. Added `.claude/agents/` (idea-scout, scriptwriter, video-creator, analyst, shipper) and `content/workflows/team.md` (daily loop, 3 approval gates). Main session = CEO.
+- Merged `origin/research` (S013/S014, week-3) into this branch so agents read the latest state.
+- FACT (Windsor cached, read ~18:00 IST 1 Dec): S014 Banned A IM3chmGYl_k is **public**, 72 views, 1 like, 1 comment. S013 Banned T: 1,285 views, 12 likes, 9 comments.
+- 2026-12-01: **Artifacts → repo sync.** The Master Checklist Doc (3aAHrA4hHYJADMfBJgKceC) held work missing from the repo: Research & Data §11–16 (PROMPT PANIC analysis, AI Game Night plan, game checklist, format tests, Letter O plan) → `reports/research/2026-11-30-research-and-data.md`; Learnings-log rows → LES-020..025; extra rules (viewer shout-out, first hour, after publishing) → `content/workflows/checklist.md`; Channel Decisions board D-001..006 (19 Nov) → `status/decisions.md` as history.
+- OPEN (from the Doc §15/16): Round 1 −₹1000 Short is scheduled for 2 Dec; its description says "Round 2 tomorrow at 6:30 PM IST". Fix before it goes live, or move it. Also check 2 Dec vs the Letter O plan (one upload per day).
+- 2026-12-01 ~19:00 IST, Ayush: "2 dec wali delete krde" (Round 1 −₹1000 Short). Not done by Claude: Windsor has no delete action, and `update_video_details` (privacy → private) refused both 2QAzmwu5TkU and Znl7ItOR29g ("does not exist or is not on the connected channel"; Windsor only acts on videos its read returns, i.e. not scheduled/private ones). Chrome/Studio not available. Ayush deletes it in Studio. FACT (list_actions 1 Dec): Windsor YouTube now offers `upload_video` (public URL, ≤100 MB, publish_at) and `update_video_details`; check this for the Shipper agent.
+- 2026-12-01 ~19:30 IST: research for 2 Dec Short: `research/competitors/snapshots/2026-12-01-ai-game-shorts-scan.md`, OPP-G1..G4 in `research/opportunities.md`. Recommended: Revenge Round (AI picks another AI's banned letter), ≤25 s. Waiting for creator approval + real tests (needs Chrome on ChatGPT/Gemini/Claude).
 
-### 2026-12-01
-- First real analytics (Windsor): Shorts 49–63% avg viewed (good), long video 25 views / 18.7% (weak). See `analytics/channel-log.md`.
-- S011 (final-short-8) made for Wed 2 Dec: 32 s, hook-first.
-- Creator asked Claude to open their YouTube Studio: **not possible yet**: no computer is connected (Remote Control lists no folders). Setup steps were given on 2026-11-25.
-- Urgent: DEC-022 (L002 topic) still PROPOSED; L002 is due Sat 5 Dec and needs recordings.
+## 2026-12-01 ~20:30 IST: merged `claude/adoring-pasteur-aywagg` (work from 23 Nov to 1 Dec in another session)
+That session worked from an older state and did not see week 2. What it adds:
+- **Tools:** `production/shorts/render_short.py` gained Whisper word-level voice sync (`production/shorts/words.py`, faster-whisper base.en; needs huggingface hosts, allowed 23 Nov), a landscape (1920x1080) long-form mode, and a music bed + auto SFX mix (`brand/audio/`: `bed-gameshow.mp3` + ding/buzzer/whoosh/drumroll/scratch, all ElevenLabs generations). Details: `brand/voice-clone.md` "Music and sound effects".
+- **Research:** `research/competitors/snapshots/2026-11-23-new-fast-growing-ai-channels.md` (InRecord, AI by Alex, Theo; lesson: new AI channels grew on long-form, story titles, beginner AI agents).
+- **Analytics:** `analytics/channel-log.md` 2026-12-01 table (Windsor through ~29 Nov): Shorts 49–63% avg viewed, long video L001 25 views / 18.7% avg viewed.
+- **Decisions:** its DEC-023 (long-form on Saturday) and DEC-024 (Shorts from Mon 23 Nov) are now **DEC-030 / DEC-031** (number clash).
+- **Killed:** its 1 Dec "5-second AI check" Short (motion graphics, no characters) breaks DEC-024 (animated characters only) and reused the ID S011, so it is now **SWAI-S015, KILLED**, not for upload.
+- Control Center: the old artifact link was gone on 1 Dec; it was republished by that session at https://claude.ai/artifact/2PuMsygpQf9PwQvSaWUREh. Check which link the creator uses (the checklist mirror is a separate artifact).
+

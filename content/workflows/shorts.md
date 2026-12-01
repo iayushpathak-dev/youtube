@@ -14,3 +14,12 @@
 | 10. Performance pull at +48 h and +7 d → Performance table; lesson if notable | Claude | Performance, LES-### | — |
 
 Quality bar: the hook lands in the first 1–2 s, there is one idea per Short, captions are readable, it ends with a payoff, and every claim is fact-checked with a source in Research.
+
+## Character Shorts (from 2026-11-29, DEC-024): `production/shorts/render_character_short.py`
+1. Write the lines in the week's script file. Generate each line in ElevenLabs (voice only, 1 take, eleven_v4) with the character's voice (`brand/characters.md`).
+2. Download the MP3s into `production/week-<n>/<short>/audio/` and back them up to Drive (Week folder).
+3. Write a spec JSON (example: `production/week-2/teaser/teaser-29nov.json`): per line `who`, `audio`, `shot` (solo or wide), `x`, `caption`, `props` (sticker, traps, checklist, scoreboard; timed with `at` or `at_word`).
+4. Preview stills: `PREVIEW=0,L1,L2 python3 production/shorts/render_character_short.py <spec>` → `out/<id>/preview_*.png`.
+5. Full render: same command without PREVIEW → `out/<id>/<id>.mp4` (1080x1920, 30 fps, x264 CRF 16, AAC 192k, loudness -14 LUFS).
+Theme "Sticker Stage": paper background, halftone dots + scrolling outlined name in the speaker's colour, vector stickers (no emoji), white caption card left of the Shorts UI buttons, word highlight in the speaker's colour.
+Speed 1.08x pitch-safe, silence trimmed, 0.10 s between lines (no dead air). Music bed and SFX are synthesized in the script (original, no licensing).

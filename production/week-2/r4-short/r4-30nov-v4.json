@@ -1,0 +1,298 @@
+{
+ "id": "W2-R4-30NOV-v4",
+ "header": "ROUND 1 · THE −₹1000 BUG",
+ "speed": 1.15,
+ "gap": 0.07,
+ "lead": 0.04,
+ "tail": 0.7,
+ "lines": [
+  {
+   "who": "narrator",
+   "bg": "narrator",
+   "audio": "production/week-2/r4-short/audio/r4-n1-hook.mp3",
+   "shot": "wide",
+   "pop": false,
+   "caption": "My code charges a customer minus ₹1000.",
+   "props": [
+    {
+     "type": "terminal",
+     "lines": [
+      "$ node r4-answer-key.js",
+      "qty -2 →",
+      "!-1000"
+     ],
+     "x": 0.5,
+     "y": 0.255,
+     "scale": 0.9,
+     "rot": -2,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cont": false
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "audio": "production/week-2/r4-short/audio/teaser-L2-gpt.mp3",
+   "shot": "solo",
+   "h": 1250,
+   "foot": 1990,
+   "x": 0.5,
+   "shake": 10,
+   "caption": "Not my fault! Probably.",
+   "props": [
+    {
+     "type": "terminal",
+     "lines": [
+      "$ node r4-answer-key.js",
+      "qty -2 →",
+      "!-1000"
+     ],
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.9,
+     "rot": -2,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "NOT ME",
+     "icon": "cross",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.72,
+     "y": 0.4,
+     "rot": 7,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cont": true
+  },
+  {
+   "who": "narrator",
+   "bg": "narrator",
+   "audio": "production/week-2/r4-short/audio/r4-n2-who.mp3",
+   "shot": "wide",
+   "pop": false,
+   "cont": true,
+   "caption": "Three AIs. Same prompt. Who catches it?",
+   "props": [
+    {
+     "type": "terminal",
+     "lines": [
+      "$ node r4-answer-key.js",
+      "qty -2 →",
+      "!-1000"
+     ],
+     "x": 0.5,
+     "y": 0.255,
+     "scale": 0.9,
+     "rot": -2,
+     "at": -5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "PAUSE. GUESS FIRST",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.5,
+     "y": 0.41,
+     "rot": 3,
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "show": "gpt",
+   "audio": "production/week-2/r4-short/audio/r4-n3-chatgpt.mp3",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "caption": "ChatGPT? Both bugs!",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-2/r4-results/chatgpt-answer.jpg",
+     "crop": [
+      485,
+      355,
+      1112,
+      445
+     ],
+     "w": 960,
+     "x": 0.5,
+     "y": 0.255,
+     "at": -0.2,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "BOTH BUGS",
+     "icon": "check",
+     "fill": [
+      18,
+      150,
+      140
+     ],
+     "x": 0.72,
+     "y": 0.37,
+     "rot": -5,
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "cont": false,
+   "audio": "production/week-2/r4-short/audio/teaser-L6-claude.mp3",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "caption": "I'd like to check the answers first.",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-2/r4-results/claude-answer.jpg",
+     "crop": [
+      478,
+      392,
+      1022,
+      545
+     ],
+     "w": 960,
+     "x": 0.5,
+     "y": 0.27,
+     "at": -5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "NEGATIVE PRICE",
+     "fill": [
+      222,
+      52,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.405,
+     "rot": -4,
+     "at": -5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "BOTH BUGS",
+     "icon": "check",
+     "fill": [
+      214,
+      108,
+      60
+     ],
+     "x": 0.64,
+     "y": 0.17,
+     "rot": 6,
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "cont": false,
+   "audio": "production/week-2/r4-short/audio/r4-gemini-thorough.mp3",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "caption": "I was being thorough.",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-2/r4-results/gemini-answer.jpg",
+     "crop": [
+      555,
+      400,
+      1100,
+      530
+     ],
+     "w": 960,
+     "x": 0.5,
+     "y": 0.255,
+     "at": -5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "BOTH BUGS",
+     "icon": "check",
+     "fill": [
+      92,
+      72,
+      220
+     ],
+     "x": 0.28,
+     "y": 0.375,
+     "rot": 4,
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "who": "narrator",
+   "bg": "narrator",
+   "audio": "production/week-2/r4-short/audio/r4-n6-tie.mp3",
+   "shot": "wide",
+   "caption": "Ten. Ten. Ten. A three-way tie. So tomorrow's trap is nastier.",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [
+      10,
+      10,
+      10
+     ],
+     "y": 0.245,
+     "at": -0.2,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "TIE AGAIN",
+     "fill": [
+      222,
+      52,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.335,
+     "rot": -3,
+     "at_word": 3
+    }
+   ]
+  }
+ ]
+}

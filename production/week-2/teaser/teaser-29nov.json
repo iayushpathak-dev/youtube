@@ -1,0 +1,249 @@
+{
+ "id": "W2-TEASER-29NOV",
+ "header": "WEEK 2 · CODING SHOWDOWN",
+ "speed": 1.08,
+ "gap": 0.1,
+ "lead": 0.1,
+ "tail": 0.9,
+ "lines": [
+  {
+   "who": "gemini",
+   "audio": "production/week-2/teaser/audio/teaser-L1-gemini.mp3",
+   "shot": "solo",
+   "x": 0.4,
+   "caption": "This code charges a customer minus 1000 rupees.",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "BILL TOTAL",
+     "size": "S",
+     "fill": [
+      255,
+      255,
+      255
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.72,
+     "y": 0.255,
+     "rot": -4,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "−₹1000",
+     "fill": [
+      222,
+      52,
+      64
+     ],
+     "x": 0.72,
+     "y": 0.32,
+     "rot": 5,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "audio": "production/week-2/teaser/audio/teaser-L2-gpt.mp3",
+   "shot": "solo",
+   "x": 0.4,
+   "shake": 9,
+   "caption": "Not my fault! Probably.",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "NOT ME",
+     "icon": "cross",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.73,
+     "y": 0.3,
+     "rot": 7,
+     "at_word": 0
+    },
+    {
+     "type": "sticker",
+     "text": "probably...",
+     "size": "S",
+     "fill": [
+      255,
+      255,
+      255
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.72,
+     "y": 0.38,
+     "rot": -5,
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "audio": "production/week-2/teaser/audio/teaser-L3-claude.mp3",
+   "shot": "solo",
+   "x": 0.6,
+   "caption": "Before we blame anyone, there are five traps hidden this week.",
+   "props": [
+    {
+     "type": "traps",
+     "y": 0.235,
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "audio": "production/week-2/teaser/audio/teaser-L4-gemini.mp3",
+   "shot": "solo",
+   "x": 0.36,
+   "caption": "Five coding tasks. Same prompt. No re-runs.",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "5 TASKS",
+     "icon": "doc",
+     "size": "S",
+     "x": 0.73,
+     "y": 0.25,
+     "rot": -5,
+     "at_word": 0
+    },
+    {
+     "type": "sticker",
+     "text": "SAME PROMPT",
+     "icon": "repeat",
+     "size": "S",
+     "fill": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.7,
+     "y": 0.315,
+     "rot": 4,
+     "at_word": 3
+    },
+    {
+     "type": "sticker",
+     "text": "NO RE-RUNS",
+     "icon": "cross",
+     "size": "S",
+     "fill": [
+      222,
+      52,
+      64
+     ],
+     "x": 0.72,
+     "y": 0.38,
+     "rot": -3,
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "audio": "production/week-2/teaser/audio/teaser-L5-gpt.mp3",
+   "shot": "solo",
+   "x": 0.38,
+   "caption": "Easy! I'll win all five. Absolutely!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "100% SURE",
+     "icon": "bolt",
+     "x": 0.72,
+     "y": 0.3,
+     "rot": -6,
+     "at_word": 0
+    },
+    {
+     "type": "sticker",
+     "text": "5 / 5",
+     "size": "S",
+     "fill": [
+      255,
+      255,
+      255
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.76,
+     "y": 0.38,
+     "rot": 5,
+     "at_word": 4
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "audio": "production/week-2/teaser/audio/teaser-L6-claude.mp3",
+   "shot": "solo",
+   "x": 0.36,
+   "caption": "I'd like to check the answers first.",
+   "props": [
+    {
+     "type": "checklist",
+     "items": [
+      "READ THE CODE",
+      "RUN THE TESTS",
+      "THEN ANSWER"
+     ],
+     "x": 0.7,
+     "y": 0.235,
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "audio": "production/week-2/teaser/audio/teaser-L7-gemini.mp3",
+   "shot": "wide",
+   "caption": "Round one, tomorrow. Pick your fighter.",
+   "props": [
+    {
+     "type": "scoreboard",
+     "y": 0.245,
+     "at": -0.3,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "ROUND 1 · TOMORROW",
+     "size": "S",
+     "fill": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.5,
+     "y": 0.335,
+     "rot": -2,
+     "at_word": 0
+    }
+   ]
+  }
+ ]
+}

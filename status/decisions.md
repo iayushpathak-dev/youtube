@@ -169,20 +169,74 @@ Never delete entries. Mark superseded ones with `SUPERSEDED by DEC-###`.
 - **Approval record:** The creator: "kalse shorts dalenge next tuesday we upload long video and next tuesday ke liye bhi content decide kr is week sirf shorts dalenge… after this tuesday we have next 2 tuesday content videos and shorts".
 - **Status:** APPROVED → calendar updated (`strategy/calendar.md`).
 
-### DEC-022: Topic for SWAI-L002 (now Sat 2026-12-05, see DEC-023)
+### DEC-022: Topic for SWAI-L002 (Tue 2026-12-08)
 - **Recommendation:** "Build your first useful AI agent, no code (an engineer's honest test)" (OPP-007). Evidence: Jeff Su "AI Agents, Clearly Explained" 5.79M, Metics "Build Your First AI Agent (No Coding)" 877K. It fits the Automate pillar and is the natural next step after the showdown. Alternative: OPP-008 "Learn 80% of Claude Code for non-developers".
 - **Status:** PROPOSED.
 
-- **New evidence (2026-11-23):** new fast-growing channels confirm demand for beginner AI agent videos (Theo - Dawnspire Academy: 6 videos, 14,700 subs; Ed Hill "Build Your First AI Agent in 18 Minutes | No-Code" 91K views). See `research/competitors/snapshots/2026-11-23-new-fast-growing-ai-channels.md`. Still PROPOSED until the creator approves.
+### DEC-023: Week 2 = "3 AIs, 1 Coding Task" showdown; edit rules from week-1 data
+- **Date:** 2026-11-25 → 2026-11-27
+- **Description:** Week 2 (teaser Sun 11-29, R1–R5 Mon 11-30 → Fri 12-04, long video Sat 12-05) is a coding showdown with planted, verifiable bugs (`production/week-2/week-2-kit.md`). Edit rules: 1.15x speed, burned-in captions, low music under the voice, frame 1 = the broken result, CTA matches the publish date. Week 1 stays unedited as the baseline.
+- **Approval record:** The creator: "Hume 15% fast chalani hogi video" · "krle jo bhi suitable ho" · "tu khud he choose krle".
+- **Status:** APPROVED → IN PROGRESS.
 
-### DEC-023: Long-form publishing day moves from Tuesday to Saturday
+### DEC-024: Every video from now on uses animated characters (introduce the characters first)
+- **Date:** 2026-11-29
+- **Description:** From now on the channel uploads only animated videos built around the channel's own characters. The characters must be introduced to viewers first (an intro Short) before the rounds. The R1 Short that was rendered without characters (motion graphics only) is **not scheduled**. It sits in Studio as a private draft and will be remade with the characters.
+- **Approval record:** The creator, 2026-11-29: "from now we only updload animation video first we need to introduce our characater that we have … from now everything with animation character got it?"
+- **Open:** The character designs and names were discussed outside this repo and are **not recorded here yet**. They need to be added to `brand/characters.md` before production.
+- **Update 2026-11-29:** The creator shared the ElevenLabs flow `dbpZ9LLhfBGuGvOCm56y` ("these are charactrer please store in a github and all those are saved in a week 2 script"). Roster recorded in `brand/characters.md`: GPT, GEMINI, CLAUDE (+ narrator). Character intro, Roast Battle and R1 character lines added to `production/week-2/week-2-scripts.md`. Cast sheet PNG still to be added to `brand/assets/characters/` (ElevenLabs downloads are blocked from Claude's workspace).
+- **Status:** APPROVED → spec recorded. Remaining blockers: cast sheet file, character voice IDs (DEC-025).
+
+### DEC-025: One voice per character
+- **Date:** 2026-11-29
+- **Description:** Each character gets its own ElevenLabs voice. The current narrator voice (pm90bpkUxKb7610rgiaR) stays. The creator is adding 2 more voices. ElevenLabs downloads can't be done from Claude's workspace, so the creator generates/exports the lines Claude writes and attaches the mp3s.
+- **Approval record:** The creator, 2026-11-29: "i provide you 2 more voice so that every character have its own voice for upcoming videos".
+- **Update 2026-11-29:** Voices set. CLAUDE = creator clone `pm90bpkUxKb7610rgiaR`. GPT = custom clone `ac8mWqm1ZDpHX0WWg7Ca` (created by the creator). GEMINI = library voice Annika `j08RBkJwvXYv5AZ961JE` (creator asked Claude to choose: "tu dekh kya fit rahega?"). Open: narrator voice (same as CLAUDE right now).
+- **Status:** APPROVED → IMPLEMENTED (narrator still open).
+
+### DEC-026: Character intro goes out before Round 1 (week 2 shifts by one day)
+- **Date:** 2026-11-29
+- **Description:** DEC-024 says the characters are introduced first. Claude proposes publishing the Character intro Short first (next 18:30 IST slot), then R1 the day after, and moving the rest of week 2 back by one day. The Roast Battle Short can take a 13:30 Visual Battle slot.
+- **Status:** PROPOSED. Changing the publishing schedule needs the creator's approval.
+
+### DEC-027 · 2026-11-29 · APPROVED · Narrator / host voice
+- Approved 2026-11-29 19:39 IST (creator picked "Haan, Tyler fix").
+- Creator (18:23 IST): "gemini he bol rahi hai hume ek voice or chaheye character nhi bolega character apne time peh he bolega".
+- Proposal: narrator = ElevenLabs library voice "Tyler – Arena Announcer & Event Host" `GyIXYY876myKNtA1j8NI` (not a clone, works on the current plan). Narrator does hooks, PLAYER intros, scores and CTA; characters speak only their own lines. Used in teaser v4.
+- Needs: creator OK on the voice.
+
+### DEC-028 · 2026-11-29 · PARTLY APPROVED · Week-2 round order
+- 2026-11-29 19:39 IST creator picked "R4: -₹1000 bug" for Mon 30 Nov. Rest of the order still open.
+- GPT/CLAUDE voices while clones are blocked: creator picked "Sirf purani lines" (reuse existing takes, narrator says the rest).
+- Proposal: lead with the strongest stories: Mon R4 (−₹1000), Tue R5 (fast but broken), Wed R2, Thu R3, Fri R1 (tie). Evidence: LES-008, LES-009, `reports/research/2026-11-29-character-format-analysis.md`.
+- Needs: creator approval (schedule/content order change).
+
+
+### DEC-029 · 2026-12-01 · APPROVED (delegated) · Retention + audience plan "AI Game Night"
+- Creator, 2026-12-01 ~19:45 IST: "Aap smjdaar ho khud he and ab toh lagatar 2 video acha perform kar Rahi hai now you decide kaise peoples ko roke and audience banayen". Read as: Claude decides the format, ideas and retention/audience tactics. Still needs the creator: publishing each video (quick yes on the final render), paid tools, brand changes.
+- Plan: `strategy/content-strategy.md` § "AI Game Night (DEC-029)". Evidence: LES-020, `research/competitors/snapshots/2026-12-01-ai-game-shorts-scan.md`.
+
+## Channel Decisions board (artifact, 2026-11-19) — synced 2026-12-01
+Board: https://claude.ai/artifact/JKCtrJWFDbs5cKa7QYgd1W (db collection `decisions`). Answered by the creator on 2026-11-19, before this register existed. Kept as history; later DECs supersede where noted.
+| ID | Question | Creator's answer (2026-11-19) | Status now |
+|---|---|---|---|
+| D-001 | First 4 videos | b UI system, a Claude Code full tutorial, c same Figma design to 3 tools, d AI PR code review. Note: "Start the session in a new chat. use token guard wherever required... keep using work tree and new sessions. Enable remote control" | Superseded by DEC-019/024 (AI showdown, animated characters, game Shorts) |
+| D-002 | Main video length | a: 15–25 min + one 40–60 min course per month | Superseded: long videos now 3–4 min game episodes (Research & Data §13) |
+| D-003 | Transcripts/heatmaps | b: Remote Control from creator's computer. Note: "Use browser pane where required" | Still the access path for blocked YouTube pages |
+| D-004 | Channel name | a: Shipped with AI | Superseded by DEC-017 (AI Made Usable) |
+| D-005 | Editing split | a: creator records raw, agents rough-cut, creator polishes | Superseded by DEC-020/024 (faceless, Claude produces) |
+| D-006 | Weekly publish time | a: Tuesday 7:30 pm IST | Superseded: daily 18:30 IST (checklist §4) |
+
+> Renumbered on 2026-12-01 when merging `claude/adoring-pasteur-aywagg`: these two were recorded there as DEC-023/DEC-024 on 2026-11-23, the same numbers another session used for different decisions. The creator's approvals and words are unchanged.
+
+### DEC-030 (was DEC-023 on the pasteur branch): Long-form publishing day moves from Tuesday to Saturday
 - **Status:** APPROVED (2026-11-23) → IMPLEMENTED in docs the same day
 - **Creator's words (2026-11-23):** "ek shorts ko edit krna hai tuesday ki jagah saturday bolna hai usmai har sat hum video dalenge lambi wali jo pehle tuesday humne kaha tha and all are update krde memory mai github"
 - **Change:** one long-form video every **Saturday** 19:30 IST (replaces Tuesday from DEC-002/DEC-021). Shorts stay daily.
 - **Interpretation (Claude, to confirm):** S001 posts Tue 24 Nov and says "Saturday", so SWAI-L001 publishes **Sat 28 Nov** (was Tue 1 Dec). SWAI-L002 moves to Sat 5 Dec. If the creator meant Sat 5 Dec for L001, only the calendar rows change.
 - **Implemented:** CLAUDE.md §2, brand/identity.md, strategy/calendar.md, S001 + S002 re-voiced and re-rendered ("Saturday"), S006 says "this Saturday".
 
-### DEC-024: Shorts start Mon 23 Nov; remaining videos one per day
+### DEC-031 (was DEC-024 on the pasteur branch): Shorts start Mon 23 Nov; remaining videos one per day
 - **Status:** APPROVED (2026-11-23) → IMPLEMENTED in `strategy/calendar.md`
 - **Creator's words (2026-11-23):** "save krdo kal ek video banayega tu parsu dusri narsu tesri mai bolunga bachi hui video bana tu banana suru krdena" (in reply to Claude's proposed order: S001 today, S002 Tue … S009 Fri, L001 + S003 Sat, S010 Sun).
 - **Plan:** Claude makes one remaining video per day (L001 → S003 → S010), starting when the creator says "bachi hui video bana".
