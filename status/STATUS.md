@@ -98,3 +98,8 @@ The working branch is `claude/adoring-pasteur-aywagg`. The repo's default branch
 - New lessons LES-016..019 (teaser 487 views in ~16 h; duplicate teaser made private; off-time upload; YPP 2027 thresholds + inauthentic-content policy).
 - Open gap: renderer speed is 1.08x, creator wants ~1.15x. Fix before the next render.
 - Next: tomorrow's Short (1 Dec) built against the checklist; real tests run by Claude in Chrome.
+
+## 2026-12-01 ~18:00 IST: AI team set up
+- Creator asked for a CEO + 5-agent team. Added `.claude/agents/` (idea-scout, scriptwriter, video-creator, analyst, shipper) and `content/workflows/team.md` (daily loop, 3 approval gates). Main session = CEO.
+- Merged `origin/research` (S013/S014, week-3) into this branch so agents read the latest state.
+- FACT (Windsor cached, read ~18:00 IST 1 Dec): S014 Banned A IM3chmGYl_k is **public**, 72 views, 1 like, 1 comment. S013 Banned T: 1,285 views, 12 likes, 9 comments.

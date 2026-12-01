@@ -22,6 +22,7 @@ One home per type of information. If you are about to create a file that duplica
 | G | Content registry (generated) | `content/registry.md` | `python3 tools/content_index.py` |
 | G | Content schema & statuses | `content/README.md` | Field definitions and ID rules |
 | — | **Master Checklist (open first for ANY YouTube task)** | `content/workflows/checklist.md` | Mirror: https://claude.ai/artifact/3aAHrA4hHYJADMfBJgKceC |
+| — | AI team (CEO + idea, content, creator, analysis, shipping agents) | `content/workflows/team.md` + `.claude/agents/` | Daily loop and approval gates |
 | H | Shorts production workflow | `content/workflows/shorts.md` | + template `content/templates/short.md` |
 | I | Long-form production workflow | `content/workflows/long-form.md` | + template `content/templates/long.md` |
 | J | Creator voice clone (Shorts narration) | `brand/voice-clone.md` | Provider, rules, disclosure, sample script, voice_id |
