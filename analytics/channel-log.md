@@ -37,3 +37,18 @@ Source: creator's YouTube Studio app screenshot, 25 Nov 2026 08:07 IST. Windsor.
 - HYPOTHESIS: music has no clear effect yet (music Shorts 51–63%, no-music 49–60%). Too few videos to tell.
 - HYPOTHESIS: the topic matters more. "Checking AI links" did best on retention. Next Short (S011) repeats that topic with a hook-first opening.
 - Biggest problem: **the long video** (25 views, viewers leave after ~68 s on average). L002 needs a stronger first minute and a thumbnail/title that earns clicks.
+
+## 2026-12-01 23:33 IST (public counters, YouTube RSS)
+| Published (IST) | Video | Views | Likes |
+|---|---|---|---|
+| 1 Dec 17:00 | S014 I Banned the Letter A. ChatGPT Cheated in Russian. (IM3chmGYl_k) | 1,066 | 8 |
+| 30 Nov 18:04 | S013 I Banned the Letter T. ChatGPT Deleted Tuesday. (A_S5etJ3H1A) | 1,330 | 13 |
+| 29 Nov 18:52 | S011 This code charges MINUS ₹1000 (voaWqqi-bw4) | 561 | 7 |
+| 28 Nov 18:30 | L001 long video (vmJ77dwWg3M) | 67 | 6 |
+| 27 Nov | S009 Round 5 | 141 | 6 |
+| 26 Nov | S008 Round 4 | 158 | 6 |
+| 25 Nov | S006 Round 2 | 187 | 8 |
+| 24 Nov | S002 Round 1 | 200 | 6 |
+| 23 Nov | S001 teaser | 388 | 10 |
+- FACT: S014 at ~6.5 h has more public views (1,066) than S013 had at 5 h (850 public). The game-Short series holds.
+- Not available to Claude: Stayed to watch / viewed vs swiped (Studio only). Logged in the Master Checklist doc (Learnings log) the same night.
