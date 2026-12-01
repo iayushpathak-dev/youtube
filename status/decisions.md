@@ -210,3 +210,15 @@ Never delete entries. Mark superseded ones with `SUPERSEDED by DEC-###`.
 - GPT/CLAUDE voices while clones are blocked: creator picked "Sirf purani lines" (reuse existing takes, narrator says the rest).
 - Proposal: lead with the strongest stories: Mon R4 (−₹1000), Tue R5 (fast but broken), Wed R2, Thu R3, Fri R1 (tie). Evidence: LES-008, LES-009, `reports/research/2026-11-29-character-format-analysis.md`.
 - Needs: creator approval (schedule/content order change).
+
+
+## Channel Decisions board (artifact, 2026-11-19) — synced 2026-12-01
+Board: https://claude.ai/artifact/JKCtrJWFDbs5cKa7QYgd1W (db collection `decisions`). Answered by the creator on 2026-11-19, before this register existed. Kept as history; later DECs supersede where noted.
+| ID | Question | Creator's answer (2026-11-19) | Status now |
+|---|---|---|---|
+| D-001 | First 4 videos | b UI system, a Claude Code full tutorial, c same Figma design to 3 tools, d AI PR code review. Note: "Start the session in a new chat. use token guard wherever required... keep using work tree and new sessions. Enable remote control" | Superseded by DEC-019/024 (AI showdown, animated characters, game Shorts) |
+| D-002 | Main video length | a: 15–25 min + one 40–60 min course per month | Superseded: long videos now 3–4 min game episodes (Research & Data §13) |
+| D-003 | Transcripts/heatmaps | b: Remote Control from creator's computer. Note: "Use browser pane where required" | Still the access path for blocked YouTube pages |
+| D-004 | Channel name | a: Shipped with AI | Superseded by DEC-017 (AI Made Usable) |
+| D-005 | Editing split | a: creator records raw, agents rough-cut, creator polishes | Superseded by DEC-020/024 (faceless, Claude produces) |
+| D-006 | Weekly publish time | a: Tuesday 7:30 pm IST | Superseded: daily 18:30 IST (checklist §4) |

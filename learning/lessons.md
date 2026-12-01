@@ -98,3 +98,24 @@ Append-only. A lesson needs evidence (data, link or content ID). If a later less
 - Evidence (FACT): YouTube blog (2026-08) — from 2027-02-01 new YPP applicants need 1,000 subs + 8,000 watch hours or 20M Shorts views in 90 days (https://www.exchange4media.com/industry-briefing-news/youtube-sets-10-million-shorts-views-for-monetisation-from-2027-157245.html); fan funding stays at 500 subs + 3 uploads + 3,000 h or 3M Shorts views (TubeFilter 2026-08-10). YouTube demonetizes "AI-generated content made with generic or unoriginal templates" (TubeFilter 2026-07-13). Channel = 8 subs (2026-11-30).
 - Lesson: ads cannot reach the creator's ~$500 in 2 months; first income must come from affiliate links / sponsors. Every video must differ from the last 3 to avoid the inauthentic-content template flag.
 - Applies to: checklist §2 Idea; `strategy/proposals/2026-11-21-monetization-v2.md` (re-check).
+
+<!-- LES-020..025 synced 2026-12-01 from the Master Checklist Doc "Learnings log" (written there 30 Nov, missing here). -->
+### LES-020 · 2026-11-30 · content (Banned T, 2 h + 5 h)
+- FACT (Studio 22:53 IST, published 18:04): "I Banned the Letter T" 1.0K views (public 850), 452 engaged, **stayed to watch 52.6%** (old Shorts 28–41%), 23 of 30 s watched, 9 likes, 1 share, 7 comments ("Ban A", "The entire alphabet"), 76 views in the last hour. Channel subs 8 → 14 that day. Traffic: Shorts feed 85%, search 7.6% ("chatgpt"), WhatsApp 0.4%. At 2 h: ~300 views, 52.5% stayed.
+- Conclusion: AI Game Shorts (real fail on frame 1) are the main format; honour viewer letter requests; stayed-to-watch target ≥ 50%.
+
+### LES-021 · 2026-11-30 · format tests
+- FACT: Hindi-only game: 1 AI failed. Emoji-only: 1 AI failed (Gemini OUT). Banned T: 2 AIs failed, Claude 0. Transcripts `production/week-3/`.
+- Rule: test before making; at least 2 of 3 AIs must fail; never publish a tie.
+
+### LES-022 · 2026-11-30 · audio (HYPOTHESIS, small sample)
+- FACT: music Shorts (R2, R4, R5) 33.5% stayed on average; no-music (teaser, R1) 40.2%. Background music gave no lift.
+
+### LES-023 · 2026-11-30 · search
+- FACT: app-build Short 25% of views from search, AI-agents Short 22%, other Shorts ~4%. Put searchable words in titles (build an app, fix a bug, which one to pay for).
+
+### LES-024 · 2026-11-30 · process
+- FACT: week-1 series broke: Round 3 Short never went up; Fri/Sat had no Short (Studio content list). Rule: all rounds scheduled by Wednesday; check the list every Sunday.
+
+### LES-025 · 2026-11-30 · long video funnel
+- FACT: long video 45 views in 2 days while character Shorts got 460+. Rule: every Short's Related video = newest long video; next long video uses the same game with the characters.
