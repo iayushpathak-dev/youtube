@@ -68,3 +68,9 @@ One remaining video per day, started when the creator says "bachi hui video bana
 1. Day 1 (Tue 24): **SWAI-L001** long video (biggest, due Sat 28). If it doesn't fit in one session, continue on day 2.
 2. Day 2 (Wed 25): **SWAI-S003** (Round 3 Short).
 3. Day 3 (Thu 26): **SWAI-S010** (cheat sheet Short).
+
+## Week 2 (planned 2026-12-01)
+| Date | Day | Slot | Content ID | Note | State |
+|---|---|---|---|---|---|
+| 2026-12-02 | Wed | Short | SWAI-S011 | 5-second AI check (hook-first, from L001 Round 2). File: final-short-8 | PLANNED |
+| 2026-12-05 | Sat | **Long** | SWAI-L002 | Topic pending creator approval (DEC-022). Needs recordings by ~Thu 3 Dec | PLANNED |
