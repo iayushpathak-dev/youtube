@@ -71,3 +71,7 @@ Every character line is a short version of its real reply (no new words). Voices
 - Uploaded via Ayush's Chrome (Studio channel UCa2_ah_ehFCOyIn_QUt8t-w) as MSXLlyTMcAU, scheduled 2 Dec 2026 17:00 GMT+05:30. Title, description, custom thumbnail, 14 tags, not made for kids. YouTube checks: no issues.
 - Still to do after it goes public: pinned comment, reply to @infinitezchingcutefficial-ij8 (show Ayush first), 1 h and 5 h checks vs Banned T (1.0K / 52.6%) and Banned A (1,141 views at 01:15 IST 2 Dec).
 - Note: publish time 17:00 differs from the checklist's 18:30 slot (Ayush's call for this video).
+
+## Live check (2 Dec 17:06 IST, Windsor Data API, cached)
+- FACT: MSXLlyTMcAU is public with 7 views, 0 likes, 0 comments ~6 min after 17:00. Banned A 1,227 views, Banned T 1,485. Channel subscribers 19 (day goal from Ayush: +20 → 39, and 2K views).
+- Pinned comment NOT posted by Claude: Windsor can only reply to comments (no new top-level comment, no pin); Chrome extension and the desktop browser pane were disconnected. Text handed to Ayush to post and pin from the YouTube app.
