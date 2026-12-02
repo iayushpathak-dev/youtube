@@ -75,3 +75,11 @@ Every character line is a short version of its real reply (no new words). Voices
 ## Live check (2 Dec 17:06 IST, Windsor Data API, cached)
 - FACT: MSXLlyTMcAU is public with 7 views, 0 likes, 0 comments ~6 min after 17:00. Banned A 1,227 views, Banned T 1,485. Channel subscribers 19 (day goal from Ayush: +20 → 39, and 2K views).
 - Pinned comment NOT posted by Claude: Windsor can only reply to comments (no new top-level comment, no pin); Chrome extension and the desktop browser pane were disconnected. Text handed to Ayush to post and pin from the YouTube app.
+
+## 1-hour check (2 Dec 18:07 IST, YouTube Studio via Ayush's Chrome)
+- FACT: 145 views in 67 min (60-min views 137), watch time 0.3 h, 0 subscribers, 1 like (watch page showed 2), 1 viewer comment ("Ban D letter" by @Here.crazysee). Public watch-page counter 121 at 18:06.
+- FACT: Stayed to watch 36.2% / swiped 63.8%. Banned T 52.6%, Banned A not recorded. Checklist rule: under 45% means the next video gets a stronger frame 1.
+- FACT: traffic Shorts feed 114, other YouTube features 16, other 7 (WhatsApp share small so far).
+- FACT: pinned comment posted and pinned by Ayush at 17:09 IST.
+- HYPOTHESIS: frame 1 is busier than Banned T (long REQUESTED BY handle sticker + scoreboard + 3-line narrator caption on top of the chat card), so the fail is not the single big visual in the first 1.5 s (LES-008/LES-012). Test next: frame 1 = chat card + one sticker only; handle and lives after 1.5 s.
+- Windsor's cached video_view_count still said 7 at 18:06; use Studio for same-day checks.
