@@ -31,3 +31,7 @@ SANTA lines and the characters' one-line reactions are scripted around the real 
 - Pinned comment: Santa needs tomorrow's test. Comment one, and the most-liked test gets used.
 - Thumbnail: thumbnail.png (frame 1 + "WRONG WAY?"). Not made for kids. Upload copy: out/W3-EP6-SANTA-SLEIGH/W3-EP6-SANTA-SLEIGH-upload.mp4 (3.6 MB).
 - Render: santa-sleigh-short.json, 30.9 s, speed 1.2, clean hook (zoomed ChatGPT drawing + one sticker) for the first 1.5 s.
+
+## Status
+- 2026-12-04 02:05 IST: SCHEDULED for Fri 4 Dec 07:30 IST (creator approval 02:01 IST: "yes please published it on my youtube channel"). https://youtube.com/shorts/XA0J4wGWuYk. Title, description, tags, custom thumbnail (thumbnail.jpg), not made for kids, AI used = Yes set in Studio. Pinned comment and 1 h / day-1 checks are scheduled tasks (07:36, 08:35 IST; 5 Dec 07:45 IST).
+- Gate: 5 independent runs; run 5 GO on the final decluttered Christmas-theme version.
