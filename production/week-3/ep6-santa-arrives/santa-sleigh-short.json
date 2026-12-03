@@ -4,7 +4,7 @@
  "speed": 1.2,
  "gap": 0.05,
  "lead": 0.04,
- "tail": 0.7,
+ "tail": 0.35,
  "lines": [
   {
    "who": "santa",
@@ -20,10 +20,40 @@
     {
      "type": "screenshot",
      "path": "production/week-3/ep6-santa-arrives/svg/chatgpt-sleigh.png",
+     "crop": [
+      520,
+      200,
+      920,
+      440
+     ],
+     "w": 1040,
+     "x": 0.5,
+     "y": 0.4,
+     "at": -0.5,
+     "sfx": "none",
+     "until": 1.5
+    },
+    {
+     "type": "sticker",
+     "text": "REINDEER FACING SANTA",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.64,
+     "rot": -3,
+     "at": -0.5,
+     "sfx": "none",
+     "until": 1.5
+    },
+    {
+     "type": "screenshot",
+     "path": "production/week-3/ep6-santa-arrives/svg/chatgpt-sleigh.png",
      "w": 1000,
      "x": 0.5,
      "y": 0.25,
-     "at": -0.5,
      "sfx": "none",
      "label": "GPT",
      "label_who": "gpt",
@@ -32,7 +62,9 @@
       170,
       920,
       430
-     ]
+     ],
+     "at": 0.0,
+     "_after": 1.5
     },
     {
      "type": "sticker",
@@ -46,8 +78,9 @@
      "y": 0.37,
      "rot": -3,
      "size": "L",
-     "at": -0.5,
-     "sfx": "none"
+     "sfx": "none",
+     "at": 0.0,
+     "_after": 1.5
     }
    ]
   },
@@ -194,10 +227,10 @@
      "label": "GEMINI",
      "label_who": "gemini",
      "crop": [
-      90,
-      30,
-      930,
-      250
+      300,
+      25,
+      935,
+      240
      ]
     }
    ]
@@ -223,10 +256,10 @@
      "label": "GEMINI",
      "label_who": "gemini",
      "crop": [
-      90,
-      30,
-      930,
-      250
+      300,
+      25,
+      935,
+      240
      ]
     },
     {
@@ -264,8 +297,8 @@
    "h": 1150,
    "foot": 1960,
    "x": 0.5,
-   "audio": "production/week-3/ep6-santa-arrives/audio/c1.mp3",
-   "caption": "Before I answer... I counted them twice. Eight. All facing forward.",
+   "audio": "production/week-3/ep6-santa-arrives/audio/c2.mp3",
+   "caption": "Before I answer... eight reindeer. All facing forward.",
    "props": [
     {
      "type": "screenshot",
@@ -296,7 +329,7 @@
      "y": 0.37,
      "rot": 3,
      "size": "S",
-     "at_word": 6
+     "at_word": 5
     }
    ]
   },
@@ -353,5 +386,6 @@
    ],
    "cap_y": 1560
   }
- ]
+ ],
+ "hook_clean": 1.5
 }

@@ -597,14 +597,18 @@ def main():
         # scrolling outlined names (two rows, opposite directions)
         st = strips[ln.get('bg', ln.get('show', who))]
         off = (tt * 90) % (st.shape[1] / 6)
-        blit(frame, st, -off, 300, anchor=(0, 0))
-        blit(frame, st, -(st.shape[1] / 6) + off - 200, 1080, anchor=(0, 0))
+        if not (i == 0 and lt < spec.get('hook_clean', 0)):
+            blit(frame, st, -off, 300, anchor=(0, 0))
+            blit(frame, st, -(st.shape[1] / 6) + off - 200, 1080, anchor=(0, 0))
         fi = int(max(lt, 0) * FPS)
         env = float(ln['_env'][min(max(fi, 0), len(ln['_env']) - 1)]) if 0 <= lt <= ln['dur'] else 0.0
 
+        clean = i == 0 and lt < spec.get('hook_clean', 0)
         show = ln.get('show', who)
         mouth = ln['_mouth'][min(max(fi, 0), len(ln['_mouth']) - 1)] if 0 <= lt <= ln['dur'] else 'rest'
-        if ln['shot'] in ('solo', 'intro'):
+        if clean:
+            pass
+        elif ln['shot'] in ('solo', 'intro'):
             hgt = ln.get('h', 1700 if ln['shot'] == 'solo' else 2500)
             spr = A.char_sprite(show, hgt, mouth if show == who else 'rest', blinking(show, tt))
             if show != who: env = 0.0
@@ -632,7 +636,7 @@ def main():
                 blit(frame, spr, W * fx, (1800 if wk != 'gemini' else 1740) - 20 * talk, scale=0.9 + 0.1 * pop_in, sy=1 + b + 0.015 * talk, alpha=min(1, pop_in + 0.0), anchor=(0.5, 0.97))
 
         # decor sparkles near speaker (gentle float)
-        for j, (dx, dy, sz) in enumerate([(0.12, 0.30, 70), (0.86, 0.36, 54), (0.80, 0.62, 40), (0.16, 0.66, 46)]):
+        for j, (dx, dy, sz) in enumerate([] if clean else [(0.12, 0.30, 70), (0.86, 0.36, 54), (0.80, 0.62, 40), (0.16, 0.66, 46)]):
             sp = A.get(('spark', who, sz), lambda: to_rgba(sparkle_img(sz, col if j % 2 == 0 else (255, 255, 255))))
             blit(frame, sp, W * dx, H * dy + 12 * math.sin(tt * 2.2 + j), rot=tt * 40 * (1 if j % 2 else -1), alpha=0.9)
 
@@ -641,6 +645,11 @@ def main():
             pt = tt - p['_t']
             if pt < 0:
                 continue
+            if 'until' in p and lt > p['until']:
+                continue
+            if '_after' in p:
+                if lt < p['_after']: continue
+                pt = lt - p['_after']
             k = ease_out_back(pt / 0.32)
             if p['type'] == 'sticker':
                 img = A.get(('st', p['text'], tuple(p.get('fill', ())), tuple(p.get('fg', ())), p.get('size', 'L'), p.get('icon'), who), lambda: to_rgba(sticker_img(
@@ -688,14 +697,14 @@ def main():
                 if pt > 0.3: blit(frame, st, W * p['x'], H * p['y'] + 250, scale=ease_out_back((pt - 0.3) / 0.3), rot=2)
 
         # name tag
-        if ln['shot'] != 'intro' and show != 'narrator' and not any(pp['type'] == 'chat' for pp in ln.get('props', [])):
+        if not clean and ln['shot'] != 'intro' and show != 'narrator' and not any(pp['type'] == 'chat' for pp in ln.get('props', [])):
             tag = A.get(('tag', show), lambda: to_rgba(sticker_img(CAST[show]['name'], CAST[show]['color'], size=STICKER_S + 8, pad=(28, 12), border=7)))
             kt = ease_out_back(lt / 0.3)
             tx = 96 if ln.get('x', 0.5) >= 0.5 else W - 96
             blit(frame, tag, tx, 300, scale=kt, rot=-4, anchor=(0 if tx < W / 2 else 1, 0.5))
 
         # caption
-        if ln.get('caption'):
+        if ln.get('caption') and not clean:
             wt = ln['_wt']; act = int(np.searchsorted(wt, tt, 'right') - 1)
             act = min(max(act, 0), len(ln['_words']) - 1) if tt < ln['start'] + ln['dur'] + gap else -1
             cimg = A.get(('cap', id(ln), act), lambda: to_rgba(caption_img(ln['_words'], act, who)))
@@ -740,7 +749,8 @@ def main():
             mask = (xx > edge + (yy - H / 2) * 0.25).astype(np.float32)[..., None]
             frame[:] = frame * mask + prev * (1 - mask)
         # header + progress bar (always on top)
-        blit(frame, header, W / 2, 150)
+        if not (i == 0 and tt - lines[0]['start'] < spec.get('hook_clean', 0)):
+            blit(frame, header, W / 2, 150)
         col = np.array(CAST[lines[i]['who']]['color'], np.float32) / 255
         frame[0:12, :int(W * tt / total)] = col
         img8 = (np.clip(frame, 0, 1) * 255 + 0.5).astype(np.uint8)

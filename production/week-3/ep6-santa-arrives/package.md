@@ -22,7 +22,7 @@ SANTA lines and the characters' one-line reactions are scripted around the real 
   Claude got 8 reindeer facing forward.
   Coal so far: ChatGPT 1, Gemini 1, Claude 0.
 
-  These are the real drawings from the ChatGPT, Claude and Gemini apps (fresh chats, Dec 3, 2026), rendered from the SVG code each AI wrote. The cartoon characters and their voices are our own. Not linked to OpenAI, Google or Anthropic.
+  These are the real drawings from the ChatGPT, Claude and Gemini apps (fresh chats, Dec 3, 2026), rendered from the SVG code each AI wrote. The characters' spoken lines are scripted; the drawings are each AI's real output. The cartoon characters and their voices are our own. Not linked to OpenAI, Google or Anthropic.
 
   Who gets coal tomorrow? Comment a test for Santa.
 
@@ -30,4 +30,4 @@ SANTA lines and the characters' one-line reactions are scripted around the real 
 - Tags: chatgpt, claude, gemini, chatgpt vs gemini, chatgpt vs claude, ai challenge, santa, christmas, ai drawing, svg, ai fails, gemini ai, claude ai, ai shorts
 - Pinned comment: Santa needs tomorrow's test. Comment one, and the most-liked test gets used.
 - Thumbnail: thumbnail.png (frame 1 + "WRONG WAY?"). Not made for kids. Upload copy: out/W3-EP6-SANTA-SLEIGH/W3-EP6-SANTA-SLEIGH-upload.mp4 (3.6 MB).
-- Render: santa-sleigh-short.json, 31.98 s, speed 1.2.
+- Render: santa-sleigh-short.json, 30.9 s, speed 1.2, clean hook (zoomed ChatGPT drawing + one sticker) for the first 1.5 s.
