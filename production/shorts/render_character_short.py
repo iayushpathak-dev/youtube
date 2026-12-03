@@ -276,7 +276,60 @@ class Assets:
         return self.cache[key]
 
 
+def make_xmas_background(who):
+    """Christmas night stage: navy sky, speaker-colour glow, stars, snowy hills (static part)."""
+    col = np.array(CAST[who]['color'] if who != 'narrator' else (200, 150, 30), np.float32) / 255
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    top = np.array((10, 18, 44), np.float32) / 255; bot = np.array((28, 52, 98), np.float32) / 255
+    g = (yy / H)[..., None]
+    bg = top * (1 - g) + bot * g
+    d = np.sqrt(((xx - W / 2) / W) ** 2 + ((yy - H * 0.55) / H) ** 2)
+    wash = np.clip(1 - d * 1.8, 0, 1)[..., None] ** 1.5
+    bg = bg * (1 - 0.45 * wash) + col * 0.45 * wash
+    rng = np.random.default_rng(11)
+    for _ in range(140):
+        x, y, r = rng.uniform(0, W), rng.uniform(0, H * 0.7), rng.uniform(1.0, 2.6)
+        cv2.circle(bg, (int(x), int(y)), int(r), (0.9, 0.92, 1.0), -1, cv2.LINE_AA)
+    snow = np.array((0.93, 0.95, 1.0), np.float32)
+    for cx, cy, rx, ry, sh in [(200, 2050, 900, 330, 0.88), (900, 2080, 800, 300, 0.95)]:
+        m = np.zeros((H, W), np.float32); cv2.ellipse(m, (cx, cy), (rx, ry), 0, 0, 360, 1.0, -1, cv2.LINE_AA)
+        m = cv2.GaussianBlur(m, (9, 9), 0)[..., None]
+        bg = bg * (1 - m) + snow * sh * m
+    return np.clip(bg, 0, 1)
+
+_SNOW = np.random.default_rng(5).uniform(0, 1, (170, 4))
+def draw_xmas_fx(frame, tt):
+    """Falling snow + twinkling string lights, drawn every frame."""
+    for i, (u, v, sz, sp) in enumerate(_SNOW):
+        y = ((v * H + tt * (90 + 160 * sp)) % (H + 40)) - 20
+        x = (u * W + 40 * math.sin(tt * (0.6 + sp) + i)) % W
+        r = 2 + 5 * sz
+        cv2.circle(frame, (int(x), int(y)), int(r), (0.96, 0.97, 1.0), -1, cv2.LINE_AA)
+    pts = [(int(x), int(232 + 46 * math.sin(x / W * math.pi * 3))) for x in range(-20, W + 40, 20)]
+    cv2.polylines(frame, [np.array(pts, np.int32)], False, (0.12, 0.16, 0.14), 4, cv2.LINE_AA)
+    cols = [(0.95, 0.22, 0.26), (0.25, 0.85, 0.45), (1.0, 0.78, 0.2), (0.35, 0.65, 1.0)]
+    for k, x in enumerate(range(20, W, 72)):
+        y = int(232 + 46 * math.sin(x / W * math.pi * 3)) + 16
+        on = 0.55 + 0.45 * math.sin(tt * 5 + k * 1.7)
+        c = cols[k % 4]
+        cv2.circle(frame, (x, y + 6), 30, tuple(v * 0.35 * on for v in c), -1, cv2.LINE_AA) if on > 0.6 else None
+        cv2.ellipse(frame, (x, y + 4), (9, 14), 0, 0, 360, tuple(min(1, v * (0.6 + 0.6 * on)) for v in c), -1, cv2.LINE_AA)
+
+def coal_img(size=120):
+    im = Image.new('RGBA', (size, size), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    pts = [(size * 0.18, size * 0.40), (size * 0.40, size * 0.15), (size * 0.72, size * 0.22), (size * 0.88, size * 0.52), (size * 0.70, size * 0.85), (size * 0.30, size * 0.82), (size * 0.10, size * 0.60)]
+    d.polygon(pts, fill=(34, 34, 40, 255), outline=(10, 10, 14, 255))
+    d.polygon([pts[1], pts[2], (size * 0.55, size * 0.45)], fill=(70, 70, 82, 255))
+    d.ellipse((size * 0.30, size * 0.30, size * 0.42, size * 0.40), fill=(255, 120, 60, 200))
+    return im
+
+def synth_thud():
+    t = np.arange(int(SR * 0.35)) / SR
+    return 0.9 * np.sin(2 * np.pi * (70 + 40 * np.exp(-t * 20)) * t) * np.exp(-t * 11)
+
 def make_background(who, theme=None, banned=None):
+    if theme == 'xmas':
+        return make_xmas_background(who)
     if theme == 'game':
         return make_game_background(who, banned)
     col = np.array(CAST[who]['color'], np.float32) / 255
@@ -372,6 +425,19 @@ def caption_img(words, active, who, max_w=770):
             x += ww + space
     return img
 
+
+def chunk_img(words, active, who):
+    f = font(FONT_DISPLAY, 96, 800); sp = f.getlength(' ')
+    ws = [w.upper() for w in words]; tw = sum(f.getlength(w) for w in ws) + sp * (len(ws) - 1)
+    if tw > 980:
+        f = font(FONT_DISPLAY, int(96 * 980 / tw), 800); sp = f.getlength(' '); tw = sum(f.getlength(w) for w in ws) + sp * (len(ws) - 1)
+    img = Image.new('RGBA', (int(tw) + 60, 170), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+    x = 30; asc = f.getbbox('Hg')[1]
+    for k, w in enumerate(ws):
+        col = (255, 214, 60) if k == active else (255, 255, 255)
+        d.text((x, 40 - asc), w, font=f, fill=col, stroke_width=10, stroke_fill=(16, 18, 30))
+        x += f.getlength(w) + sp
+    return img
 
 def mouth_track(env):
     """Envelope -> mouth states with hysteresis (rest/small/wide), min hold 2 frames."""
@@ -566,15 +632,20 @@ def main():
     bgs = {k: make_background(k, spec.get('theme'), spec.get('banned')) for k in CAST}
     strips = {k: name_strip(k) for k in CAST}
 
+    shakes = []
     # --- precompute props timing
     for i, ln in enumerate(lines):
         if i > 0 and not ln.get('cont'): add_sfx(whoosh, ln['start'] - 0.16, 0.35)
         for p in ln.get('props', []):
+            if 'until_word' in p:
+                p['_tu'] = float(ln['_wt'][p['until_word']]) + p.get('until_delay', 0.0)
             if 'at_word' in p:
-                p['_t'] = float(ln['_wt'][p['at_word']])
+                p['_t'] = float(ln['_wt'][p['at_word']]) + p.get('delay', 0.0)
             else:
                 p['_t'] = ln['start'] + p.get('at', 0.0) * ln['dur']
-            if p.get('sfx', 'pop') == 'pop':
+            if p['type'] == 'coal_drop':
+                add_sfx(synth_thud(), p['_t'] + 0.3, 0.55); shakes.append(p['_t'] + 0.3)
+            elif p.get('sfx', 'pop') == 'pop':
                 add_sfx(pop, p['_t'], 0.28)
 
     def scene_at(tt):
@@ -597,9 +668,11 @@ def main():
         # scrolling outlined names (two rows, opposite directions)
         st = strips[ln.get('bg', ln.get('show', who))]
         off = (tt * 90) % (st.shape[1] / 6)
-        if not (i == 0 and lt < spec.get('hook_clean', 0)):
+        if not (i == 0 and lt < spec.get('hook_clean', 0)) and not spec.get('minimal'):
             blit(frame, st, -off, 300, anchor=(0, 0))
             blit(frame, st, -(st.shape[1] / 6) + off - 200, 1080, anchor=(0, 0))
+        if spec.get('theme') == 'xmas':
+            draw_xmas_fx(frame, tt)
         fi = int(max(lt, 0) * FPS)
         env = float(ln['_env'][min(max(fi, 0), len(ln['_env']) - 1)]) if 0 <= lt <= ln['dur'] else 0.0
 
@@ -647,6 +720,8 @@ def main():
                 continue
             if 'until' in p and lt > p['until']:
                 continue
+            if '_tu' in p and tt > p['_tu']:
+                continue
             if '_after' in p:
                 if lt < p['_after']: continue
                 pt = lt - p['_after']
@@ -670,6 +745,22 @@ def main():
                     if kk <= 0: continue
                     img = A.get(('chk', txt, who), lambda: to_rgba(sticker_img(txt, (255, 255, 255), fg=INK, size=STICKER_S, icon='check', radius=22)))
                     blit(frame, img, W * p['x'], H * p['y'] + n * 120, scale=kk, rot=(-2, 2, -1)[n % 3], anchor=(0.5, 0.5))
+            elif p['type'] == 'coal_drop':
+                # falls straight into the AI's number cell on the coal board, then fades as the number updates
+                col_x = W / 2 + (p['slot'] - 1) * 273
+                land = H * p.get('y', 0.62) + p.get('land_dy', 57)
+                fall = min(pt / 0.3, 1.0)
+                if fall < 1:
+                    yy_, al = -120 + (land + 120) * (fall ** 2), 1.0
+                else:
+                    yy_, al = land, max(0.0, 1 - (pt - 0.3) / 0.3)
+                if al > 0:
+                    cimg = A.get(('coal',), lambda: to_rgba(coal_img(110)))
+                    blit(frame, cimg, col_x, yy_, rot=pt * 300 if fall < 1 else 0, alpha=al)
+                if fall >= 1 and pt < 0.9:
+                    k2 = (pt - 0.3) / 0.6
+                    plus = A.get(('plus1',), lambda: to_rgba(sticker_img('+1 COAL', (24, 26, 34), size=STICKER_S - 6, pad=(18, 8), border=5)))
+                    blit(frame, plus, col_x + 95, land - 60 - 40 * k2, alpha=max(0, 1 - k2))
             elif p['type'] == 'scoreboard':
                 vals = tuple(p.get('values', [0, 0, 0]))
                 img = A.get(('score', vals, p.get('title')), lambda: to_rgba(scoreboard_img(vals, p.get('title'))))
@@ -704,7 +795,13 @@ def main():
             blit(frame, tag, tx, 300, scale=kt, rot=-4, anchor=(0 if tx < W / 2 else 1, 0.5))
 
         # caption
-        if ln.get('caption') and not clean:
+        if ln.get('caption') and not clean and spec.get('caption_mode') == 'chunk':
+            wt = ln['_wt']; act = int(np.searchsorted(wt, tt, 'right') - 1)
+            if tt < ln['start'] + ln['dur'] + gap:
+                act = min(max(act, 0), len(ln['_words']) - 1); n0 = (act // 3) * 3
+                cimg = A.get(('chunk', id(ln), n0, act), lambda: to_rgba(chunk_img(ln['_words'][n0:n0 + 3], act - n0, who)))
+                blit(frame, cimg, W / 2, ln.get('cap_y', 1560), scale=1.0 + 0.04 * max(0, 1 - (tt - wt[act]) / 0.12))
+        elif ln.get('caption') and not clean:
             wt = ln['_wt']; act = int(np.searchsorted(wt, tt, 'right') - 1)
             act = min(max(act, 0), len(ln['_words']) - 1) if tt < ln['start'] + ln['dur'] + gap else -1
             cimg = A.get(('cap', id(ln), act), lambda: to_rgba(caption_img(ln['_words'], act, who)))
@@ -717,7 +814,7 @@ def main():
         img = Image.new('RGBA', (900, 250), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
         if title:
             out = scoreboard_img(vals); tim = sticker_img(title, CAST['santa']['color'], size=34, pad=(20, 8), border=6)
-            big = Image.new('RGBA', (900, 250 + 60), (0, 0, 0, 0)); big.alpha_composite(out, (0, 60))
+            big = Image.new('RGBA', (900, 250 + 22), (0, 0, 0, 0)); big.alpha_composite(out, (0, 22))
             big.alpha_composite(tim, ((900 - tim.width) // 2, 0)); return big
         sh = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((40, 52, 860, 222), 40, fill=(20, 18, 30, 70))
         img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(9)))
@@ -748,8 +845,12 @@ def main():
             yy = np.arange(H)[:, None]; xx = np.arange(W)[None, :]
             mask = (xx > edge + (yy - H / 2) * 0.25).astype(np.float32)[..., None]
             frame[:] = frame * mask + prev * (1 - mask)
+        for t0 in shakes:
+            if 0 <= tt - t0 < 0.28:
+                a = 1 - (tt - t0) / 0.28
+                frame[:] = np.roll(frame, (int(14 * a * math.sin(tt * 90)), int(10 * a * math.cos(tt * 77))), axis=(0, 1))
         # header + progress bar (always on top)
-        if not (i == 0 and tt - lines[0]['start'] < spec.get('hook_clean', 0)):
+        if not (i == 0 and tt - lines[0]['start'] < spec.get('hook_clean', 0)) and not spec.get('minimal'):
             blit(frame, header, W / 2, 150)
         col = np.array(CAST[lines[i]['who']]['color'], np.float32) / 255
         frame[0:12, :int(W * tt / total)] = col

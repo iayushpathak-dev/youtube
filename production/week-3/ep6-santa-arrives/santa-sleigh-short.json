@@ -51,12 +51,10 @@
     {
      "type": "screenshot",
      "path": "production/week-3/ep6-santa-arrives/svg/chatgpt-sleigh.png",
-     "w": 1000,
+     "w": 1040,
      "x": 0.5,
-     "y": 0.25,
+     "y": 0.2,
      "sfx": "none",
-     "label": "GPT",
-     "label_who": "gpt",
      "crop": [
       40,
       170,
@@ -75,14 +73,15 @@
       64
      ],
      "x": 0.5,
-     "y": 0.37,
+     "y": 0.36,
      "rot": -3,
      "size": "L",
      "sfx": "none",
      "at": 0.0,
      "_after": 1.5
     }
-   ]
+   ],
+   "cap_y": 1600
   },
   {
    "who": "santa",
@@ -96,31 +95,25 @@
    "props": [
     {
      "type": "sticker",
-     "text": "EXACTLY 8 REINDEER",
+     "text": "ONLY 1 AI GETS IT RIGHT?",
      "fill": [
       250,
       196,
       40
      ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
      "x": 0.5,
      "y": 0.3,
      "rot": -3,
-     "size": "L",
-     "at_word": 9
-    },
-    {
-     "type": "scoreboard",
-     "values": [
-      0,
-      0,
-      0
-     ],
-     "title": "COAL",
-     "y": 0.62,
-     "at_word": 11
+     "at": 0.0,
+     "sfx": "pop"
     }
    ],
-   "cap_y": 1560
+   "cap_y": 1600
   },
   {
    "who": "gpt",
@@ -135,13 +128,11 @@
     {
      "type": "screenshot",
      "path": "production/week-3/ep6-santa-arrives/svg/chatgpt-sleigh.png",
-     "w": 1000,
+     "w": 1040,
      "x": 0.5,
-     "y": 0.25,
+     "y": 0.2,
      "at": -0.5,
      "sfx": "none",
-     "label": "GPT",
-     "label_who": "gpt",
      "crop": [
       40,
       170,
@@ -149,7 +140,8 @@
       430
      ]
     }
-   ]
+   ],
+   "cap_y": 1600
   },
   {
    "who": "santa",
@@ -164,13 +156,11 @@
     {
      "type": "screenshot",
      "path": "production/week-3/ep6-santa-arrives/svg/chatgpt-sleigh.png",
-     "w": 1000,
+     "w": 1040,
      "x": 0.5,
-     "y": 0.25,
+     "y": 0.2,
      "at": -0.5,
      "sfx": "none",
-     "label": "GPT",
-     "label_who": "gpt",
      "crop": [
       40,
       170,
@@ -187,10 +177,24 @@
       64
      ],
      "x": 0.5,
-     "y": 0.37,
+     "y": 0.36,
      "rot": 5,
      "size": "L",
      "at_word": 2
+    },
+    {
+     "type": "scoreboard",
+     "values": [
+      0,
+      0,
+      0
+     ],
+     "title": "COAL",
+     "y": 0.67,
+     "at": -0.5,
+     "sfx": "none",
+     "until_word": 4,
+     "until_delay": 0.3
     },
     {
      "type": "scoreboard",
@@ -200,11 +204,19 @@
       0
      ],
      "title": "COAL",
-     "y": 0.62,
+     "y": 0.67,
+     "at_word": 4,
+     "delay": 0.3,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 0,
+     "y": 0.67,
      "at_word": 4
     }
    ],
-   "cap_y": 1560
+   "cap_y": 1600
   },
   {
    "who": "gemini",
@@ -219,13 +231,11 @@
     {
      "type": "screenshot",
      "path": "production/week-3/ep6-santa-arrives/svg/gemini-sleigh.png",
-     "w": 1000,
+     "w": 1040,
      "x": 0.5,
-     "y": 0.25,
+     "y": 0.2,
      "at": -0.5,
      "sfx": "none",
-     "label": "GEMINI",
-     "label_who": "gemini",
      "crop": [
       300,
       25,
@@ -233,7 +243,8 @@
       240
      ]
     }
-   ]
+   ],
+   "cap_y": 1600
   },
   {
    "who": "santa",
@@ -248,13 +259,11 @@
     {
      "type": "screenshot",
      "path": "production/week-3/ep6-santa-arrives/svg/gemini-sleigh.png",
-     "w": 1000,
+     "w": 1040,
      "x": 0.5,
-     "y": 0.25,
+     "y": 0.2,
      "at": -0.5,
      "sfx": "none",
-     "label": "GEMINI",
-     "label_who": "gemini",
      "crop": [
       300,
       25,
@@ -264,17 +273,31 @@
     },
     {
      "type": "sticker",
-     "text": "REINS GO TO THE MOON",
+     "text": "TIED TO THE MOON",
      "fill": [
       220,
       50,
       64
      ],
      "x": 0.5,
-     "y": 0.37,
+     "y": 0.36,
      "rot": -4,
      "size": "L",
      "at_word": 5
+    },
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      0,
+      0
+     ],
+     "title": "COAL",
+     "y": 0.67,
+     "at": -0.5,
+     "sfx": "none",
+     "until_word": 7,
+     "until_delay": 0.3
     },
     {
      "type": "scoreboard",
@@ -284,11 +307,19 @@
       0
      ],
      "title": "COAL",
-     "y": 0.62,
+     "y": 0.67,
+     "at_word": 7,
+     "delay": 0.3,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 1,
+     "y": 0.67,
      "at_word": 7
     }
    ],
-   "cap_y": 1560
+   "cap_y": 1600
   },
   {
    "who": "claude",
@@ -303,35 +334,20 @@
     {
      "type": "screenshot",
      "path": "production/week-3/ep6-santa-arrives/svg/claude-sleigh.png",
-     "w": 1000,
+     "w": 1040,
      "x": 0.5,
-     "y": 0.25,
+     "y": 0.2,
      "at": -0.5,
      "sfx": "none",
-     "label": "CLAUDE",
-     "label_who": "claude",
      "crop": [
       170,
       105,
       830,
       290
      ]
-    },
-    {
-     "type": "sticker",
-     "text": "8, FACING FORWARD",
-     "fill": [
-      40,
-      150,
-      80
-     ],
-     "x": 0.5,
-     "y": 0.37,
-     "rot": 3,
-     "size": "S",
-     "at_word": 5
     }
-   ]
+   ],
+   "cap_y": 1600
   },
   {
    "who": "santa",
@@ -351,41 +367,30 @@
       0
      ],
      "title": "COAL",
-     "y": 0.62,
+     "y": 0.67,
      "at": -0.5,
      "sfx": "none"
     },
     {
      "type": "sticker",
-     "text": "NICE. FOR NOW.",
-     "fill": [
-      40,
-      150,
-      80
-     ],
-     "x": 0.5,
-     "y": 0.28,
-     "rot": -3,
-     "size": "L",
-     "at_word": 3
-    },
-    {
-     "type": "sticker",
-     "text": "COMMENT TOMORROW'S TEST",
+     "text": "PICK TOMORROW'S TEST",
      "fill": [
       250,
       196,
       40
      ],
      "x": 0.5,
-     "y": 0.36,
+     "y": 0.3,
      "rot": 3,
-     "size": "S",
+     "size": "L",
      "at_word": 10
     }
    ],
-   "cap_y": 1560
+   "cap_y": 1600
   }
  ],
- "hook_clean": 1.5
+ "hook_clean": 1.5,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk"
 }
