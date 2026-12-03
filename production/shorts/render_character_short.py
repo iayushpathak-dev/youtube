@@ -25,6 +25,7 @@ CAST = {
     'gpt':    {'name': 'GPT',    'color': (18, 150, 140), 'dark': (10, 92, 88)},
     'gemini': {'name': 'GEMINI', 'color': (92, 72, 220),  'dark': (52, 38, 140)},
     'claude': {'name': 'CLAUDE', 'color': (214, 108, 60), 'dark': (140, 62, 30)},
+    'santa':  {'name': 'SANTA',  'color': (200, 36, 52),  'dark': (120, 18, 30)},   # host from 4 Dec 2026 (Christmas series)
     'narrator': {'name': 'NARRATOR', 'strip': 'SHOWDOWN', 'color': (58, 62, 84), 'dark': (30, 32, 44)},   # voice-over host, never on screen
 }
 RIG = {k: v for k, v in json.load(open(ROOT / 'brand/assets/characters/face-rig.json')).items() if not k.startswith('_')}
@@ -384,12 +385,13 @@ def mouth_track(env):
     return out
 
 def blinking(who, tt):
-    period = {'gpt': 3.1, 'gemini': 3.7, 'claude': 2.9}[who]
-    ph = (tt + {'gpt': 0.4, 'gemini': 1.3, 'claude': 2.0}[who]) % period
+    period = {'gpt': 3.1, 'gemini': 3.7, 'claude': 2.9, 'santa': 3.4}[who]
+    ph = (tt + {'gpt': 0.4, 'gemini': 1.3, 'claude': 2.0, 'santa': 0.9}[who]) % period
     return ph < 0.11
 
 def screenshot_card(p):
-    im = Image.open(ROOT / p['path']).convert('RGB').crop(tuple(p['crop']))
+    im = Image.open(ROOT / p['path']).convert('RGB')
+    if p.get('crop'): im = im.crop(tuple(p['crop']))
     w = p.get('w', 960); h = int(im.height * w / im.width)
     im = im.resize((w, h), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.2, 60, 2))
     b, m = 12, 30
@@ -661,10 +663,10 @@ def main():
                     blit(frame, img, W * p['x'], H * p['y'] + n * 120, scale=kk, rot=(-2, 2, -1)[n % 3], anchor=(0.5, 0.5))
             elif p['type'] == 'scoreboard':
                 vals = tuple(p.get('values', [0, 0, 0]))
-                img = A.get(('score', vals), lambda: to_rgba(scoreboard_img(vals)))
+                img = A.get(('score', vals, p.get('title')), lambda: to_rgba(scoreboard_img(vals, p.get('title'))))
                 blit(frame, img, W / 2, H * p['y'], scale=k)
             elif p['type'] == 'screenshot':
-                img = A.get(('shot', p['path'], tuple(p['crop']), p.get('w', 960)), lambda: to_rgba(screenshot_card(p)))
+                img = A.get(('shot', p['path'], tuple(p.get('crop', ())), p.get('w', 960), p.get('label')), lambda: to_rgba(screenshot_card(p)))
                 blit(frame, img, W * p['x'], H * p['y'], scale=k, rot=p.get('rot', 0))
             elif p['type'] == 'chat':
                 img = A.get(('chat', p['q'], p['a'], p.get('who', who), p.get('hl')), lambda: to_rgba(chat_card(p['q'], p['a'], p.get('who', who), set(p['hl']) if p.get('hl') else None)))
@@ -701,9 +703,13 @@ def main():
             spk = A.get(('spk', who), lambda: to_rgba(sticker_img(CAST[who]['name'], CAST[who]['color'], size=30, pad=(18, 6), border=5)))
             blit(frame, spk, ln.get('cap_x', 468) - 300, ln.get('cap_y', 1420) - cimg.shape[0] / 2 + 34, rot=-3)
 
-    def scoreboard_img(vals=(0, 0, 0)):
+    def scoreboard_img(vals=(0, 0, 0), title=None):
         f = font(FONT_DISPLAY, 64, 800); f2 = font(FONT_TEXT, 30, 700)
         img = Image.new('RGBA', (900, 250), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+        if title:
+            out = scoreboard_img(vals); tim = sticker_img(title, CAST['santa']['color'], size=34, pad=(20, 8), border=6)
+            big = Image.new('RGBA', (900, 250 + 60), (0, 0, 0, 0)); big.alpha_composite(out, (0, 60))
+            big.alpha_composite(tim, ((900 - tim.width) // 2, 0)); return big
         sh = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((40, 52, 860, 222), 40, fill=(20, 18, 30, 70))
         img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(9)))
         d.rounded_rectangle((31, 31, 869, 211), 48, fill=(255, 255, 255))

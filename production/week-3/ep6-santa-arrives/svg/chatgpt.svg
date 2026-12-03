@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 560" width="500" height="560">
+<defs>
+<linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#f44336"/>
+<stop offset="1" stop-color="#b71c1c"/>
+</linearGradient>
+<linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffdbb5"/>
+<stop offset="1" stop-color="#f4ad83"/>
+</linearGradient>
+<linearGradient id="white" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fff"/>
+<stop offset="1" stop-color="#e7e7e7"/>
+</linearGradient>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+<feDropShadow dx="0" dy="5" stdDeviation="5" flood-opacity=".18"/>
+</filter>
+</defs>
+
+<!-- Background -->
+<circle cx="250" cy="270" r="225" fill="#e6f5ff"/>
+<circle cx="80" cy="110" r="5" fill="#fff"/>
+<circle cx="420" cy="150" r="7" fill="#fff"/>
+<circle cx="400" cy="350" r="5" fill="#fff"/>
+<path d="M95 220l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="#fff"/>
+<path d="M395 245l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#fff"/>
+
+<!-- Body -->
+<g filter="url(#shadow)">
+<path d="M115 485 Q105 390 155 330 Q190 290 250 290 Q310 290 345 330 Q395 390 385 485Z" fill="url(#red)" stroke="#a52323" stroke-width="4"/>
+<path d="M155 345 Q250 390 345 345 L365 485 H135Z" fill="url(#red)"/>
+<path d="M125 465 Q250 490 375 465 L385 505 Q250 535 115 505Z" fill="url(#white)" stroke="#ddd" stroke-width="3"/>
+<path d="M190 310 Q250 335 310 310 L295 365 Q250 390 205 365Z" fill="#fff" stroke="#ddd" stroke-width="3"/>
+<path d="M205 360 Q250 390 295 360 L310 485 H190Z" fill="url(#white)" stroke="#ddd" stroke-width="3"/>
+<rect x="215" y="405" width="70" height="35" rx="8" fill="#272727"/>
+<rect x="237" y="410" width="27" height="25" rx="3" fill="#f6c344"/>
+</g>
+
+<!-- Arms -->
+<path d="M145 350 Q95 365 90 430 Q85 460 120 465 L155 420Z" fill="url(#red)" stroke="#a52323" stroke-width="4"/>
+<path d="M355 350 Q405 365 410 430 Q415 460 380 465 L345 420Z" fill="url(#red)" stroke="#a52323" stroke-width="4"/>
+<ellipse cx="110" cy="460" rx="27" ry="19" fill="url(#white)"/>
+<ellipse cx="390" cy="460" rx="27" ry="19" fill="url(#white)"/>
+
+<!-- Neck -->
+<path d="M220 270 L220 315 Q250 345 280 315 L280 270Z" fill="url(#skin)"/>
+
+<!-- Face -->
+<ellipse cx="250" cy="218" rx="105" ry="112" fill="url(#skin)" stroke="#d58c67" stroke-width="3"/>
+
+<!-- Ears -->
+<ellipse cx="146" cy="230" rx="20" ry="29" fill="#f5b38f"/>
+<ellipse cx="354" cy="230" rx="20" ry="29" fill="#f5b38f"/>
+
+<!-- Hat -->
+<path d="M145 145 Q145 40 250 35 Q340 35 355 145 Q275 120 145 145Z" fill="url(#red)" stroke="#a52323" stroke-width="4"/>
+<path d="M145 135 Q250 105 355 135 L360 163 Q250 137 140 163Z" fill="url(#white)" stroke="#ddd" stroke-width="3"/>
+<circle cx="250" cy="36" r="24" fill="#fff" stroke="#ddd" stroke-width="3"/>
+
+<!-- Eyebrows -->
+<path d="M177 183 Q200 160 225 181" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+<path d="M275 181 Q300 160 323 183" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+
+<!-- Eyes -->
+<ellipse cx="202" cy="204" rx="12" ry="15" fill="#fff"/>
+<ellipse cx="298" cy="204" rx="12" ry="15" fill="#fff"/>
+<circle cx="204" cy="207" r="7" fill="#354c57"/>
+<circle cx="296" cy="207" r="7" fill="#354c57"/>
+<circle cx="206" cy="204" r="2.5" fill="#fff"/>
+<circle cx="298" cy="204" r="2.5" fill="#fff"/>
+
+<!-- Nose -->
+<ellipse cx="250" cy="237" rx="19" ry="15" fill="#e98d77"/>
+
+<!-- Mustache -->
+<path d="M250 250 Q220 225 192 245 Q174 263 189 282 Q214 290 250 261 Q286 290 311 282 Q326 263 308 245 Q280 225 250 250Z" fill="#fff" stroke="#ddd" stroke-width="2"/>
+<path d="M250 257 Q250 270 250 278" stroke="#ddd" stroke-width="2" fill="none"/>
+
+<!-- Beard -->
+<path d="M151 252 Q165 277 177 295 Q185 330 220 342 Q250 375 280 342 Q315 330 323 295 Q335 277 349 252 Q345 328 310 355 Q280 385 250 390 Q220 385 190 355 Q155 328 151 252Z" fill="url(#white)" stroke="#ddd" stroke-width="3"/>
+<path d="M180 294 Q200 320 220 320 M320 294 Q300 320 280 320" stroke="#e0e0e0" stroke-width="3" fill="none"/>
+
+<!-- Smile -->
+<path d="M230 282 Q250 297 270 282" fill="none" stroke="#b85b50" stroke-width="3" stroke-linecap="round"/>
+
+<!-- Rosy cheeks -->
+<ellipse cx="174" cy="249" rx="19" ry="10" fill="#ed8e87" opacity=".45"/>
+<ellipse cx="326" cy="249" rx="19" ry="10" fill="#ed8e87" opacity=".45"/>
+
+<!-- Decorative buttons -->
+<circle cx="250" cy="388" r="6" fill="#f6c344"/>
+<circle cx="250" cy="455" r="6" fill="#f6c344"/>
+
+<!-- Greeting -->
+<text x="250" y="545" font-family="Georgia,serif" font-size="25" font-weight="bold" text-anchor="middle" fill="#c62828">Merry Christmas!</text>
+</svg>

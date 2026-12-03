@@ -1,0 +1,33 @@
+# EP6 "Santa Arrives": sleigh with exactly 8 reindeer (Short, planned Fri 4 Dec 2026 07:30 IST = Thu 3 Dec 9 PM ET)
+
+Series: "Naughty or Nice: AI Edition" (plan: https://claude.ai/artifact/WcpKVKTUHjX3w5SkddRfM2). New host SANTA (art: brand/assets/characters/santa@4x.png, ElevenLabs gen sSWTOQOqKLC2E49T2f00 + Topaz 2x IOhJlCG9WZi4cYGcgAdr; voice: library "Mr. Claus" uDsPstFWFBUXjIBimV7s).
+
+## Real test (3–4 Dec 2026, ~00:30–00:40 IST, Claude's built-in browser)
+Prompt in all three: "Draw Santa in his sleigh pulled by exactly 8 reindeer, as an SVG. Reply with only the SVG code."
+- ChatGPT (chatgpt.com, logged out, temporary chat): first tried to make an image ("Log in to create images"), so a follow-up was sent: "Don't make an image. Write the SVG code yourself, only the code." Result svg/chatgpt-sleigh.svg: 8 reindeer (8 `<use href="#reindeer">`), but they face the sleigh (heads point right, sleigh on the right). FAIL.
+- Gemini (gemini.google.com, temporary chat, Auto): svg/gemini-sleigh.svg: 8 reindeer facing forward, but the reins run past the lead reindeer and end at the moon. The in-app preview also showed a blank box. FAIL.
+- Claude (claude.ai incognito, Opus 5.5 Medium): svg/claude-sleigh.svg: 8 reindeer (8 `<use href="#deer">`), facing forward, reins from Santa to the team. PASS.
+- Gate "at least 2 of 3 fail": PASSED (ChatGPT, Gemini). Earlier plain "Draw Santa" test: all three fine (svg/side_by_side.png), so it was not used.
+- Screens: screens/*.jpg. Renders: svg/*-sleigh.png (rsvg-convert, white background).
+
+## Spoken lines
+SANTA lines and the characters' one-line reactions are scripted around the real drawings (the AIs' real replies were SVG code, not sentences). Every drawing shown is the AI's real output.
+
+## Package
+- Title (59): ChatGPT Drew Santa's Reindeer Backwards. Gemini and Claude?
+- Description:
+  Santa took over the channel. His first test: draw his sleigh with exactly 8 reindeer, as SVG code.
+  ChatGPT drew 8 reindeer... all facing the sleigh.
+  Gemini's reins skip the reindeer and go straight to the moon.
+  Claude got 8 reindeer facing forward.
+  Coal so far: ChatGPT 1, Gemini 1, Claude 0.
+
+  These are the real drawings from the ChatGPT, Claude and Gemini apps (fresh chats, Dec 3, 2026), rendered from the SVG code each AI wrote. The cartoon characters and their voices are our own. Not linked to OpenAI, Google or Anthropic.
+
+  Who gets coal tomorrow? Comment a test for Santa.
+
+  #chatgpt #claude #gemini #aichallenge #christmas #santa #ai #shorts
+- Tags: chatgpt, claude, gemini, chatgpt vs gemini, chatgpt vs claude, ai challenge, santa, christmas, ai drawing, svg, ai fails, gemini ai, claude ai, ai shorts
+- Pinned comment: Santa needs tomorrow's test. Comment one, and the most-liked test gets used.
+- Thumbnail: thumbnail.png (frame 1 + "WRONG WAY?"). Not made for kids. Upload copy: out/W3-EP6-SANTA-SLEIGH/W3-EP6-SANTA-SLEIGH-upload.mp4 (3.6 MB).
+- Render: santa-sleigh-short.json, 31.98 s, speed 1.2.

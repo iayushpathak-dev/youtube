@@ -1,0 +1,357 @@
+{
+ "id": "W3-EP6-SANTA-SLEIGH",
+ "header": "NAUGHTY OR NICE: AI EDITION",
+ "speed": 1.2,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.7,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-3/ep6-santa-arrives/audio/p1a.mp3",
+   "caption": "HO HO HO! NO!",
+   "pop": false,
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-3/ep6-santa-arrives/svg/chatgpt-sleigh.png",
+     "w": 1000,
+     "x": 0.5,
+     "y": 0.25,
+     "at": -0.5,
+     "sfx": "none",
+     "label": "GPT",
+     "label_who": "gpt",
+     "crop": [
+      40,
+      170,
+      920,
+      430
+     ]
+    },
+    {
+     "type": "sticker",
+     "text": "REINDEER FACING SANTA",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.37,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-3/ep6-santa-arrives/audio/p2.mp3",
+   "caption": "I'm Santa! I told three AIs: draw my sleigh with EXACTLY eight reindeer!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "EXACTLY 8 REINDEER",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "x": 0.5,
+     "y": 0.3,
+     "rot": -3,
+     "size": "L",
+     "at_word": 9
+    },
+    {
+     "type": "scoreboard",
+     "values": [
+      0,
+      0,
+      0
+     ],
+     "title": "COAL",
+     "y": 0.62,
+     "at_word": 11
+    }
+   ],
+   "cap_y": 1560
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-3/ep6-santa-arrives/audio/g1.mp3",
+   "caption": "Eight reindeer! Nailed it!",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-3/ep6-santa-arrives/svg/chatgpt-sleigh.png",
+     "w": 1000,
+     "x": 0.5,
+     "y": 0.25,
+     "at": -0.5,
+     "sfx": "none",
+     "label": "GPT",
+     "label_who": "gpt",
+     "crop": [
+      40,
+      170,
+      920,
+      430
+     ]
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-3/ep6-santa-arrives/audio/p3.mp3",
+   "caption": "They're all facing ME! COAL!",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-3/ep6-santa-arrives/svg/chatgpt-sleigh.png",
+     "w": 1000,
+     "x": 0.5,
+     "y": 0.25,
+     "at": -0.5,
+     "sfx": "none",
+     "label": "GPT",
+     "label_who": "gpt",
+     "crop": [
+      40,
+      170,
+      920,
+      430
+     ]
+    },
+    {
+     "type": "sticker",
+     "text": "BACKWARDS",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.37,
+     "rot": 5,
+     "size": "L",
+     "at_word": 2
+    },
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      0,
+      0
+     ],
+     "title": "COAL",
+     "y": 0.62,
+     "at_word": 4
+    }
+   ],
+   "cap_y": 1560
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-3/ep6-santa-arrives/audio/m1.mp3",
+   "caption": "Mine fly the right way. Obviously.",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-3/ep6-santa-arrives/svg/gemini-sleigh.png",
+     "w": 1000,
+     "x": 0.5,
+     "y": 0.25,
+     "at": -0.5,
+     "sfx": "none",
+     "label": "GEMINI",
+     "label_who": "gemini",
+     "crop": [
+      90,
+      30,
+      930,
+      250
+     ]
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-3/ep6-santa-arrives/audio/p4.mp3",
+   "caption": "Your reins are tied to the MOON! COAL for you!",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-3/ep6-santa-arrives/svg/gemini-sleigh.png",
+     "w": 1000,
+     "x": 0.5,
+     "y": 0.25,
+     "at": -0.5,
+     "sfx": "none",
+     "label": "GEMINI",
+     "label_who": "gemini",
+     "crop": [
+      90,
+      30,
+      930,
+      250
+     ]
+    },
+    {
+     "type": "sticker",
+     "text": "REINS GO TO THE MOON",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.37,
+     "rot": -4,
+     "size": "L",
+     "at_word": 5
+    },
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      1,
+      0
+     ],
+     "title": "COAL",
+     "y": 0.62,
+     "at_word": 7
+    }
+   ],
+   "cap_y": 1560
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-3/ep6-santa-arrives/audio/c1.mp3",
+   "caption": "Before I answer... I counted them twice. Eight. All facing forward.",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-3/ep6-santa-arrives/svg/claude-sleigh.png",
+     "w": 1000,
+     "x": 0.5,
+     "y": 0.25,
+     "at": -0.5,
+     "sfx": "none",
+     "label": "CLAUDE",
+     "label_who": "claude",
+     "crop": [
+      170,
+      105,
+      830,
+      290
+     ]
+    },
+    {
+     "type": "sticker",
+     "text": "8, FACING FORWARD",
+     "fill": [
+      40,
+      150,
+      80
+     ],
+     "x": 0.5,
+     "y": 0.37,
+     "rot": 3,
+     "size": "S",
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-3/ep6-santa-arrives/audio/p5.mp3",
+   "caption": "Ho ho ho! Nice... for now! Who gets coal tomorrow? YOU pick the test!",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      1,
+      0
+     ],
+     "title": "COAL",
+     "y": 0.62,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "NICE. FOR NOW.",
+     "fill": [
+      40,
+      150,
+      80
+     ],
+     "x": 0.5,
+     "y": 0.28,
+     "rot": -3,
+     "size": "L",
+     "at_word": 3
+    },
+    {
+     "type": "sticker",
+     "text": "COMMENT TOMORROW'S TEST",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "x": 0.5,
+     "y": 0.36,
+     "rot": 3,
+     "size": "S",
+     "at_word": 10
+    }
+   ],
+   "cap_y": 1560
+  }
+ ]
+}

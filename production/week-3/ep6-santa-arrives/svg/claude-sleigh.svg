@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1033"/>
+      <stop offset="0.7" stop-color="#1f2f6b"/>
+      <stop offset="1" stop-color="#3a4f8f"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.55" stop-color="#fff8d6" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#fff8d6" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- One reindeer, facing right, centered on its body -->
+    <g id="deer">
+      <!-- legs (leaping pose) -->
+      <g stroke="#6b4423" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <polyline points="22,6 40,18 48,13"/>
+        <polyline points="14,9 28,24 36,24"/>
+        <polyline points="-20,6 -40,16 -50,12"/>
+        <polyline points="-14,9 -32,24 -42,24"/>
+      </g>
+      <g fill="#2b1a0e">
+        <circle cx="48" cy="13" r="3"/>
+        <circle cx="36" cy="24" r="3"/>
+        <circle cx="-50" cy="12" r="3"/>
+        <circle cx="-42" cy="24" r="3"/>
+      </g>
+      <!-- tail -->
+      <ellipse cx="-33" cy="-8" rx="6" ry="4" fill="#f3e6d0"/>
+      <!-- body -->
+      <ellipse cx="0" cy="0" rx="33" ry="15" fill="#8b5a2b"/>
+      <ellipse cx="2" cy="7" rx="22" ry="6" fill="#c49a6c"/>
+
+      <!-- neck -->
+      <path d="M16,-8 L32,-30 L44,-25 L30,4 Z" fill="#8b5a2b"/>
+      <!-- head -->
+      <ellipse cx="45" cy="-30" rx="12" ry="8" fill="#8b5a2b"/>
+      <ellipse cx="56" cy="-27" rx="6" ry="4.5" fill="#6b4423"/>
+      <circle cx="61" cy="-27.5" r="2.6" fill="#1a1a1a"/>
+      <circle cx="46" cy="-33" r="2" fill="#111"/>
+      <ellipse cx="36" cy="-36" rx="6" ry="2.5" fill="#6b4423" transform="rotate(-30 36 -36)"/>
+      <!-- antlers -->
+      <path d="M40,-37 L34,-52 L26,-58 M34,-52 L36,-63 M37,-45 L29,-47 M46,-37 L48,-54 L42,-63 M48,-54 L57,-60 M47,-46 L55,-48"
+            stroke="#e0caa4" stroke-width="3" stroke-linecap="round" fill="none"/>
+      <!-- harness -->
+      <line x1="-4" y1="-15" x2="-4" y2="15" stroke="#c0392b" stroke-width="5"/>
+      <path d="M24,-14 Q30,-2 38,-8" stroke="#c0392b" stroke-width="4" fill="none"/>
+      <circle cx="31" cy="-6" r="3.2" fill="#ffd700" stroke="#b8860b" stroke-width="1"/>
+    </g>
+  </defs>
+
+  <!-- sky -->
+  <rect width="1200" height="450" fill="url(#sky)"/>
+
+  <!-- moon -->
+  <circle cx="1080" cy="80" r="70" fill="url(#moonGlow)"/>
+  <circle cx="1080" cy="80" r="42" fill="#fff4c2"/>
+  <circle cx="1068" cy="70" r="7" fill="#efe2a8"/>
+  <circle cx="1092" cy="92" r="5" fill="#efe2a8"/>
+
+  <!-- stars -->
+  <g fill="#ffffff">
+    <circle cx="60" cy="40" r="1.8"/><circle cx="140" cy="110" r="1.4"/><circle cx="210" cy="30" r="2"/>
+    <circle cx="300" cy="80" r="1.3"/><circle cx="380" cy="25" r="1.8"/><circle cx="470" cy="95" r="1.5"/>
+    <circle cx="560" cy="40" r="2"/><circle cx="640" cy="120" r="1.3"/><circle cx="720" cy="55" r="1.7"/>
+
+    <circle cx="810" cy="20" r="1.4"/><circle cx="880" cy="100" r="1.9"/><circle cx="960" cy="35" r="1.5"/>
+    <circle cx="1160" cy="160" r="1.6"/><circle cx="1000" cy="170" r="1.2"/><circle cx="90" cy="190" r="1.3"/>
+    <circle cx="430" cy="150" r="1.2"/><circle cx="760" cy="150" r="1.4"/><circle cx="1150" cy="30" r="1.7"/>
+  </g>
+
+  <!-- snowy hills -->
+  <path d="M0,390 Q150,350 320,385 Q480,415 650,375 Q820,340 1000,380 Q1110,400 1200,370 L1200,450 L0,450 Z" fill="#dfe8f5"/>
+  <path d="M0,420 Q200,395 420,425 Q640,450 860,415 Q1040,395 1200,420 L1200,450 L0,450 Z" fill="#f6f9fd"/>
+  <g fill="#1d3b2a">
+    <polygon points="120,380 135,345 150,380"/><polygon points="160,383 172,355 184,383"/>
+    <polygon points="700,372 716,334 732,372"/><polygon points="740,370 752,342 764,370"/>
+    <polygon points="1040,384 1055,350 1070,384"/>
+  </g>
+
+  <!-- sparkle trail -->
+  <g fill="#ffe680" opacity="0.85">
+    <circle cx="200" cy="300" r="3"/><circle cx="170" cy="312" r="2.4"/><circle cx="140" cy="322" r="2"/>
+    <circle cx="110" cy="330" r="1.6"/><circle cx="80" cy="336" r="1.3"/><circle cx="185" cy="285" r="1.8"/>
+    <circle cx="150" cy="300" r="1.5"/><circle cx="115" cy="310" r="1.2"/>
+  </g>
+
+  <!-- traces (harness lines) -->
+  <polyline points="430,240 538,254 658,239 778,224 898,209" stroke="#8a6d1f" stroke-width="2.5" fill="none"/>
+  <polyline points="435,252 516,280 636,265 756,250 876,235" stroke="#b8902a" stroke-width="2.5" fill="none"/>
+
+  <!-- back row of reindeer (4) -->
+  <g opacity="0.85">
+    <use href="#deer" x="542" y="254"/>
+    <use href="#deer" x="662" y="239"/>
+    <use href="#deer" x="782" y="224"/>
+    <use href="#deer" x="902" y="209"/>
+  </g>
+
+
+  <!-- front row of reindeer (4) -->
+  <use href="#deer" x="520" y="280"/>
+  <use href="#deer" x="640" y="265"/>
+  <use href="#deer" x="760" y="250"/>
+  <use href="#deer" x="880" y="235"/>
+
+  <!-- gift sack -->
+  <ellipse cx="258" cy="222" rx="30" ry="34" fill="#7a5230"/>
+  <path d="M245,192 Q258,182 271,192" stroke="#5a3a1f" stroke-width="4" fill="none"/>
+  <rect x="236" y="180" width="18" height="16" fill="#2e8b57"/>
+  <rect x="243" y="180" width="4" height="16" fill="#ffd700"/>
+  <rect x="258" y="172" width="16" height="20" fill="#3a6fd8"/>
+  <rect x="264" y="172" width="4" height="20" fill="#f0f0f0"/>
+
+  <!-- Santa -->
+  <ellipse cx="322" cy="226" rx="32" ry="30" fill="#c8102e"/>
+  <rect x="292" y="232" width="60" height="9" fill="#1a1a1a"/>
+  <rect x="316" y="231" width="12" height="11" fill="none" stroke="#ffd700" stroke-width="2.5"/>
+  <!-- arm holding reins -->
+  <path d="M338,212 Q358,214 372,226" stroke="#c8102e" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <circle cx="376" cy="228" r="7" fill="#1a1a1a"/>
+  <!-- face -->
+  <circle cx="330" cy="180" r="16" fill="#f5c9a0"/>
+  <path d="M312,180 Q311,214 330,220 Q349,214 348,180 Q330,193 312,180 Z" fill="#ffffff"/>
+  <ellipse cx="323" cy="189" rx="7" ry="3.5" fill="#f2f2f2"/>
+  <ellipse cx="337" cy="189" rx="7" ry="3.5" fill="#f2f2f2"/>
+  <circle cx="330" cy="185" r="3.5" fill="#e8908a"/>
+  <circle cx="324" cy="177" r="1.8" fill="#222"/>
+  <circle cx="337" cy="177" r="1.8" fill="#222"/>
+  <ellipse cx="320" cy="184" rx="3" ry="2" fill="#f29a9a" opacity="0.6"/>
+  <ellipse cx="341" cy="184" rx="3" ry="2" fill="#f29a9a" opacity="0.6"/>
+
+  <!-- hat -->
+  <path d="M313,171 L347,171 L333,148 Q314,138 300,156 Z" fill="#c8102e"/>
+  <rect x="311" y="166" width="38" height="9" rx="4.5" fill="#ffffff"/>
+  <circle cx="300" cy="157" r="6" fill="#ffffff"/>
+
+  <!-- sleigh -->
+  <path d="M228,250 L228,214 Q230,203 244,207 L254,250 Z" fill="#a50d24" stroke="#ffd700" stroke-width="3"/>
+  <path d="M228,250 L400,250 Q424,250 430,228 Q433,214 446,218 Q441,234 436,252 Q424,302 380,305 L262,305 Q232,305 228,280 Z"
+        fill="#b5122b" stroke="#ffd700" stroke-width="3"/>
+  <path d="M255,270 Q320,288 395,268" stroke="#ffd700" stroke-width="2" fill="none"/>
+  <circle cx="325" cy="280" r="5" fill="#ffd700"/>
+  <!-- runners -->
+  <g stroke="#ffd700" stroke-width="5" stroke-linecap="round" fill="none">
+    <line x1="250" y1="305" x2="250" y2="322"/>
+    <line x1="385" y1="305" x2="385" y2="322"/>
+    <path d="M212,322 L420,322 Q452,322 456,300 Q458,288 447,291"/>
+  </g>
+
+  <!-- reins to the lead pair -->
+  <line x1="376" y1="228" x2="911" y2="229" stroke="#ffd700" stroke-width="1.5"/>
+  <line x1="376" y1="228" x2="933" y2="203" stroke="#ffd700" stroke-width="1.5"/>
+</svg>
