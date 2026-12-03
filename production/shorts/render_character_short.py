@@ -679,7 +679,7 @@ def main():
         clean = i == 0 and lt < spec.get('hook_clean', 0)
         show = ln.get('show', who)
         mouth = ln['_mouth'][min(max(fi, 0), len(ln['_mouth']) - 1)] if 0 <= lt <= ln['dur'] else 'rest'
-        if clean:
+        if clean and not spec.get('hook_show_char'):
             pass
         elif ln['shot'] in ('solo', 'intro'):
             hgt = ln.get('h', 1700 if ln['shot'] == 'solo' else 2500)
