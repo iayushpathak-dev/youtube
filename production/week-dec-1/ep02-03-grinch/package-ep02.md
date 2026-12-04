@@ -22,3 +22,7 @@ Approval: Ayush 4 Dec 23:17 IST "Haan, 7:30 AM schedule karo" (after seeing the 
 
 ## Gate
 - Run 1 (independent agent, 23:20 IST): NO-GO: title 62 chars + 'lasted one round' false + 'tonight' wrong for US. Fixed: new title, Santa line 'Caught in ONE round', end 'Full game drops next', audio peak lowered.
+- Run 2 (independent agent, 23:30 IST): video PASS; only the description line "on the channel" flagged (long not out yet). Fixed to "drops Saturday on the channel." -> GO.
+
+## Status
+- 2026-12-04 23:35 IST: SCHEDULED for Sat 5 Dec 07:30 IST (GMT+05:30) in Studio via Chrome. https://youtube.com/shorts/E3qJadUeoDY. Title, description, 13 tags, custom thumbnail, not made for kids, altered/AI content = Yes. Pinned comment + 1 h check scheduled for 07:40 IST.
