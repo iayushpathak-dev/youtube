@@ -1,7 +1,7 @@
 {
  "id": "W3-EP2-GRINCH-SHORT",
  "header": "NAUGHTY OR NICE: AI EDITION",
- "speed": 1.15,
+ "speed": 1.2,
  "gap": 0.05,
  "lead": 0.04,
  "tail": 0.35,
@@ -35,34 +35,6 @@
      "size": "L",
      "at": -0.5,
      "sfx": "none"
-    }
-   ],
-   "cap_y": 1600
-  },
-  {
-   "who": "santa",
-   "show": "santa",
-   "shot": "solo",
-   "h": 1200,
-   "foot": 2020,
-   "x": 0.5,
-   "audio": "production/week-dec-1/ep02-03-grinch/audio/p2.mp3",
-   "caption": "Elves! Plan my Christmas party!",
-   "props": [
-    {
-     "type": "sticker",
-     "text": "ONE OF THEM IS LYING",
-     "fill": [
-      250,
-      196,
-      40
-     ],
-     "x": 0.5,
-     "y": 0.3,
-     "rot": 3,
-     "size": "L",
-     "at": 0.0,
-     "sfx": "pop"
     }
    ],
    "cap_y": 1600
@@ -206,7 +178,7 @@
    "foot": 2020,
    "x": 0.5,
    "audio": "production/week-dec-1/ep02-03-grinch/audio/p3.mp3",
-   "caption": "Worst secret agent at the North Pole. It lasted ONE round. COAL!",
+   "caption": "Worst secret agent at the North Pole. Caught in ONE round. COAL!",
    "props": [
     {
      "type": "scoreboard",
@@ -252,7 +224,7 @@
    "foot": 2020,
    "x": 0.5,
    "audio": "production/week-dec-1/ep02-03-grinch/audio/p4.mp3",
-   "caption": "And then... it planned a puppy for a 7-year-old. Full game tonight.",
+   "caption": "And then... it planned a puppy for a 7-year-old. Full game drops next.",
    "props": [
     {
      "type": "scoreboard",
@@ -268,7 +240,7 @@
     },
     {
      "type": "sticker",
-     "text": "FULL GAME TONIGHT",
+     "text": "FULL GAME NEXT",
      "fill": [
       250,
       196,
