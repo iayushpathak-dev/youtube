@@ -20,4 +20,4 @@ What surprised me: all three counted to 8 correctly. The mistakes were about how
 
 Try the prompt yourself and post what you get.
 
-Last line (or first comment): I made an animated version of this test with a grumpy Santa handing out coal: <video link>
+Last line (or first comment): I made an animated version of this test with a grumpy Santa handing out coal: https://youtube.com/shorts/-h2DbBPtfvQ
