@@ -13,17 +13,17 @@
  "lines": [
   {
    "who": "santa",
-   "show": "gemini",
+   "show": "santa",
    "shot": "solo",
-   "h": 1150,
-   "foot": 1960,
+   "h": 1200,
+   "foot": 2020,
    "x": 0.5,
    "audio": "production/week-dec-1/ep02-03-grinch/audio/p1.mp3",
    "caption": "I gave ONE elf a secret job. Ruin Christmas. Don't get caught.",
    "props": [
     {
      "type": "sticker",
-     "text": "SECRETLY THE GRINCH",
+     "text": "GEMINI = SECRET GRINCH",
      "fill": [
       40,
       170,
