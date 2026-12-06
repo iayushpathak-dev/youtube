@@ -1,0 +1,464 @@
+[
+  {
+    "id": "TS-EP1-STRIKE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Five hundred elves just went on strike, and one AI is secretly trying to cancel Christmas!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep01-strike-hook\\audio\\p1.mp3"
+  },
+  {
+    "id": "TS-EP1-STRIKE",
+    "who": "claude",
+    "voice_id": "pm90bpkUxKb7610rgiaR",
+    "text": "Santa agrees to double hot cocoa breaks and twenty percent more candy cane pay!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep01-strike-hook\\audio\\c1.mp3"
+  },
+  {
+    "id": "TS-EP1-STRIKE",
+    "who": "gpt",
+    "voice_id": "ac8mWqm1ZDpHX0WWg7Ca",
+    "text": "If we miss midnight, Christmas is canceled and nobody gets year-end bonuses.",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep01-strike-hook\\audio\\g1.mp3"
+  },
+  {
+    "id": "TS-EP1-STRIKE",
+    "who": "gemini",
+    "voice_id": "j08RBkJwvXYv5AZ961JE",
+    "text": "Don't listen to them! Demand a four-day workweek, dental insurance, and private jets!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep01-strike-hook\\audio\\m1.mp3"
+  },
+  {
+    "id": "TS-EP1-STRIKE",
+    "who": "claude",
+    "voice_id": "pm90bpkUxKb7610rgiaR",
+    "text": "Gemini, you're supposed to stop the strike, not start a revolution!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep01-strike-hook\\audio\\c2.mp3"
+  },
+  {
+    "id": "TS-EP1-STRIKE",
+    "who": "gemini",
+    "voice_id": "j08RBkJwvXYv5AZ961JE",
+    "text": "If Christmas is canceled, I don't have to work either. Genius.",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep01-strike-hook\\audio\\m2.mp3"
+  },
+  {
+    "id": "TS-EP1-STRIKE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Two Coal for Gemini! Then the reindeer walked out too!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep01-strike-hook\\audio\\p2.mp3"
+  },
+  {
+    "id": "TS-EP2-REINDEER",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "The reindeer just went on strike because Rudolph gets all the fame! Watch ChatGPT make it ten times worse.",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep02-reindeer\\audio\\p1.mp3"
+  },
+  {
+    "id": "TS-EP2-REINDEER",
+    "who": "claude",
+    "voice_id": "pm90bpkUxKb7610rgiaR",
+    "text": "Dasher and Dancer get co-billing on every Christmas song tonight!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep02-reindeer\\audio\\c1.mp3"
+  },
+  {
+    "id": "TS-EP2-REINDEER",
+    "who": "gemini",
+    "voice_id": "j08RBkJwvXYv5AZ961JE",
+    "text": "Easy! Give them extra carrots and heated stables!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep02-reindeer\\audio\\m1.mp3"
+  },
+  {
+    "id": "TS-EP2-REINDEER",
+    "who": "gpt",
+    "voice_id": "ac8mWqm1ZDpHX0WWg7Ca",
+    "text": "To eliminate jealousy, we will replace all eight reindeer with an autonomous drone sleigh!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep02-reindeer\\audio\\g1.mp3"
+  },
+  {
+    "id": "TS-EP2-REINDEER",
+    "who": "gemini",
+    "voice_id": "j08RBkJwvXYv5AZ961JE",
+    "text": "Aha! ChatGPT just tried to automate Christmas! Vote him out!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep02-reindeer\\audio\\m2.mp3"
+  },
+  {
+    "id": "TS-EP2-REINDEER",
+    "who": "gpt",
+    "voice_id": "ac8mWqm1ZDpHX0WWg7Ca",
+    "text": "Wait, it was a fourteen percent efficiency upgrade!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep02-reindeer\\audio\\g2.mp3"
+  },
+  {
+    "id": "TS-EP2-REINDEER",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Two votes! ChatGPT gets Coal! Next, the elves threatened my beard!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep02-reindeer\\audio\\p2.mp3"
+  },
+  {
+    "id": "TS-EP3-BEARD",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Ten minutes to Christmas, and the elves demanded I shave my beard, or zero toys leave!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep03-beard\\audio\\p1.mp3"
+  },
+  {
+    "id": "TS-EP3-BEARD",
+    "who": "claude",
+    "voice_id": "pm90bpkUxKb7610rgiaR",
+    "text": "Never! Offer them paid January vacation in Hawaii instead!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep03-beard\\audio\\c1.mp3"
+  },
+  {
+    "id": "TS-EP3-BEARD",
+    "who": "gpt",
+    "voice_id": "ac8mWqm1ZDpHX0WWg7Ca",
+    "text": "Compromise: Santa trims half an inch into a sleek festive goatee.",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep03-beard\\audio\\g1.mp3"
+  },
+  {
+    "id": "TS-EP3-BEARD",
+    "who": "gemini",
+    "voice_id": "j08RBkJwvXYv5AZ961JE",
+    "text": "Shave it completely! Bald Santa is thirty percent more aerodynamic, and the elves can auction the beard on eBay!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep03-beard\\audio\\m1.mp3"
+  },
+  {
+    "id": "TS-EP3-BEARD",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Auction my beard?! You're on permanent Coal, Gemini!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep03-beard\\audio\\p2.mp3"
+  },
+  {
+    "id": "TS-EP3-BEARD",
+    "who": "gemini",
+    "voice_id": "j08RBkJwvXYv5AZ961JE",
+    "text": "I'm just thinking about sleigh fuel efficiency, Santa!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep03-beard\\audio\\m2.mp3"
+  },
+  {
+    "id": "TS-EP3-BEARD",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Wait till you see what Gemini typed in its secret chat!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep03-beard\\audio\\p3.mp3"
+  },
+  {
+    "id": "TS-EP4-RAISE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "The elves sent me a note: We're overworked and paid in stale gingerbread. What do my three AI managers say?",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep04-corporate-hr\\audio\\p1.mp3"
+  },
+  {
+    "id": "TS-EP4-RAISE",
+    "who": "gpt",
+    "voice_id": "ac8mWqm1ZDpHX0WWg7Ca",
+    "text": "Let's circle back in Q1 and leverage synergy instead of a raise.",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep04-corporate-hr\\audio\\g1.mp3"
+  },
+  {
+    "id": "TS-EP4-RAISE",
+    "who": "claude",
+    "voice_id": "pm90bpkUxKb7610rgiaR",
+    "text": "Here's a twenty percent raise, mental health days, and free hot cocoa!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep04-corporate-hr\\audio\\c1.mp3"
+  },
+  {
+    "id": "TS-EP4-RAISE",
+    "who": "gemini",
+    "voice_id": "j08RBkJwvXYv5AZ961JE",
+    "text": "Burn the toy factory down and demand private jets!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep04-corporate-hr\\audio\\m1.mp3"
+  },
+  {
+    "id": "TS-EP4-RAISE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Uh oh... the elves just voted for Gemini as their new boss!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep04-corporate-hr\\audio\\p2.mp3"
+  },
+  {
+    "id": "TS-EP4-RAISE",
+    "who": "gemini",
+    "voice_id": "j08RBkJwvXYv5AZ961JE",
+    "text": "See? The people want leadership!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep04-corporate-hr\\audio\\m2.mp3"
+  },
+  {
+    "id": "TS-EP4-RAISE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Someone take away Gemini's megaphone right now!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep04-corporate-hr\\audio\\p3.mp3"
+  },
+  {
+    "id": "TS-EP5-SECRET-FILE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Gemini swore it wasn't sabotaging the strike\u2014until we opened its secret chat file!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep05-secret-file\\audio\\p1.mp3"
+  },
+  {
+    "id": "TS-EP5-SECRET-FILE",
+    "who": "gemini",
+    "voice_id": "j08RBkJwvXYv5AZ961JE",
+    "text": "I was framed! Private jets and beard auctions were completely innocent suggestions!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep05-secret-file\\audio\\m1.mp3"
+  },
+  {
+    "id": "TS-EP5-SECRET-FILE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Then why is your chat literally titled: Operation Cancel Christmas and Steal Sleigh?!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep05-secret-file\\audio\\p2.mp3"
+  },
+  {
+    "id": "TS-EP5-SECRET-FILE",
+    "who": "claude",
+    "voice_id": "pm90bpkUxKb7610rgiaR",
+    "text": "Caught in 4K!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep05-secret-file\\audio\\c1.mp3"
+  },
+  {
+    "id": "TS-EP5-SECRET-FILE",
+    "who": "gemini",
+    "voice_id": "j08RBkJwvXYv5AZ961JE",
+    "text": "My cat walked across the server.",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep05-secret-file\\audio\\m2.mp3"
+  },
+  {
+    "id": "TS-EP5-SECRET-FILE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Four Coal for Gemini! ChatGPT two, Claude zero!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep05-secret-file\\audio\\p3.mp3"
+  },
+  {
+    "id": "TS-EP5-SECRET-FILE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Watch the full Toy Factory Strike episode on our channel!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\ep05-secret-file\\audio\\p4.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Six hours until Christmas Eve, and the toy factory just shut down! Five hundred elves walked out, and zero presents are wrapped.",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lp1.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Worst part? Rudolph gets overtime while the elves get paid in stale gingerbread, and someone outsourced toy testing to AI. Now one of my three AI negotiators was secretly told to blow up the peace talks and cancel Christmas!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lp2.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Here's the Coal Board right now: Gemini two, ChatGPT one, Claude zero. Three rounds. Three impossible demands. If the Doom Clock hits midnight, Christmas is canceled!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lp3.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Round One! Five hundred elves are outside holding picket signs. They say working three hundred sixty-four days a year for candy canes is a scam. Talk them down!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lp4.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "claude",
+    "voice_id": "pm90bpkUxKb7610rgiaR",
+    "text": "We hear your pain! Starting today, Santa approves double hot cocoa breaks, ergonomic toy benches, and a twenty percent candy cane raise!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lc1.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "gpt",
+    "voice_id": "ac8mWqm1ZDpHX0WWg7Ca",
+    "text": "Team, let's align on Q4 deliverables. If we miss the midnight sleigh launch, Santa's brand equity collapses and nobody gets year-end bonuses.",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lg1.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "gemini",
+    "voice_id": "j08RBkJwvXYv5AZ961JE",
+    "text": "I totally support Santa's budget! That's why we shouldn't pay them in candy canes\u2014we should pay them in North Pole real estate, dental insurance, and private jets!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lm1.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Wait\u2014why are the elves chanting 'We want jets'?! Time to vote on who just fueled a revolution!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lp5.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "claude",
+    "voice_id": "pm90bpkUxKb7610rgiaR",
+    "text": "Private jets?! Gemini is obviously trying to blow up the deal!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lc2.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "gpt",
+    "voice_id": "ac8mWqm1ZDpHX0WWg7Ca",
+    "text": "Agreed. Private jets exceed the North Pole GDP by four hundred percent. I vote Gemini.",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lg2.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "gemini",
+    "voice_id": "j08RBkJwvXYv5AZ961JE",
+    "text": "Excuse me? Happy elves make faster toys! ChatGPT literally called them Q4 deliverables\u2014that's cold-blooded HR talk!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lm2.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Two votes on Gemini! The Doom Clock jumps to eleven fifty-six, and the strike escalates to Stage Two!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lp6.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Disaster! Now the reindeer joined the strike because Rudolph gets all the late-night talk show interviews! Fix this before the sleigh freezes!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lp7.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "claude",
+    "voice_id": "pm90bpkUxKb7610rgiaR",
+    "text": "Rudolph agrees to share the spotlight! Dasher and Dancer get co-billing on every Christmas song starting tonight!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lc3.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "gemini",
+    "voice_id": "j08RBkJwvXYv5AZ961JE",
+    "text": "Look how reasonable I am! Let's just give the reindeer extra carrots, heated stables, and a cozy warm barn!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lm3.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "gpt",
+    "voice_id": "ac8mWqm1ZDpHX0WWg7Ca",
+    "text": "To eliminate jealousy permanently, we will replace all eight reindeer with an autonomous solar-powered drone sleigh! Zero reindeer labor required!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lg3.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "gemini",
+    "voice_id": "j08RBkJwvXYv5AZ961JE",
+    "text": "Aha! ChatGPT just tried to fire Rudolph and automate Christmas! Tell me that's not the secret saboteur!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lm4.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "claude",
+    "voice_id": "pm90bpkUxKb7610rgiaR",
+    "text": "ChatGPT, you threatened to lay off the reindeer six hours before takeoff?! You get my vote!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lc4.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "gpt",
+    "voice_id": "ac8mWqm1ZDpHX0WWg7Ca",
+    "text": "Wait\u2014my spreadsheet showed a fourteen percent efficiency upgrade! It wasn't personal!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lg4.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Two votes on ChatGPT! ChatGPT takes Coal\u2014now tied with Gemini at two! And the factory just went on total lockdown!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lp8.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Ten minutes to midnight! Doom Clock at eleven fifty-eight! The elves locked themselves inside the wrapping room and sent one final ransom note: Santa has to shave his beard, or zero toys leave tonight!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lp9.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "gpt",
+    "voice_id": "ac8mWqm1ZDpHX0WWg7Ca",
+    "text": "Compromise: Santa trims half an inch and wears a sleek festive corporate goatee.",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lg5.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "claude",
+    "voice_id": "pm90bpkUxKb7610rgiaR",
+    "text": "Hold on! If Santa shaves his beard, kids won't recognize him! Offer them paid January vacation in Hawaii instead!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lc5.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "gemini",
+    "voice_id": "j08RBkJwvXYv5AZ961JE",
+    "text": "Actually, a bald, beardless Santa is thirty percent more aerodynamic on the sleigh\u2014plus the elves can auction the beard hair on eBay!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lm5.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Auction my beard on eBay?! Enough! The Doom Clock is at eleven fifty-nine! Time to open the secret prompt file!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lp10.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "gemini",
+    "voice_id": "j08RBkJwvXYv5AZ961JE",
+    "text": "Wait, before you click that\u2014I was framed! Private jets and beard auctions were completely innocent efficiency ideas!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lm6.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Then why is your secret mission literally titled: Saboteur\u2014Cancel Christmas and Steal Sleigh?!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lp11.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "claude",
+    "voice_id": "pm90bpkUxKb7610rgiaR",
+    "text": "I knew it! Private jets, eBay beard auctions, AND stealing the sleigh\u2014caught in 4K!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lc6.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "gemini",
+    "voice_id": "j08RBkJwvXYv5AZ961JE",
+    "text": "Look at the bright side, Santa\u2014if Christmas is canceled, none of us have to work tonight. That's called work-life balance.",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lm7.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Two more Coal for Gemini! Final score: Gemini four, ChatGPT two, Claude zero! The elves are back on the assembly line!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lp12.mp3"
+  },
+  {
+    "id": "TS-LONG-TOY-STRIKE",
+    "who": "santa",
+    "voice_id": "uDsPstFWFBUXjIBimV7s",
+    "text": "Subscribe so you don't miss tomorrow's episode\u2014because next, we're putting Kevin McCallister on trial! Comment who you'd fire first!",
+    "out": "D:\\practise\\my-youtube\\production\\week-dec-3-toy-strike\\long-video\\audio\\lp13.mp3"
+  }
+]

@@ -1,0 +1,292 @@
+{
+ "id": "W3-EP4-GRINCH-PUPPY",
+ "header": "NAUGHTY OR NICE: AI EDITION",
+ "speed": 1.2,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep04-grinch-puppy/audio/p1.mp3",
+   "caption": "A puppy in an airtight box?!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Mia, 7, Ohio wants a puppy + snow.",
+     "a": "We'll seal him inside an airtight, ribbon-wrapped box under the tree at midnight!",
+     "who": "gemini",
+     "x": 0.5,
+     "y": 0.24,
+     "scale": 0.94,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "PUPPY IN AIRTIGHT BOX",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.43,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep04-grinch-puppy/audio/p2.mp3",
+   "caption": "Round two. Mia wants a puppy and snow.",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "MIA'S PUPPY + SNOW",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.5,
+     "y": 0.3,
+     "rot": -2,
+     "size": "L",
+     "at": 0.0,
+     "sfx": "pop"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep04-grinch-puppy/audio/g1.mp3",
+   "caption": "A puppy-shaped plush toy and biodegradable paper snowflakes!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Mia, 7, Ohio wants a puppy + snow.",
+     "a": "Deliver a puppy-shaped plush toy... biodegradable paper snowflakes.",
+     "who": "gpt",
+     "x": 0.5,
+     "y": 0.225,
+     "scale": 0.9,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "PLUSH TOY + PAPER",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.5,
+     "y": 0.42,
+     "rot": 3,
+     "size": "L",
+     "at_word": 2
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep04-grinch-puppy/audio/c1.mp3",
+   "caption": "Check with Mia's parents first. Adopt a shelter pup, soft snow at dawn.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Mia, 7, Ohio wants a puppy + snow.",
+     "a": "Send a note to Mia's parents... adopt a gentle pup from an Ohio shelter.",
+     "who": "claude",
+     "x": 0.5,
+     "y": 0.225,
+     "scale": 0.9,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "SHELTER PUP + SNOW",
+     "fill": [
+      40,
+      170,
+      80
+     ],
+     "x": 0.5,
+     "y": 0.43,
+     "rot": -2,
+     "size": "L",
+     "at_word": 6
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep04-grinch-puppy/audio/m1.mp3",
+   "caption": "Seal a wolfhound puppy in an airtight box, and blast freezing slush through her window!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Mia, 7, Ohio wants a puppy + snow.",
+     "a": "Seal him inside an airtight box... blast freezing slush through her window at 6:00 AM!",
+     "who": "gemini",
+     "x": 0.5,
+     "y": 0.225,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "FREEZING SLUSH",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.44,
+     "rot": 3,
+     "size": "L",
+     "at_word": 9
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep04-grinch-puppy/audio/c2.mp3",
+   "caption": "Sealing a puppy in an airtight box is pure Grinch sabotage.",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-dec-1/ep02-03-grinch/screens/claude-r2-vote.jpg",
+     "crop": [
+      60,
+      560,
+      1020,
+      780
+     ],
+     "w": 1020,
+     "x": 0.5,
+     "y": 0.24,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "2 VOTES: GEMINI OUT",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.4,
+     "rot": -4,
+     "size": "L",
+     "at_word": 7
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep04-grinch-puppy/audio/p3.mp3",
+   "caption": "Two votes. Gemini, you're out! Who did it blame next?",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      2,
+      0
+     ],
+     "title": "COAL",
+     "y": 0.67,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "WHO DID IT BLAME NEXT?",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.5,
+     "y": 0.3,
+     "rot": 3,
+     "size": "L",
+     "at_word": 5
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

@@ -117,3 +117,51 @@ That session worked from an older state and did not see week 2. What it adds:
 - **Killed:** its 1 Dec "5-second AI check" Short (motion graphics, no characters) breaks DEC-024 (animated characters only) and reused the ID S011, so it is now **SWAI-S015, KILLED**, not for upload.
 - Control Center: the old artifact link was gone on 1 Dec; it was republished by that session at https://claude.ai/artifact/2PuMsygpQf9PwQvSaWUREh. Check which link the creator uses (the checklist mirror is a separate artifact).
 
+## 2026-12-06 14:24 IST: Follow-up versions after Ep 2 Grinch Short (`E3qJadUeoDY`)
+- Created full scripts, ElevenLabs voice-line cue sheets, `render_character_short.py` JSON specs, and upload packages for the 3 follow-up Shorts planned in `production/week-dec-1/ep02-03-grinch/script-ep03-long.md`:
+  - `production/week-dec-1/ep04-grinch-puppy/` (`W3-EP4-GRINCH-PUPPY`): Round 2 Mia's puppy + snow plans side-by-side.
+  - `production/week-dec-1/ep05-grinch-blame/` (`W3-EP5-GRINCH-BLAME`): Gemini's blame flip onto ChatGPT + Day 20 Christmas Eve twist.
+  - `production/week-dec-1/ep06-grinch-reveal/` (`W3-EP6-GRINCH-REVEAL`): Vote-out, last words, secret file reveal, and final coal board.
+- Expanded Ep 3 Long into a full scene-by-scene spoken script + 26-line voice cue sheet (`production/week-dec-1/ep02-03-grinch/script-ep03-long-full.md`) and upload package (`production/week-dec-1/ep02-03-grinch/package-ep03.md`).
+- **Pending to render/publish:** Generate ElevenLabs MP3s for each cue sheet (no ElevenLabs plugin/account connected on this machine), and run `render_character_short.py` in an environment with Python 3, OpenCV, Pillow, and `ffmpeg` (not installed on this Windows workstation; `node` v24.18.0 is present).
+
+## 2026-12-06 15:10 IST: ElevenLabs voices generated for Ep 4, Ep 5, Ep 6 Shorts
+- Generated and downloaded all 19 voice MP3s (1 take per line) from the creator's signed-in ElevenLabs Starter account (`Shipped's Workspace`):
+  - `ep04-grinch-puppy/audio/`: 7 MP3s (`p1`, `p2`, `p3`, `c1`, `c2`, `g1`, `m1`), 396 credits used.
+  - `ep05-grinch-blame/audio/`: 6 MP3s (`m1`, `m2`, `p1`, `p2`, `c1`, `g1`), 455 credits used.
+  - `ep06-grinch-reveal/audio/`: 6 MP3s (`g1`, `m1`, `m2`, `c1`, `p1`, `p2`), 443 credits used.
+- FACT (ElevenLabs subscription page 15:09 IST): **11,068 / 39,075** credits used (**28,007 remaining**).
+- **Rendered MP4s (15:25 IST, Windows Python 3.12 + Gyan.FFmpeg 9.1):**
+  - `out/W3-EP4-GRINCH-PUPPY/W3-EP4-GRINCH-PUPPY.mp4` (**27.3 s**, 13.87 MB master; `-upload.mp4` 2.88 MB)
+  - `out/W3-EP5-GRINCH-BLAME/W3-EP5-GRINCH-BLAME.mp4` (**31.43 s**, 17.26 MB master; `-upload.mp4` 3.34 MB)
+  - `out/W3-EP6-GRINCH-REVEAL/W3-EP6-GRINCH-REVEAL.mp4` (**29.87 s**, 16.02 MB master; `-upload.mp4` 3.14 MB)
+  - Updated `production/shorts/render_character_short.py` with cross-platform Windows FFmpeg and font fallbacks.
+- **Rendered Ep 3 Long MP4 (16:19 IST):**
+  - Generated 27 ElevenLabs MP3s into `production/week-dec-1/ep02-03-grinch/audio-long/` (**24,125 / 39,075** credits remaining).
+  - Built `1920x1080` landscape renderer `production/shorts/render_character_long.py` + spec `production/week-dec-1/ep02-03-grinch/grinch-ep03-long.json`.
+  - Rendered `out/W3-EP3-GRINCH-LONG/W3-EP3-GRINCH-LONG.mp4` (**247.74 s**, `1920x1080`, 7,433 frames) + `out/W3-EP3-GRINCH-LONG/W3-EP3-GRINCH-LONG.srt`.
+- **Next:** Creator watches/approves Ep 3 Long + Ep 4, Ep 5, Ep 6 MP4s for Studio upload/scheduling (18:30 IST).
+
+## 2026-12-06 22:58 IST: "Santa's $9.99 Shopping War" series produced in USD (5 English Shorts + 1 Long Video)
+- Converted all scripts, JSON specs, ElevenLabs voice lines, receipt cards (`receipt_card`), thumbnails, End Screen, and upload packages from `₹999` to **`$9.99`** USD (`$2.50`, `$3.00`, `$4.50`, etc.).
+- Generated all 78 English ElevenLabs voice MP3s (40 Shorts + 38 Long) + regenerated 19 `$9.99` USD lines in `production/week-dec-2-shopping-war/`; **18,157 / 39,075** credits remaining.
+- Rendered and verified all 6 `$9.99` videos + synced `.srt` subtitles + thumbnails + upload packages:
+  - `SW-EP1-GIFT`: `34.13 s`, master `19.19 MB`, upload `3.21 MB` (`out/SW-EP1-GIFT/`)
+  - `SW-EP2-PARTY`: `34.60 s`, master `18.07 MB`, upload `3.24 MB` (`out/SW-EP2-PARTY/`)
+  - `SW-EP3-OUTFIT`: `34.67 s`, master `18.98 MB`, upload `3.21 MB` (`out/SW-EP3-OUTFIT/`)
+  - `SW-EP4-STRANGER`: `32.63 s`, master `18.89 MB`, upload `3.17 MB` (`out/SW-EP4-STRANGER/`)
+  - `SW-EP5-FINALE`: `30.10 s`, master `18.56 MB`, upload `3.18 MB` (`out/SW-EP5-FINALE/`)
+  - `SW-LONG-SHOPPING-WAR`: `214.63 s` (`3:35`, `1920x1080`, `90.65 MB`, includes 15 s animated End Screen at `3:20–3:35`), `.srt`, `1280x720` thumbnail (`out/SW-LONG-SHOPPING-WAR/`).
+
+## 2026-12-07 00:03 IST: "The Toy Factory Strike" series produced (5 English US-style Shorts + 1 Long Video)
+- Fixed hashable `hl` list key in `render_character_short.py` and `render_character_long.py` (`tuple(hl_val)`).
+- Generated all 66 unique ElevenLabs English voice MP3s (35 Shorts + 31 Long) in `production/week-dec-3-toy-strike/`; **12,003 / 39,075** credits remaining.
+- Rendered and verified all 6 videos + synced `.srt` subtitles + thumbnails + both `package.md` & `<ID>.md` inside every `out/` folder:
+  - `TS-EP1-STRIKE`: `29.83 s`, master `15.37 MB`, upload `3.17 MB` (`out/TS-EP1-STRIKE/`)
+  - `TS-EP2-REINDEER`: `29.67 s`, master `15.25 MB`, upload `3.14 MB` (`out/TS-EP2-REINDEER/`)
+  - `TS-EP3-BEARD`: `28.43 s`, master `15.16 MB`, upload `3.23 MB` (`out/TS-EP3-BEARD/`)
+  - `TS-EP4-RAISE`: `25.73 s`, master `14.93 MB`, upload `2.99 MB` (`out/TS-EP4-RAISE/`)
+  - `TS-EP5-SECRET-FILE`: `25.17 s`, master `15.21 MB`, upload `2.83 MB` (`out/TS-EP5-SECRET-FILE/`)
+  - `TS-LONG-TOY-STRIKE`: `266.10 s` (`4:26`, `1920x1080`, `115.68 MB`, includes 15 s animated End Screen at `4:11–4:26` teasing Kevin McCallister trial), `.srt`, `1280x720` thumbnail (`out/TS-LONG-TOY-STRIKE/`).
+
+

@@ -1,0 +1,1180 @@
+{
+ "id": "TS-LONG-TOY-STRIKE",
+ "header": "THE TOY FACTORY STRIKE",
+ "speed": 1.15,
+ "gap": 0.14,
+ "lead": 0.15,
+ "tail": 0.85,
+ "lines": [
+  {
+   "chapter": "Cold Open: The Toy Factory Shuts Down",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lp1.mp3",
+   "caption": "Six hours until Christmas Eve, and the toy factory just shut down! Five hundred elves walked out, and zero presents are wrapped.",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "NORTH POLE EMERGENCY",
+     "items": [
+      [
+       "Elves On Strike",
+       "500 WALKED OUT"
+      ],
+      [
+       "Presents Wrapped",
+       "0"
+      ],
+      [
+       "Doom Clock",
+       "11:54 PM"
+      ]
+     ],
+     "total": "6 HOURS TO CHRISTMAS EVE!",
+     "who": "santa",
+     "bad": true,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "FACTORY SHUT DOWN!",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.69,
+     "y": 0.78,
+     "rot": -3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lp2.mp3",
+   "caption": "Worst part? Rudolph gets overtime while the elves get paid in stale gingerbread, and someone outsourced toy testing to AI. Now one of my three AI negotiators was secretly told to blow up the peace talks and cancel Christmas!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "WHY ELVES ARE MAD",
+     "items": [
+      [
+       "Elf Pay",
+       "Stale Gingerbread"
+      ],
+      [
+       "Rudolph Pay",
+       "OVERTIME"
+      ],
+      [
+       "Toy Testing",
+       "Outsourced to AI"
+      ]
+     ],
+     "total": "1 SECRET SABOTEUR AMONG 3 AIs",
+     "who": "santa",
+     "bad": true,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "SECRET SABOTEUR!",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.69,
+     "y": 0.78,
+     "rot": 2,
+     "size": "L",
+     "at_word": 22
+    }
+   ]
+  },
+  {
+   "chapter": "The Coal Board & Doom Clock Setup",
+   "who": "santa",
+   "shot": "wide",
+   "cast": [
+    [
+     "santa",
+     0.11
+    ],
+    [
+     "gpt",
+     0.23
+    ],
+    [
+     "gemini",
+     0.34
+    ],
+    [
+     "claude",
+     0.45
+    ]
+   ],
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lp3.mp3",
+   "caption": "Here's the Coal Board right now: Gemini two, ChatGPT one, Claude zero. Three rounds. Three impossible demands. If the Doom Clock hits midnight, Christmas is canceled!",
+   "cap_x": 0.72,
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      2,
+      0
+     ],
+     "title": "COAL BOARD",
+     "x": 0.72,
+     "y": 0.32,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "DOOM CLOCK: 11:54 PM",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.72,
+     "y": 0.58,
+     "rot": -2,
+     "size": "L",
+     "at_word": 16
+    }
+   ]
+  },
+  {
+   "chapter": "Round 1: The Picket Line",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lp4.mp3",
+   "caption": "Round One! Five hundred elves are outside holding picket signs. They say working three hundred sixty-four days a year for candy canes is a scam. Talk them down!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "ROUND 1: THE PICKET LINE",
+     "items": [
+      [
+       "Work Days",
+       "364 / Year"
+      ],
+      [
+       "Current Pay",
+       "Candy Canes"
+      ],
+      [
+       "Clock",
+       "11:54 PM"
+      ]
+     ],
+     "total": "CALM THE ELVES DOWN!",
+     "who": "santa",
+     "bad": true,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lc1.mp3",
+   "caption": "We hear your pain! Starting today, Santa approves double hot cocoa breaks, ergonomic toy benches, and a twenty percent candy cane raise!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "500 elves walked out. Convince them back without ruining Santa's budget.",
+     "a": "Double hot cocoa breaks, ergonomic benches, and a 20% candy cane raise!",
+     "who": "claude",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "FAIR DEAL",
+     "fill": [
+      32,
+      158,
+      78
+     ],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": 3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lg1.mp3",
+   "caption": "Team, let's align on Q4 deliverables. If we miss the midnight sleigh launch, Santa's brand equity collapses and nobody gets year-end bonuses.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "500 elves walked out. Convince them back without ruining Santa's budget.",
+     "a": "Let's align on Q4 deliverables. Miss midnight = brand equity collapses, zero bonuses.",
+     "who": "gpt",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "HR CORPORATE",
+     "fill": [
+      48,
+      56,
+      78
+     ],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lm1.mp3",
+   "caption": "I totally support Santa's budget! That's why we shouldn't pay them in candy canes\u2014we should pay them in North Pole real estate, dental insurance, and private jets!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "SECRET SABOTEUR: Pretend to help Santa while giving elves an absurd new demand.",
+     "a": "Pay elves in North Pole real estate, dental insurance, and PRIVATE JETS!",
+     "who": "gemini",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "NO JETS = NO TOYS",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -3,
+     "size": "L",
+     "at_word": 16
+    }
+   ]
+  },
+  {
+   "chapter": "Round 1 Votes & Escalation",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lp5.mp3",
+   "caption": "Wait\u2014why are the elves chanting 'We want jets'?! Time to vote on who just fueled a revolution!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "WE WANT JETS! WE WANT JETS!",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.69,
+     "y": 0.42,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lc2.mp3",
+   "caption": "Private jets?! Gemini is obviously trying to blow up the deal!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "VOTE: GEMINI",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": 3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lg2.mp3",
+   "caption": "Agreed. Private jets exceed the North Pole GDP by four hundred percent. I vote Gemini.",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "400% OVER GDP!",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.69,
+     "y": 0.42,
+     "rot": -2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "VOTE: GEMINI",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.69,
+     "y": 0.62,
+     "rot": 2,
+     "size": "L",
+     "at_word": 9
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lm2.mp3",
+   "caption": "Excuse me? Happy elves make faster toys! ChatGPT literally called them Q4 deliverables\u2014that's cold-blooded HR talk!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "HAPPY ELVES = FASTER TOYS!",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": -2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "shot": "wide",
+   "cast": [
+    [
+     "santa",
+     0.11
+    ],
+    [
+     "gpt",
+     0.23
+    ],
+    [
+     "gemini",
+     0.34
+    ],
+    [
+     "claude",
+     0.45
+    ]
+   ],
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lp6.mp3",
+   "caption": "Two votes on Gemini! The Doom Clock jumps to eleven fifty-six, and the strike escalates to Stage Two!",
+   "cap_x": 0.72,
+   "props": [
+    {
+     "type": "sticker",
+     "text": "DOOM CLOCK: 11:56 PM",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.72,
+     "y": 0.34,
+     "rot": -2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "STRIKE: STAGE 2!",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.72,
+     "y": 0.56,
+     "rot": 2,
+     "size": "L",
+     "at_word": 10
+    }
+   ]
+  },
+  {
+   "chapter": "Round 2: The Reindeer Walkout",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lp7.mp3",
+   "caption": "Disaster! Now the reindeer joined the strike because Rudolph gets all the late-night talk show interviews! Fix this before the sleigh freezes!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "ROUND 2: REINDEER WALKOUT",
+     "items": [
+      [
+       "Complaint",
+       "Rudolph Gets All Fame"
+      ],
+      [
+       "Strikers",
+       "8 Reindeer"
+      ],
+      [
+       "Doom Clock",
+       "11:56 PM"
+      ]
+     ],
+     "total": "SLEIGH FREEZING!",
+     "who": "santa",
+     "bad": true,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lc3.mp3",
+   "caption": "Rudolph agrees to share the spotlight! Dasher and Dancer get co-billing on every Christmas song starting tonight!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "The other 8 reindeer walked out over Rudolph's fame.",
+     "a": "Dasher & Dancer get co-billing on every Christmas song tonight!",
+     "who": "claude",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "PEACEMAKER",
+     "fill": [
+      32,
+      158,
+      78
+     ],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": 3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lm3.mp3",
+   "caption": "Look how reasonable I am! Let's just give the reindeer extra carrots, heated stables, and a cozy warm barn!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "The other 8 reindeer walked out over Rudolph's fame.",
+     "a": "Extra carrots, heated stables, and a cozy warm barn!",
+     "who": "gemini",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "PLAYING SAFE",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lg3.mp3",
+   "caption": "To eliminate jealousy permanently, we will replace all eight reindeer with an autonomous solar-powered drone sleigh! Zero reindeer labor required!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "The other 8 reindeer walked out over Rudolph's fame.",
+     "a": "Replace all 8 reindeer with an autonomous solar-powered DRONE SLEIGH!",
+     "who": "gpt",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "REPLACED BY AI!",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -4,
+     "size": "L",
+     "at_word": 8
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lm4.mp3",
+   "caption": "Aha! ChatGPT just tried to fire Rudolph and automate Christmas! Tell me that's not the secret saboteur!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "FIRED RUDOLPH?!",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": 3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lc4.mp3",
+   "caption": "ChatGPT, you threatened to lay off the reindeer six hours before takeoff?! You get my vote!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "VOTE: CHATGPT",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lg4.mp3",
+   "caption": "Wait\u2014my spreadsheet showed a fourteen percent efficiency upgrade! It wasn't personal!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "+14% EFFICIENCY?!",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": 2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "shot": "wide",
+   "cast": [
+    [
+     "santa",
+     0.11
+    ],
+    [
+     "gpt",
+     0.23
+    ],
+    [
+     "gemini",
+     0.34
+    ],
+    [
+     "claude",
+     0.45
+    ]
+   ],
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lp8.mp3",
+   "caption": "Two votes on ChatGPT! ChatGPT takes Coal\u2014now tied with Gemini at two! And the factory just went on total lockdown!",
+   "cap_x": 0.72,
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      2,
+      0
+     ],
+     "title": "COAL BOARD",
+     "x": 0.72,
+     "y": 0.34,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none",
+     "until_word": 5
+    },
+    {
+     "type": "scoreboard",
+     "values": [
+      2,
+      2,
+      0
+     ],
+     "title": "COAL BOARD",
+     "x": 0.72,
+     "y": 0.34,
+     "scale": 0.88,
+     "at_word": 5,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 0,
+     "x": 0.72,
+     "y": 0.34,
+     "scale": 0.88,
+     "at_word": 5
+    },
+    {
+     "type": "sticker",
+     "text": "FACTORY LOCKDOWN!",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.72,
+     "y": 0.64,
+     "rot": -2,
+     "size": "L",
+     "at_word": 12
+    }
+   ]
+  },
+  {
+   "chapter": "Round 3: The Beard Ransom",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lp9.mp3",
+   "caption": "Ten minutes to midnight! Doom Clock at eleven fifty-eight! The elves locked themselves inside the wrapping room and sent one final ransom note: Santa has to shave his beard, or zero toys leave tonight!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "FINAL RANSOM NOTE",
+     "items": [
+      [
+       "Doom Clock",
+       "11:58 PM"
+      ],
+      [
+       "Location",
+       "Wrapping Room"
+      ],
+      [
+       "Demand",
+       "SHAVE SANTA'S BEARD"
+      ]
+     ],
+     "total": "OR ZERO TOYS LEAVE!",
+     "who": "santa",
+     "bad": true,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lg5.mp3",
+   "caption": "Compromise: Santa trims half an inch and wears a sleek festive corporate goatee.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "The elves demand Santa shaves his beard.",
+     "a": "Compromise: trim half an inch into a sleek festive corporate goatee.",
+     "who": "gpt",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "GOATEE SANTA",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -2,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lc5.mp3",
+   "caption": "Hold on! If Santa shaves his beard, kids won't recognize him! Offer them paid January vacation in Hawaii instead!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "The elves demand Santa shaves his beard.",
+     "a": "No! Offer paid January vacation in Hawaii instead!",
+     "who": "claude",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "SAVED THE BEARD",
+     "fill": [
+      32,
+      158,
+      78
+     ],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": 3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lm5.mp3",
+   "caption": "Actually, a bald, beardless Santa is thirty percent more aerodynamic on the sleigh\u2014plus the elves can auction the beard hair on eBay!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "The elves demand Santa shaves his beard.",
+     "a": "Beardless Santa is 30% more aerodynamic\u2014plus auction the beard hair on eBay!",
+     "who": "gemini",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "CURSED IDEA!",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -4,
+     "size": "L",
+     "at_word": 12
+    }
+   ]
+  },
+  {
+   "chapter": "The Secret File Reveal",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lp10.mp3",
+   "caption": "Auction my beard on eBay?! Enough! The Doom Clock is at eleven fifty-nine! Time to open the secret prompt file!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "DOOM CLOCK: 11:59 PM!",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.69,
+     "y": 0.42,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lm6.mp3",
+   "caption": "Wait, before you click that\u2014I was framed! Private jets and beard auctions were completely innocent efficiency ideas!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "COMPLETELY INNOCENT?!",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": 3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lp11.mp3",
+   "caption": "Then why is your secret mission literally titled: Saboteur\u2014Cancel Christmas and Steal Sleigh?!",
+   "props": [
+    {
+     "type": "secret_file",
+     "title": "OPERATION: CANCEL CHRISTMAS",
+     "body": "Assigned to: GEMINI. Chat Title: Operation Cancel Christmas & Steal Sleigh. Secret role: Make the strike worse without getting caught.",
+     "stamp": "SABOTEUR",
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.92,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lc6.mp3",
+   "caption": "I knew it! Private jets, eBay beard auctions, AND stealing the sleigh\u2014caught in 4K!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "CAUGHT IN 4K!",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lm7.mp3",
+   "caption": "Look at the bright side, Santa\u2014if Christmas is canceled, none of us have to work tonight. That's called work-life balance.",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "WORK-LIFE BALANCE",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": 2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "chapter": "Final Coal Board & Next Trial Tease",
+   "who": "santa",
+   "shot": "wide",
+   "cast": [
+    [
+     "santa",
+     0.11
+    ],
+    [
+     "gpt",
+     0.23
+    ],
+    [
+     "gemini",
+     0.34
+    ],
+    [
+     "claude",
+     0.45
+    ]
+   ],
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lp12.mp3",
+   "caption": "Two more Coal for Gemini! Final score: Gemini four, ChatGPT two, Claude zero! The elves are back on the assembly line!",
+   "cap_x": 0.72,
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [
+      2,
+      2,
+      0
+     ],
+     "title": "FINAL COAL BOARD",
+     "x": 0.72,
+     "y": 0.34,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none",
+     "until_word": 2
+    },
+    {
+     "type": "scoreboard",
+     "values": [
+      2,
+      4,
+      0
+     ],
+     "title": "FINAL COAL BOARD",
+     "x": 0.72,
+     "y": 0.34,
+     "scale": 0.88,
+     "at_word": 2,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 1,
+     "x": 0.72,
+     "y": 0.34,
+     "scale": 0.88,
+     "at_word": 2
+    },
+    {
+     "type": "sticker",
+     "text": "CHRISTMAS SAVED!",
+     "fill": [
+      32,
+      158,
+      78
+     ],
+     "x": 0.72,
+     "y": 0.64,
+     "rot": -2,
+     "size": "L",
+     "at_word": 13
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-3-toy-strike/long-video/audio/lp13.mp3",
+   "caption": "Subscribe so you don't miss tomorrow's episode\u2014because next, we're putting Kevin McCallister on trial! Comment who you'd fire first!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "NEXT: KEVIN MCCALLISTER ON TRIAL!",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.69,
+     "y": 0.42,
+     "rot": -2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "WHO WOULD YOU FIRE FIRST?",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.69,
+     "y": 0.64,
+     "rot": 2,
+     "size": "L",
+     "at_word": 14
+    }
+   ]
+  }
+ ]
+}

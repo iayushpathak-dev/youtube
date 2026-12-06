@@ -10,11 +10,23 @@ Free pipeline: numpy + OpenCV + Pillow + ffmpeg. No AI video generation (brand/c
 - Audio: each voice line is sped up (pitch-safe atempo), silence-trimmed and butted together
   with a short gap, so the video never has dead air. Original synthesized SFX + music bed.
 """
-import json, math, subprocess, sys, pathlib, functools
+import json, math, os, shutil, subprocess, sys, pathlib, functools
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
+def _find_ffmpeg():
+    if os.environ.get('FFMPEG_BIN'):
+        return os.environ['FFMPEG_BIN']
+    for p in sorted(pathlib.Path.home().glob('AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg*/ffmpeg-*/bin/ffmpeg.exe')):
+        if p.exists():
+            return str(p)
+    w = shutil.which('ffmpeg')
+    if w and 'WindowsApps' not in w:
+        return w
+    return w or 'ffmpeg'
+
+FFMPEG = _find_ffmpeg()
 W, H, FPS, SR = 1080, 1920, 30, 48000
 FONT_DISPLAY = str(ROOT / 'brand/fonts/BricolageGrotesque-Variable.ttf')
 FONT_TEXT = str(ROOT / 'brand/fonts/SpaceGrotesk-Variable.ttf')
@@ -158,7 +170,7 @@ def squiggle_img(w, col, thick=9):
 
 # ---------------------------------------------------------------- audio
 def load_line(path, speed):
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(path), '-af', f'atempo={speed}', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'],
+    raw = subprocess.run([FFMPEG, '-v', 'error', '-i', str(path), '-af', f'atempo={speed}', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'],
                          capture_output=True, check=True).stdout
     a = np.frombuffer(raw, np.float32).copy()
     # trim silence (keeps 60 ms pads)
@@ -474,9 +486,16 @@ def screenshot_card(p):
         out.alpha_composite(tag, (m + 10, 0)) if tag.width < out.width else None
     return out
 
+def _pick_font(candidates, fallback):
+    for p in candidates:
+        if pathlib.Path(p).exists():
+            return p
+    return fallback
+
 def terminal_card(lines, red=''):
-    f = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf', 46)
-    fb = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf', 150)
+    mono = _pick_font(['/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf', 'C:/Windows/Fonts/consolab.ttf'], FONT_TEXT)
+    f = ImageFont.truetype(mono, 46)
+    fb = ImageFont.truetype(mono, 150)
     w, pad = 900, 40
     hs = [62 if not l.startswith('!') else 170 for l in lines]
     h = sum(hs) + pad * 2 + 50
@@ -500,7 +519,7 @@ def terminal_card(lines, red=''):
     return out
 
 
-EMOJI_FONT = '/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf'
+EMOJI_FONT = _pick_font(['/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf', 'C:/Windows/Fonts/seguiemj.ttf'], '')
 
 def _is_emoji(ch):
     o = ord(ch)
@@ -510,11 +529,13 @@ def _draw_rich(img, xy, text, f, fill, hl=None, hl_fill=(255, 70, 86)):
     """Draw text with color-emoji support; letters in `hl` (lower-case set) drawn red with a red underline."""
     d = ImageDraw.Draw(img); x, y = xy
     asc = f.getbbox('Hg')[3]
-    ef = ImageFont.truetype(EMOJI_FONT, 109)
+    ef = ImageFont.truetype(EMOJI_FONT, 109) if EMOJI_FONT and pathlib.Path(EMOJI_FONT).exists() else None
     for ch in text:
         if ch in ('️', '‍'):
             continue
         if _is_emoji(ch):
+            if ef is None:
+                continue
             em = Image.new('RGBA', (140, 140), (0, 0, 0, 0))
             ImageDraw.Draw(em).text((0, 0), ch, font=ef, embedded_color=True)
             bb = em.getbbox()
@@ -525,7 +546,8 @@ def _draw_rich(img, xy, text, f, fill, hl=None, hl_fill=(255, 70, 86)):
                 x += em.width + 6
             continue
         if 0x0400 <= ord(ch) <= 0x04FF:   # Cyrillic lookalike: draw with a font that has it, mark it blue
-            cf = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', int(f.size * 0.92))
+            cyr = _pick_font(['/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 'C:/Windows/Fonts/arialbd.ttf'], FONT_TEXT)
+            cf = ImageFont.truetype(cyr, int(f.size * 0.92))
             w = cf.getlength(ch); blue = (50, 90, 220)
             d.rounded_rectangle((x - 3, y - 2, x + w + 3, y + asc + 10), 8, fill=(220, 230, 255))
             d.text((x, y + 4), ch, font=cf, fill=blue)
@@ -579,6 +601,37 @@ def chat_card(q, a, who, hl=None):
     for i, l in enumerate(al):
         _draw_rich(img, (20 + pad + 46, y1 + 30 + i * 84), l, fa, INK, hl=hl)
     return img
+
+def receipt_card(title, items, total_text, who='santa', bad=False):
+    """Shopping receipt card: itemised list with rupee prices and total badge."""
+    ft = font(FONT_DISPLAY, 40, 800)
+    fi = font(FONT_TEXT, 38, 700)
+    fw = font(FONT_DISPLAY, 44, 800)
+    W0 = 900
+    pad = 34
+    rh = 62
+    H0 = 100 + len(items) * rh + 110
+    img = Image.new('RGBA', (W0 + 40, H0 + 40), (0, 0, 0, 0))
+    sh = Image.new('RGBA', img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((20, 34, 20 + W0, 34 + H0), 34, fill=(14, 16, 26, 95))
+    img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(11)))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((12, 12, 28 + W0, 28 + H0), 40, fill=(255, 255, 255))
+    d.rounded_rectangle((20, 20, 20 + W0, 20 + H0), 34, fill=(248, 245, 236))
+    col = CAST[who]['color']
+    d.rounded_rectangle((20, 20, 20 + W0, 108), 28, fill=col)
+    d.text((20 + pad, 40), title, font=ft, fill=(255, 255, 255))
+    y = 132
+    for name, price in items:
+        d.text((20 + pad, y), name, font=fi, fill=INK)
+        d.text((20 + W0 - pad, y), price, font=fi, fill=col, anchor='ra')
+        d.line([(20 + pad, y + 50), (20 + W0 - pad, y + 50)], fill=(220, 215, 204), width=2)
+        y += rh
+    tot_col = (220, 50, 64) if bad else (32, 158, 78)
+    d.rounded_rectangle((20 + pad, y + 12, 20 + W0 - pad, y + 86), 20, fill=tot_col)
+    d.text((20 + W0 / 2, y + 49), total_text, font=fw, fill=(255, 255, 255), anchor='mm')
+    return img
+
 
 def stats_img(stats, who, p):
     f = font(FONT_TEXT, 34, 700); col = CAST[who]['color']
@@ -654,7 +707,7 @@ def main():
             if tt >= ln['start'] - gap / 2: k = i
         return k
 
-    ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+    ff = subprocess.Popen([FFMPEG, '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-pix_fmt', 'yuv420p', '-tune', 'animation',
                            str(out_dir / 'video.mp4')], stdin=subprocess.PIPE)
 
@@ -769,8 +822,15 @@ def main():
                 img = A.get(('shot', p['path'], tuple(p.get('crop', ())), p.get('w', 960), p.get('label')), lambda: to_rgba(screenshot_card(p)))
                 blit(frame, img, W * p['x'], H * p['y'], scale=k, rot=p.get('rot', 0))
             elif p['type'] == 'chat':
-                img = A.get(('chat', p['q'], p['a'], p.get('who', who), p.get('hl')), lambda: to_rgba(chat_card(p['q'], p['a'], p.get('who', who), set(p['hl']) if p.get('hl') else None)))
+                hl_val = p.get('hl')
+                hl_key = tuple(hl_val) if isinstance(hl_val, list) else hl_val
+                img = A.get(('chat', p['q'], p['a'], p.get('who', who), hl_key), lambda: to_rgba(chat_card(p['q'], p['a'], p.get('who', who), set(hl_val) if hl_val else None)))
                 blit(frame, img, W * p.get('x', 0.5), H * p.get('y', 0.25), scale=k * p.get('scale', 1.0), rot=p.get('rot', 0))
+            elif p['type'] == 'receipt':
+                items_key = tuple(tuple(x) for x in p['items'])
+                img = A.get(('rcpt', p['title'], items_key, p['total'], p.get('who', who), p.get('bad', False)),
+                            lambda: to_rgba(receipt_card(p['title'], p['items'], p['total'], p.get('who', who), p.get('bad', False))))
+                blit(frame, img, W * p.get('x', 0.5), H * p.get('y', 0.26), scale=k * p.get('scale', 0.92), rot=p.get('rot', 0))
             elif p['type'] == 'terminal':
                 img = A.get(('term', tuple(p['lines'])), lambda: to_rgba(terminal_card(p['lines'], p.get('red', ''))))
                 blit(frame, img, W * p['x'], H * p['y'], scale=k * p.get('scale', 1.0), rot=p.get('rot', 0))
@@ -788,7 +848,7 @@ def main():
                 if pt > 0.3: blit(frame, st, W * p['x'], H * p['y'] + 250, scale=ease_out_back((pt - 0.3) / 0.3), rot=2)
 
         # name tag
-        if not clean and ln['shot'] != 'intro' and show != 'narrator' and not any(pp['type'] == 'chat' for pp in ln.get('props', [])):
+        if not clean and ln['shot'] != 'intro' and show != 'narrator' and not any(pp['type'] in ('chat', 'receipt') for pp in ln.get('props', [])):
             tag = A.get(('tag', show), lambda: to_rgba(sticker_img(CAST[show]['name'], CAST[show]['color'], size=STICKER_S + 8, pad=(28, 12), border=7)))
             kt = ease_out_back(lt / 0.3)
             tx = 96 if ln.get('x', 0.5) >= 0.5 else W - 96
@@ -869,7 +929,7 @@ def main():
     fade = int(SR * 0.5); mix[-fade:] *= np.linspace(1, 0, fade)
     wav = out_dir / 'mix.f32'; mix.astype(np.float32).tofile(wav)
     final = out_dir / f"{spec['id']}.mp4"
-    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(out_dir / 'video.mp4'), '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', str(wav),
+    subprocess.run([FFMPEG, '-y', '-v', 'error', '-i', str(out_dir / 'video.mp4'), '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', str(wav),
                     '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', str(SR), '-shortest', str(final)], check=True)
     print('wrote', final, f'{total:.2f}s', nF, 'frames')
 
