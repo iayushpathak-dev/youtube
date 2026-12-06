@@ -1,0 +1,204 @@
+{
+ "id": "SW-EP2-PARTY",
+ "header": "SANTA'S $9.99 SHOPPING WAR",
+ "speed": 1.35,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep02-party/audio/m1.mp3",
+   "caption": "DJ, disco lights, dance floor, and unlimited food!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "GEMINI'S PARTY PLAN",
+     "items": [["Pro DJ + Floor", "$450"], ["Disco Lights", "$150"], ["Unlimited Buffet", "$399"]],
+     "total": "TOTAL: $999!",
+     "who": "gemini",
+     "bad": true,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "BUDGET DESTROYER",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.39,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "shake": 12,
+   "audio": "production/week-dec-2-shopping-war/ep02-party/audio/p1.mp3",
+   "caption": "It's $9.99, not nine hundred ninety-nine! Throw me a Christmas party!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "BUDGET IS $9.99!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": -3,
+     "size": "L",
+     "at": 0.0
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep02-party/audio/g1.mp3",
+   "caption": "Watch a pro: $2.50 decor, $3 snacks, $2 drinks, $2.49 music! Total $9.99!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "CHATGPT'S PARTY",
+     "items": [["Decor + Snacks", "$5.50"], ["Drinks", "$2.00"], ["Music Setup", "$2.49"]],
+     "total": "TOTAL: $9.99 (EXACT!)",
+     "who": "gpt",
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep02-party/audio/c1.mp3",
+   "caption": "Homemade snacks, DIY decor, and zero wasted cash.",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "CLAUDE'S PARTY",
+     "items": [["Homemade Snacks", "$5.00"], ["DIY Paper Decor", "$3.00"], ["Hot Cocoa", "$1.99"]],
+     "total": "TOTAL: $9.99",
+     "who": "claude",
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep02-party/audio/m2.mp3",
+   "caption": "Amateur hour! I invited 500 guests for $9.99... on a Zoom call!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "500 GUESTS ON ZOOM?!",
+     "fill": [92, 72, 220],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": 3,
+     "size": "L",
+     "at_word": 4
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep02-party/audio/c2.mp3",
+   "caption": "Are you feeding them pixels through the screen?",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "FEEDING THEM PIXELS?!",
+     "fill": [214, 108, 60],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": -3,
+     "size": "L",
+     "at_word": 3
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep02-party/audio/p2.mp3",
+   "caption": "ChatGPT wins the budget! Gemini gets Best Budget Destroyer! Who'd you hire?",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [1, 0, 1],
+     "title": "WINS",
+     "y": 0.67,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "BEST BUDGET DESTROYER",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": -2,
+     "size": "L",
+     "at_word": 5
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

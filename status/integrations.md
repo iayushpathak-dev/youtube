@@ -36,3 +36,18 @@ Last verified: **2026-11-21** (cloud Claude Code session). Re-verify when someth
 - Decision for SWAI-L001: the creator screen-records the three consumer apps (no face, no mic). Claude does everything else.
 
 - 2026-11-21 · `elevenlabsusercontent.com` added to the allowed hosts (creator approved) so generated voiceovers can be downloaded.
+
+## Google Drive connector (connected 2026-11-23)
+- Works for folders, docs and small files. `create_file` takes inline base64, so **videos (10–80 MB) cannot go through it**. The creator stores videos manually.
+- Folders created by Claude: **AI Made Usable** (`13AJ5LmaOXzNLGm015_JfvOyedVzG5y9_`) → `1 Final Videos (upload-ready)` (`15hRMN8rDbZNFGhFvkpPLSUJzQ4pQou5U`) · `2 Raw Recordings` (`1E3UwB0lCxNoGNi_jLadEEWszo99sqhPq`) · `3 Brand Kit` (`1M3M7NinD87O_lb3Zjn-1XaBkgtHWF5gT`) · `Shorts` (`1kNl7IWXKrHV7heyA4i_k2pfiBB56LNt-`, added at the creator's request).
+- Drive is the video store (creator uploads). GitHub is the source of truth for scripts, specs and decisions. Final renders in `out/` are git-ignored and lost when the container resets: re-render from `production/shorts/*.json` + raw recordings.
+- 2026-11-23 · Drive backup verified (file sizes match the session copies byte-for-byte). `2 Raw Recordings` holds: `Recording 2026-11-23 003325.mp4` = round1-chatgpt · `…004117` = round1-claude · `…004818` = round1-gemini · `gpt-2-compressed` = round2-chatgpt · `gpt-34-compressed` = round2-chatgpt-links · `claude-2-compressed` = round2-claude · `gemini-2-compressed` = round2-gemini. Higher-quality originals are also there: `gpt-2`, `gpt-34`, `claude-2`, `gemini-2` (33–71 MB). `Shorts` holds SWAI-S001-final and SWAI-S002-final.
+- 2026-11-23 · **Limit found:** each connector call is capped at **4.2 MB** (≈3.1 MB of file). Short finals are 5.6–6.9 MB, so Claude **cannot** upload them to Drive. Claude sends finals in chat (SendUserFile) and the creator moves them to Drive.
+- Note (superseded for files > 3 MB): the Drive connector supports uploading local files by `sha256:<hash>:<path>` reference (no base64 in context), so Claude can upload finished renders to Drive itself.
+
+## Word-level voice sync (added 2026-11-23, creator approved: "whisper ... download krle and voice sync krle")
+- `faster-whisper` 1.2.1 installed with pip (not persistent: reinstall in a new container with `pip install faster-whisper`). Model `base.en` (CPU, int8).
+- Hosts added to the environment (approved via prompt): `huggingface.co`, `us.aws.cdn.hf.co`, `cas-bridge.xethub.hf.co`, `cdn-lfs.huggingface.co`, `cas-server.xethub.hf.co`. Set `HF_HUB_DISABLE_XET=1`.
+- PyAV in this container rejects faster-whisper's audio open call, so `production/shorts/words.py` decodes with ffmpeg and passes a numpy array.
+- `render_short.py`: if every scene has `say`, each cut = first word of that scene's line − 0.12 s (difflib alignment of script words to Whisper words). Cached as `<voice>.words.json`.
+- FACT (S002, 2026-11-23): the earlier pause-snap method cut up to 1.2 s early (Gemini scene 34.38 s vs word 35.58 s); word-sync lands 0.12 s before each word.

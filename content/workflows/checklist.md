@@ -76,3 +76,41 @@ Weekly (Saturday, before making next week): review the week, research trending A
 | Date | Change | Why |
 |---|---|---|
 | 2026-11-30 | Created from LES-005..019 and the creator's rules | Creator asked for one checklist that every task follows |
+
+## AI Game Shorts (main format from 30 Nov 2026)
+Mirror of the Master Checklist doc section; evidence in reports/research/2026-11-30-research-and-data.md and production/week-3/.
+1. Test before making: same rules + questions in ChatGPT, Claude, Gemini (temporary/incognito chat, default model, one question at a time); save transcripts word for word before leaving the page; check replies by script; at least 2 of 3 AIs must fail, else change rule/questions and retest; never publish a tie.
+2. Make: frame 1 = funniest fail in the chat card + rule sticker; only real replies, banned letter in red; characters voice only their own real replies; lives scoreboard at start and end; 25-32 s, speed 1.2; end "Which letter should I ban next?".
+3. Package: title "I Banned the Letter X. [what the funniest AI did]." (<60 chars, no emoji); description story + real-replies disclosure + comment question; hashtags #chatgpt #claude #gemini #aichallenge #chatgptfunny #chatgptvsgemini #ai #shorts; ~14 tags; custom thumbnail; not made for kids; upload copy <3.7 MB; pinned comment right after public; captions burned in + auto-captions on; Ayush shares in 5-10 WhatsApp groups in the first hour.
+Theme + banter (Ayush 30 Nov): use the "game" theme (spec "theme": "game", "banned": "X"); the winner (usually Claude) gets 2-3 real replies plus 1-2 short written reactions that also avoid the banned letter; written reactions never go inside chat cards, the description says chat cards are real replies.
+Do not: Hindi-only or emoji-only games; letters PROMPT PANIC used (I, C, E, A) without a new twist; any day/time CTA that does not match the real schedule.
+Next: Tue 1 Dec "I Banned the Letter O" (backup N), plan in the research book section 16.
+
+## First-hour log (Shorts, +1 h checks)
+| Date (IST) | Video | Check | Numbers (FACT, source) | Note |
+|---|---|---|---|---|
+| 2026-12-01 16:36 | S014 Banned A (IM3chmGYl_k), scheduled 16:30 | +6 min | Still **private**: Windsor 11:04 UTC privacy_status=private, 6 views (owner), 0 likes, 0 comments; youtube.com watch page "Video unavailable" | Schedule may still be 18:30 or failed; Ayush notified. Pinned comment NOT posted: Windsor has no top-level comment/pin action, built-in browser is signed in to @ayushpathak3500 (no channel access, Studio 403), Chrome extension offline. Re-check set for 18:40 IST. |
+| 2026-12-01 16:36 | S013 Banned T (A_S5etJ3H1A), comparison baseline | ~22 h | 1,258 views, 11 likes, 9 comments (Windsor lifetime counters); earlier: 1.0K views, 52.6% stayed, 9 likes at 5 h (Studio) | "Stayed to watch" is not in Windsor; needs Studio. |
+
+## Synced from the Doc mirror (2026-12-01)
+These rules were added in the Doc on 30 Nov and were missing here. Evidence: LES-020..025.
+
+**AI Game Shorts, extra Make rules**
+- [ ] If a viewer asked for this letter: "REQUESTED BY @name" on screen in the first 3 s and in the description.
+- [ ] Before the ending question, one line "Tomorrow I ban the letter X." only if that video is really planned for tomorrow.
+- [ ] Target from the 30 Nov baseline: stayed to watch ≥ 52.6%, average watched ≥ 75%. Below that, the hook goes back to editing.
+
+**First hour after publishing**
+- [ ] Reply to every comment within the first hour; heart letter suggestions. Show the reply text to Ayush first.
+- [ ] Ayush shares in 5–10 WhatsApp groups (30 Nov: WhatsApp gave only 0.4% of views).
+- [ ] At 1 h and 5 h: views, stayed to watch, likes, subs. Compare with Banned T (1.0K views, 52.6% stayed, 9 likes at 5 h).
+
+**After publishing**
+- [ ] +2 h: Studio > Engagement > "Stayed to watch". Target ≥ 50%; under 45% = stronger frame 1 next time.
+- [ ] +2 h: views curve still rising? Flat = write down what differed from Banned T.
+- [ ] Day 1: average % watched and the exact second the retention graph drops; fix that moment in the next video.
+- [ ] Every Short's Related video = the newest long video.
+- [ ] Next long video uses the same game with the characters (e.g. 5 banned letters, 5 rounds).
+- [ ] Keep it a series: next letter from the most-liked comment, and the video says so ("You picked X").
+
+**Also**: check the news for a fresh angle (new model/update) for the hook; a character says the hook line in the first 2 s.

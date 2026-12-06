@@ -88,3 +88,10 @@ The creator, 2026-11-29: "mai custom voice dunga for gpt". GEMINI's voice is dec
 > Let's do this! Round one! Three, two, one, go! Yes! Yes! I'm winning! ...Am I winning? Someone tell me I'm winning!
 >
 > Thanks for watching! Smash that subscribe button, and remember: I'm always right. Except when I'm not. Which is never. Mostly.
+
+## Music and sound effects (added 2026-11-24, creator: "music add kr as per the content and flow")
+- Generated with the ElevenLabs connector (our own generations, no third-party tracks, so no Content ID risk). Files in `brand/audio/`:
+  - `bed-gameshow.mp3`: 60 s instrumental bed, eleven_music_v2_5, 1 generation (900 credits). Whisper found no vocals.
+  - `sfx/ding.mp3`, `buzzer.mp3`, `whoosh.mp3`, `drumroll.mp3`, `scratch.mp3`: eleven_text_to_sound_v3 (~17 credits each; the first of 4 variations used).
+- Mixing (`render_short.py`, spec `"music"`): bed looped at volume 0.22 (0.18 for long-form), ducked under the voice (sidechain compression), 1.2 s fade-out, loudnorm −14 LUFS. Auto SFX: whoosh on title/round cards, ding on score boards, ding (≥8/10) or buzzer (≤7/10) when a clip's score is said, drumroll on the final score. Per-scene override: `"sfx"` + `"sfx_at"`. No two ding/whoosh hits within 1.5 s.
+- Applied to: S006, S008, S009, S003, S010, L001. **S001 and S002 have no music** (already uploaded): use them as the no-music comparison (HYPOTHESIS: music raises average % viewed; compare after 7 days).

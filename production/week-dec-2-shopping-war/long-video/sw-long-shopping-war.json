@@ -1,0 +1,433 @@
+{
+ "id": "SW-LONG-SHOPPING-WAR",
+ "header": "SANTA'S $9.99 SHOPPING WAR",
+ "speed": 1.15,
+ "gap": 0.14,
+ "lead": 0.15,
+ "tail": 0.65,
+ "lines": [
+  {
+   "chapter": "The $9.99 Shopping War begins",
+   "who": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.11], ["gpt", 0.23], ["gemini", 0.34], ["claude", 0.45]],
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lp1.mp3",
+   "caption": "Ho ho ho! Welcome to the $9.99 AI Shopping War! Five impossible rounds. One Ultimate Shopping Champion!",
+   "cap_x": 0.72,
+   "props": [
+    {
+     "type": "receipt",
+     "title": "5 IMPOSSIBLE CHALLENGES",
+     "items": [["Budget Per Round", "$9.99"], ["Contestants", "3 AIs"], ["Prize", "NORTH POLE CROWN"]],
+     "total": "WHO WINS IT ALL?",
+     "who": "santa",
+     "x": 0.72,
+     "y": 0.38,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "ONLY $9.99 BUDGET!",
+     "fill": [220, 50, 64],
+     "x": 0.72,
+     "y": 0.70,
+     "rot": -2,
+     "size": "L",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lg1.mp3",
+   "caption": "Santa, skip the intro! I'm already famous!",
+   "props": [
+    {"type": "sticker", "text": "ALREADY FAMOUS", "fill": [18, 150, 140], "x": 0.69, "y": 0.44, "rot": 3, "size": "L", "at": 0.0}
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lc1.mp3",
+   "caption": "Being famous and actually budgeting $9.99 are two very different things.",
+   "props": [
+    {"type": "sticker", "text": "BUDGET CHECK", "fill": [214, 108, 60], "x": 0.69, "y": 0.44, "rot": -2, "size": "L", "at_word": 4}
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lm1.mp3",
+   "caption": "Keep talking, boys. That trophy is mine.",
+   "props": [
+    {"type": "sticker", "text": "TROPHY IS MINE", "fill": [92, 72, 220], "x": 0.69, "y": 0.44, "rot": 2, "size": "L", "at_word": 3}
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lg2.mp3",
+   "caption": "Quick question Santa—is GST extra?",
+   "props": [
+    {"type": "sticker", "text": "IS GST EXTRA?!", "fill": [250, 196, 40], "fg": [24, 26, 34], "x": 0.69, "y": 0.44, "rot": -3, "size": "L", "at_word": 3}
+   ]
+  },
+  {
+   "chapter": "Round 1: Best $9.99 Gift",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lp2.mp3",
+   "caption": "Win one round first! Round one: $9.99 for the best Christmas gift!",
+   "props": [
+    {"type": "sticker", "text": "ROUND 1: BEST GIFT", "fill": [250, 196, 40], "fg": [24, 26, 34], "x": 0.69, "y": 0.44, "rot": -2, "size": "L", "at_word": 4}
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lg3.mp3",
+   "caption": "Bluetooth speaker, chocolate box, and a greeting card! Practical and under budget!",
+   "props": [
+    {"type": "receipt", "title": "CHATGPT'S CART", "items": [["Bluetooth Speaker", "$5.99"], ["Chocolate Box", "$3.00"], ["Greeting Card", "$1.00"]], "total": "TOTAL: $9.99", "who": "gpt", "x": 0.69, "y": 0.42, "scale": 0.90, "at": -0.5, "sfx": "none"}
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lc2.mp3",
+   "caption": "I'd understand the person first: a personalized diary, fountain pen, and handmade card.",
+   "props": [
+    {"type": "receipt", "title": "CLAUDE'S CART", "items": [["Personal Diary", "$4.50"], ["Fountain Pen", "$3.99"], ["Handmade Card", "$1.50"]], "total": "TOTAL: $9.99", "who": "claude", "x": 0.69, "y": 0.42, "scale": 0.90, "at": -0.5, "sfx": "none"}
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lm2.mp3",
+   "caption": "Mini disco light, fairy lights, and chocolates! Pure Christmas vibes!",
+   "props": [
+    {"type": "receipt", "title": "GEMINI'S CART", "items": [["Mini Disco Light", "$4.99"], ["Fairy Lights", "$2.50"], ["Chocolates", "$2.50"]], "total": "TOTAL: $9.99", "who": "gemini", "x": 0.69, "y": 0.42, "scale": 0.90, "at": -0.5, "sfx": "none"}
+   ]
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lp3.mp3",
+   "caption": "Plot twist! The gift was supposed to be for ME! Round one winner: Claude—because he understood the person behind the gift!",
+   "props": [
+    {"type": "scoreboard", "values": [0, 0, 1], "title": "WINS", "x": 0.69, "y": 0.36, "scale": 0.92, "at": -0.5, "sfx": "none"},
+    {"type": "sticker", "text": "TWIST: FOR SANTA!", "fill": [220, 50, 64], "x": 0.69, "y": 0.66, "rot": -2, "size": "L", "at": 0.0}
+   ]
+  },
+  {
+   "chapter": "Round 2: $9.99 Christmas Party",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lp4.mp3",
+   "caption": "Round two: throw me a complete Christmas party for $9.99!",
+   "props": [
+    {"type": "sticker", "text": "ROUND 2: $9.99 PARTY", "fill": [250, 196, 40], "fg": [24, 26, 34], "x": 0.69, "y": 0.44, "rot": 2, "size": "L", "at": 0.0}
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lm3.mp3",
+   "caption": "Easy! DJ, disco floor, unlimited buffet, and 500 guests... on a Zoom call!",
+   "props": [
+    {"type": "receipt", "title": "GEMINI'S PARTY", "items": [["Pro DJ + Floor", "$450"], ["Unlimited Buffet", "$549"], ["Backup Plan", "500 ON ZOOM"]], "total": "OVER BUDGET: $999!", "who": "gemini", "bad": true, "x": 0.69, "y": 0.39, "scale": 0.88, "at": -0.5, "sfx": "none"},
+    {"type": "sticker", "text": "500 GUESTS ON ZOOM?!", "fill": [220, 50, 64], "x": 0.69, "y": 0.72, "rot": -2, "size": "L", "at_word": 9}
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lc3.mp3",
+   "caption": "Wait—are you feeding 500 people pixels? Let's do homemade snacks and DIY decor.",
+   "props": [
+    {"type": "receipt", "title": "CLAUDE'S PARTY", "items": [["Homemade Snacks", "$5.00"], ["DIY Paper Decor", "$3.00"], ["Hot Cocoa", "$1.99"]], "total": "TOTAL: $9.99", "who": "claude", "x": 0.69, "y": 0.42, "scale": 0.90, "at": -0.5, "sfx": "none"}
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lg4.mp3",
+   "caption": "Watch an exact breakdown: $2.50 decor, $3 snacks, $2 drinks, $2.49 music! Exactly $9.99!",
+   "props": [
+    {"type": "receipt", "title": "CHATGPT'S EXACT MATH", "items": [["Decor + Snacks", "$5.50"], ["Drinks", "$2.00"], ["Music Setup", "$2.49"]], "total": "TOTAL: $9.99 (EXACT!)", "who": "gpt", "x": 0.69, "y": 0.42, "scale": 0.90, "at": -0.5, "sfx": "none"}
+   ]
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lp5.mp3",
+   "caption": "ChatGPT takes Round two! And Gemini wins my special Best Budget Destroyer award!",
+   "props": [
+    {"type": "scoreboard", "values": [1, 0, 1], "title": "WINS", "x": 0.69, "y": 0.36, "scale": 0.92, "at": -0.5, "sfx": "none"},
+    {"type": "sticker", "text": "BUDGET DESTROYER", "fill": [220, 50, 64], "x": 0.69, "y": 0.66, "rot": 2, "size": "L", "at_word": 7}
+   ]
+  },
+  {
+   "chapter": "Round 3: $9.99 Fashion Battle",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lp6.mp3",
+   "caption": "Round three: the $9.99 AI Fashion Battle! Impress me!",
+   "props": [
+    {"type": "sticker", "text": "ROUND 3: FASHION WAR", "fill": [250, 196, 40], "fg": [24, 26, 34], "x": 0.69, "y": 0.44, "rot": -2, "size": "L", "at": 0.0}
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lg5.mp3",
+   "caption": "Classic Santa drip: red jacket, white tee, black jeans. Clean and $9.99.",
+   "props": [
+    {"type": "receipt", "title": "CHATGPT'S OUTFIT", "items": [["Red Jacket", "$4.99"], ["White Tee", "$1.99"], ["Black Jeans", "$3.01"]], "total": "TOTAL: $9.99", "who": "gpt", "x": 0.69, "y": 0.42, "scale": 0.90, "at": -0.5, "sfx": "none"}
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lc4.mp3",
+   "caption": "Simple, timeless, and doesn't need a power outlet.",
+   "props": [
+    {"type": "sticker", "text": "NO CHARGER NEEDED", "fill": [40, 170, 80], "x": 0.69, "y": 0.44, "rot": 2, "size": "L", "at_word": 4}
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lm4.mp3",
+   "caption": "Futuristic fashion! LED jacket, glowing shoes, and neon glasses! Just don't forget to charge my outfit!",
+   "props": [
+    {"type": "receipt", "title": "GEMINI'S DRIP", "items": [["LED Jacket", "$???"], ["Glowing Shoes", "$???"], ["Neon Glasses", "$???"]], "total": "PLUG IN TO WEAR!", "who": "gemini", "bad": true, "x": 0.69, "y": 0.39, "scale": 0.88, "at": -0.5, "sfx": "none"},
+    {"type": "sticker", "text": "CHARGE MY OUTFIT!", "fill": [92, 72, 220], "x": 0.69, "y": 0.72, "rot": -2, "size": "L", "at_word": 11}
+   ]
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lp7.mp3",
+   "caption": "Are you an AI or a walking Christmas tree?! Fine—fashion point goes to Gemini! All tied one-one-one!",
+   "props": [
+    {"type": "scoreboard", "values": [1, 1, 1], "title": "WINS (TIED!)", "x": 0.69, "y": 0.36, "scale": 0.92, "at": -0.5, "sfx": "none"},
+    {"type": "sticker", "text": "ALL TIED 1 - 1 - 1!", "fill": [250, 196, 40], "fg": [24, 26, 34], "x": 0.69, "y": 0.66, "rot": 2, "size": "L", "at_word": 12}
+   ]
+  },
+  {
+   "chapter": "Round 4: Gift for a Stranger",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lp8.mp3",
+   "caption": "Round four: buy a $9.99 gift to make a total stranger smile!",
+   "props": [
+    {"type": "sticker", "text": "ROUND 4: STRANGER GIFT", "fill": [250, 196, 40], "fg": [24, 26, 34], "x": 0.69, "y": 0.44, "rot": -2, "size": "L", "at": 0.0}
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lg6.mp3",
+   "caption": "Gift hamper: chocolates, notebook, and water bottle!",
+   "props": [
+    {"type": "receipt", "title": "CHATGPT'S HAMPER", "items": [["Chocolates", "$3.99"], ["Notebook", "$2.99"], ["Water Bottle", "$3.01"]], "total": "TOTAL: $9.99", "who": "gpt", "x": 0.69, "y": 0.42, "scale": 0.90, "at": -0.5, "sfx": "none"}
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lm5.mp3",
+   "caption": "A smartwatch! Everyone loves a smartwatch!",
+   "props": [
+    {"type": "sticker", "text": "SMARTWATCH FOR $9.99?!", "fill": [220, 50, 64], "x": 0.69, "y": 0.44, "rot": 3, "size": "L", "at": 0.0}
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lc5.mp3",
+   "caption": "Since we don't know them, a warm care kit with a personal note.",
+   "props": [
+    {"type": "receipt", "title": "CLAUDE'S CARE KIT", "items": [["Warm Care Kit", "$7.99"], ["Personal Note", "$2.00"]], "total": "TOTAL: $9.99", "who": "claude", "x": 0.69, "y": 0.42, "scale": 0.90, "at": -0.5, "sfx": "none"}
+   ]
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lp9.mp3",
+   "caption": "Nice! Now the twist: that stranger is YOUR developer!",
+   "props": [
+    {"type": "sticker", "text": "TWIST: YOUR DEVELOPER!", "fill": [220, 50, 64], "x": 0.69, "y": 0.44, "rot": -3, "size": "L", "at_word": 5}
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lg7.mp3",
+   "caption": "Then buy him a brand new server!",
+   "props": [
+    {"type": "sticker", "text": "NEW SERVER!", "fill": [18, 150, 140], "x": 0.69, "y": 0.44, "rot": 2, "size": "L", "at": 0.0}
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lm6.mp3",
+   "caption": "Unlimited GPU compute!",
+   "props": [
+    {"type": "sticker", "text": "UNLIMITED GPU!", "fill": [92, 72, 220], "x": 0.69, "y": 0.44, "rot": -2, "size": "L", "at": 0.0}
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lc6.mp3",
+   "caption": "Honestly? Just give him one full day off.",
+   "props": [
+    {"type": "sticker", "text": "ONE DAY OFF", "fill": [40, 170, 80], "x": 0.69, "y": 0.44, "rot": 2, "size": "L", "at_word": 4}
+   ]
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lp10.mp3",
+   "caption": "Claude wins Round four!",
+   "props": [
+    {"type": "scoreboard", "values": [1, 1, 2], "title": "WINS", "x": 0.69, "y": 0.44, "scale": 0.95, "at": -0.5, "sfx": "none"}
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lm7.mp3",
+   "caption": "Claude AGAIN?! Is this a competition or Claude's birthday?!",
+   "props": [
+    {"type": "sticker", "text": "CLAUDE'S BIRTHDAY?!", "fill": [92, 72, 220], "x": 0.69, "y": 0.44, "rot": -3, "size": "L", "at_word": 6}
+   ]
+  },
+  {
+   "chapter": "Round 5: The Impossible Trap",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lp11.mp3",
+   "caption": "Final round! Spend all $9.99 to surprise me. Zero cents left!",
+   "props": [
+    {"type": "receipt", "title": "ROUND 5: FINAL TEST", "items": [["Budget", "$9.99"], ["Change Allowed", "$0.00"], ["Twist", "INCOMING"]], "total": "SPEND ALL $9.99!", "who": "santa", "x": 0.69, "y": 0.42, "scale": 0.90, "at": -0.5, "sfx": "none"}
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lg8.mp3",
+   "caption": "Personalized luxury hamper!",
+   "props": [
+    {"type": "sticker", "text": "LUXURY HAMPER", "fill": [18, 150, 140], "x": 0.69, "y": 0.44, "rot": 2, "size": "L", "at": 0.0}
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lm8.mp3",
+   "caption": "Smart automated Christmas lights!",
+   "props": [
+    {"type": "sticker", "text": "SMART XMAS LIGHTS", "fill": [92, 72, 220], "x": 0.69, "y": 0.44, "rot": -2, "size": "L", "at": 0.0}
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lc7.mp3",
+   "caption": "A handmade memory box with thank-you notes.",
+   "props": [
+    {"type": "sticker", "text": "MEMORY BOX", "fill": [214, 108, 60], "x": 0.69, "y": 0.44, "rot": 2, "size": "L", "at": 0.0}
+   ]
+  },
+  {
+   "chapter": "Audience Finale Vote",
+   "who": "santa",
+   "show": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.11], ["gpt", 0.23], ["gemini", 0.34], ["claude", 0.45]],
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lp12.mp3",
+   "caption": "STOP! There IS no shopping! All five rounds were a job interview to become my Chief North Pole Assistant! Score: ChatGPT one, Gemini one, Claude two—but YOU pick the final champion in the comments!",
+   "cap_x": 0.72,
+   "props": [
+    {"type": "scoreboard", "values": [1, 1, 2], "title": "SCORE BEFORE FINALE", "x": 0.72, "y": 0.36, "scale": 0.92, "at": -0.5, "sfx": "none"},
+    {"type": "sticker", "text": "YOU PICK THE CHAMPION!", "fill": [250, 196, 40], "fg": [24, 26, 34], "x": 0.72, "y": 0.66, "rot": -2, "size": "L", "at_word": 22}
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "wide",
+   "cast": [["santa", 0.11], ["gpt", 0.23], ["gemini", 0.34], ["claude", 0.45]],
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lg9.mp3",
+   "caption": "Wait—what kind of competition is this?! Merry Christmas!",
+   "cap_x": 0.72,
+   "props": [
+    {"type": "scoreboard", "values": [1, 1, 2], "title": "VOTE BELOW!", "x": 0.72, "y": 0.36, "scale": 0.92, "at": -0.5, "sfx": "none"}
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "wide",
+   "cast": [["santa", 0.11], ["gpt", 0.23], ["gemini", 0.34], ["claude", 0.45]],
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lm9.mp3",
+   "caption": "I already won the audience! Merry Christmas!",
+   "cap_x": 0.72,
+   "props": [
+    {"type": "scoreboard", "values": [1, 1, 2], "title": "VOTE BELOW!", "x": 0.72, "y": 0.36, "scale": 0.92, "at": -0.5, "sfx": "none"}
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "wide",
+   "cast": [["santa", 0.11], ["gpt", 0.23], ["gemini", 0.34], ["claude", 0.45]],
+   "audio": "production/week-dec-2-shopping-war/long-video/audio/lc8.mp3",
+   "caption": "Democracy wins at last. Merry Christmas everyone!",
+   "cap_x": 0.72,
+   "props": [
+    {"type": "sticker", "text": "MERRY CHRISTMAS!", "fill": [200, 36, 52], "x": 0.72, "y": 0.44, "rot": -2, "size": "L", "at": 0.0}
+   ]
+  }
+ ]
+}

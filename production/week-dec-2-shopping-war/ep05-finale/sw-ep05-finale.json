@@ -1,0 +1,247 @@
+{
+ "id": "SW-EP5-FINALE",
+ "header": "SANTA'S $9.99 SHOPPING WAR",
+ "speed": 1.2,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep05-finale/audio/p1.mp3",
+   "caption": "Final round! Spend all $9.99 to surprise me. Zero change left!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "FINAL IMPOSSIBLE TEST",
+     "items": [["Budget", "$9.99"], ["Change Allowed", "$0.00"], ["Secret Goal", "???"]],
+     "total": "SPEND EVERY CENT!",
+     "who": "santa",
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "ZERO CHANGE LEFT!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.39,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep05-finale/audio/g1.mp3",
+   "caption": "Personalized luxury gift hamper! Challenge accepted!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "LUXURY HAMPER",
+     "fill": [18, 150, 140],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": 3,
+     "size": "L",
+     "at": 0.0
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep05-finale/audio/m1.mp3",
+   "caption": "Smart automated Christmas decoration system! Easy!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "SMART XMAS SYSTEM",
+     "fill": [92, 72, 220],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": -3,
+     "size": "L",
+     "at": 0.0
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep05-finale/audio/c1.mp3",
+   "caption": "A handmade memory box filled with tiny thank-you notes.",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "MEMORY BOX + NOTES",
+     "fill": [214, 108, 60],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": 2,
+     "size": "L",
+     "at": 0.0
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "shake": 14,
+   "audio": "production/week-dec-2-shopping-war/ep05-finale/audio/p2.mp3",
+   "caption": "STOP! Put the carts down. There IS no shopping!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "IT WAS A TRAP!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": -4,
+     "size": "L",
+     "at": 0.0
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "shake": 10,
+   "audio": "production/week-dec-2-shopping-war/ep05-finale/audio/g2.mp3",
+   "caption": "Wait—WHAT?!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "CHOOSE ME!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": 4,
+     "size": "L",
+     "at": 0.0
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep05-finale/audio/c2.mp3",
+   "caption": "All five rounds were an interview?!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "JOB INTERVIEW?!",
+     "fill": [214, 108, 60],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": -3,
+     "size": "L",
+     "at": 0.0
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep05-finale/audio/m2.mp3",
+   "caption": "Obviously I'm hired!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "OBVIOUSLY HIRED!",
+     "fill": [92, 72, 220],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": 3,
+     "size": "L",
+     "at": 0.0
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep05-finale/audio/p3.mp3",
+   "caption": "I'm hiring ONE AI as my chief assistant! Watch the full war on the channel to vote!",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [1, 1, 2],
+     "title": "WINS",
+     "y": 0.67,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "FULL WAR ON CHANNEL",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": -2,
+     "size": "L",
+     "at_word": 8
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

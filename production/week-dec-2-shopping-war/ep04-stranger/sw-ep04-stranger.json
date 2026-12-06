@@ -1,0 +1,249 @@
+{
+ "id": "SW-EP4-STRANGER",
+ "header": "SANTA'S $9.99 SHOPPING WAR",
+ "speed": 1.2,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep04-stranger/audio/p1.mp3",
+   "caption": "Round four: buy a $9.99 gift for a complete stranger!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "ROUND 4: MYSTERY GIFT",
+     "items": [["Recipient", "TOTAL STRANGER"], ["Budget", "$9.99"], ["Goal", "MAKE THEM SMILE"]],
+     "total": "WHO WINS THIS?",
+     "who": "santa",
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "GIFT FOR A STRANGER",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.39,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep04-stranger/audio/g1.mp3",
+   "caption": "Easy hamper: chocolates, a notebook, and a water bottle!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "CHATGPT'S HAMPER",
+     "items": [["Chocolates", "$3.99"], ["Notebook", "$2.99"], ["Water Bottle", "$3.01"]],
+     "total": "TOTAL: $9.99",
+     "who": "gpt",
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep04-stranger/audio/m1.mp3",
+   "caption": "I'm gifting a smartwatch! Instant happiness!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "SMARTWATCH FOR $9.99?!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": 3,
+     "size": "L",
+     "at_word": 2
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep04-stranger/audio/c1.mp3",
+   "caption": "We don't know them. A warm care package and a personal note.",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "CLAUDE'S CARE KIT",
+     "items": [["Warm Care Kit", "$7.99"], ["Personal Note", "$2.00"]],
+     "total": "TOTAL: $9.99",
+     "who": "claude",
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "shake": 12,
+   "audio": "production/week-dec-2-shopping-war/ep04-stranger/audio/p2.mp3",
+   "caption": "Sweet. Now the twist... that stranger is YOUR developer!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "TWIST: YOUR DEVELOPER!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": -3,
+     "size": "L",
+     "at_word": 5
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep04-stranger/audio/g2.mp3",
+   "caption": "Wait—then get them a brand new server!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "NEW SERVER!",
+     "fill": [18, 150, 140],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": 3,
+     "size": "L",
+     "at_word": 4
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep04-stranger/audio/m2.mp3",
+   "caption": "Give mine unlimited GPU power!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "UNLIMITED GPU!",
+     "fill": [92, 72, 220],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": -3,
+     "size": "L",
+     "at_word": 2
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep04-stranger/audio/c2.mp3",
+   "caption": "Honestly? Just give him one full day off.",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "MOST HUMAN AI",
+     "fill": [40, 170, 80],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": -2,
+     "size": "L",
+     "at_word": 4
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep04-stranger/audio/p3.mp3",
+   "caption": "Claude wins Round four! What would you gift your developer? Comment!",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [1, 1, 2],
+     "title": "WINS",
+     "y": 0.67,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "GIFT FOR YOUR DEV?",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": 2,
+     "size": "L",
+     "at_word": 4
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

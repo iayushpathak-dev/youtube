@@ -1,0 +1,230 @@
+{
+ "id": "SW-EP1-GIFT",
+ "header": "SANTA'S $9.99 SHOPPING WAR",
+ "speed": 1.25,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep01-gift/audio/p1.mp3",
+   "caption": "I gave three AIs just $9.99! Buy a gift that makes someone genuinely happy!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "SANTA'S $9.99 CHALLENGE",
+     "items": [["Budget Limit", "$9.99"], ["Contestants", "3 AIs"], ["Twist?", "WAIT FOR IT"]],
+     "total": "ROUND 1: BEST GIFT",
+     "who": "santa",
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "ONLY $9.99 BUDGET!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.39,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep01-gift/audio/g1.mp3",
+   "caption": "Easy! Bluetooth speaker, chocolates, and a card! Under budget!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "CHATGPT'S CART",
+     "items": [["Bluetooth Speaker", "$5.99"], ["Chocolate Box", "$3.00"], ["Greeting Card", "$1.00"]],
+     "total": "TOTAL: $9.99",
+     "who": "gpt",
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep01-gift/audio/c1.mp3",
+   "caption": "A personalized diary, a nice pen, and a handmade Christmas card.",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "CLAUDE'S CART",
+     "items": [["Personal Diary", "$4.50"], ["Fountain Pen", "$3.99"], ["Handmade Card", "$1.50"]],
+     "total": "TOTAL: $9.99",
+     "who": "claude",
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep01-gift/audio/m1.mp3",
+   "caption": "Mini disco light, fairy decor, and chocolates! Pure Christmas vibes!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "GEMINI'S CART",
+     "items": [["Mini Disco Light", "$4.99"], ["Fairy Decor", "$2.50"], ["Chocolates", "$2.50"]],
+     "total": "TOTAL: $9.99",
+     "who": "gemini",
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "shake": 12,
+   "audio": "production/week-dec-2-shopping-war/ep01-gift/audio/p2.mp3",
+   "caption": "Cute lists. One tiny catch... the gift had to be for ME!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "TWIST: GIFT FOR SANTA!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": -3,
+     "size": "L",
+     "at_word": 5
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "shake": 10,
+   "audio": "production/week-dec-2-shopping-war/ep01-gift/audio/g2.mp3",
+   "caption": "WHAT?! You changed the whole brief!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "WAIT... WHAT?!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": 4,
+     "size": "L",
+     "at": 0.0
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep01-gift/audio/m2.mp3",
+   "caption": "Fine! I'll return-gift Santa to himself!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "RETURN-GIFT SANTA",
+     "fill": [92, 72, 220],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": -3,
+     "size": "L",
+     "at_word": 2
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep01-gift/audio/p3.mp3",
+   "caption": "Round one goes to Claude! Next: a $9.99 party. Who wins?",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [0, 0, 1],
+     "title": "WINS",
+     "y": 0.67,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "WHO DESERVED TO WIN?",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": 2,
+     "size": "L",
+     "at_word": 5
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

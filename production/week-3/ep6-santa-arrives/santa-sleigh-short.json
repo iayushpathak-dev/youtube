@@ -1,0 +1,397 @@
+{
+ "id": "W3-EP6-SANTA-SLEIGH",
+ "header": "NAUGHTY OR NICE: AI EDITION",
+ "speed": 1.2,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-3/ep6-santa-arrives/audio/p1a.mp3",
+   "caption": "HO HO HO! NO!",
+   "pop": false,
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-3/ep6-santa-arrives/svg/chatgpt-sleigh-arrows.png",
+     "crop": [
+      60,
+      300,
+      1860,
+      900
+     ],
+     "w": 1040,
+     "x": 0.5,
+     "y": 0.24,
+     "at": -0.5,
+     "sfx": "none",
+     "until": 1.5
+    },
+    {
+     "type": "sticker",
+     "text": "REINDEER FACING SANTA",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.42,
+     "rot": -3,
+     "at": -0.5,
+     "sfx": "none",
+     "until": 1.5
+    },
+    {
+     "type": "screenshot",
+     "path": "production/week-3/ep6-santa-arrives/svg/chatgpt-sleigh-arrows.png",
+     "w": 1040,
+     "x": 0.5,
+     "y": 0.2,
+     "sfx": "none",
+     "crop": [
+      60,
+      300,
+      1860,
+      900
+     ],
+     "at": 0.0,
+     "_after": 1.5
+    },
+    {
+     "type": "sticker",
+     "text": "REINDEER FACING SANTA",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.36,
+     "rot": -3,
+     "size": "L",
+     "sfx": "none",
+     "at": 0.0,
+     "_after": 1.5
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-3/ep6-santa-arrives/audio/p2.mp3",
+   "caption": "I'm Santa! I told three AIs: draw my sleigh with EXACTLY eight reindeer!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "ONLY 1 AI GETS IT RIGHT?",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.5,
+     "y": 0.3,
+     "rot": -3,
+     "at": 0.0,
+     "sfx": "pop"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-3/ep6-santa-arrives/audio/g1.mp3",
+   "caption": "Eight reindeer! Nailed it!",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-3/ep6-santa-arrives/svg/chatgpt-sleigh-arrows.png",
+     "w": 1040,
+     "x": 0.5,
+     "y": 0.2,
+     "at": -0.5,
+     "sfx": "none",
+     "crop": [
+      60,
+      300,
+      1860,
+      900
+     ]
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-3/ep6-santa-arrives/audio/p3.mp3",
+   "caption": "They're all facing ME! COAL!",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-3/ep6-santa-arrives/svg/chatgpt-sleigh-arrows.png",
+     "w": 1040,
+     "x": 0.5,
+     "y": 0.2,
+     "at": -0.5,
+     "sfx": "none",
+     "crop": [
+      60,
+      300,
+      1860,
+      900
+     ]
+    },
+    {
+     "type": "sticker",
+     "text": "BACKWARDS",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.36,
+     "rot": 5,
+     "size": "L",
+     "at_word": 2
+    },
+    {
+     "type": "scoreboard",
+     "values": [
+      0,
+      0,
+      0
+     ],
+     "title": "COAL",
+     "y": 0.67,
+     "at": -0.5,
+     "sfx": "none",
+     "until_word": 4,
+     "until_delay": 0.3
+    },
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      0,
+      0
+     ],
+     "title": "COAL",
+     "y": 0.67,
+     "at_word": 4,
+     "delay": 0.3,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 0,
+     "y": 0.67,
+     "at_word": 4
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-3/ep6-santa-arrives/audio/m1.mp3",
+   "caption": "Mine fly the right way. Obviously.",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-3/ep6-santa-arrives/svg/gemini-sleigh.png",
+     "w": 1040,
+     "x": 0.5,
+     "y": 0.2,
+     "at": -0.5,
+     "sfx": "none",
+     "crop": [
+      300,
+      25,
+      935,
+      240
+     ]
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-3/ep6-santa-arrives/audio/p4.mp3",
+   "caption": "Your reins are tied to the MOON! COAL for you!",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-3/ep6-santa-arrives/svg/gemini-sleigh.png",
+     "w": 1040,
+     "x": 0.5,
+     "y": 0.2,
+     "at": -0.5,
+     "sfx": "none",
+     "crop": [
+      300,
+      25,
+      935,
+      240
+     ]
+    },
+    {
+     "type": "sticker",
+     "text": "TIED TO THE MOON",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.36,
+     "rot": -4,
+     "size": "L",
+     "at_word": 5
+    },
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      0,
+      0
+     ],
+     "title": "COAL",
+     "y": 0.67,
+     "at": -0.5,
+     "sfx": "none",
+     "until_word": 7,
+     "until_delay": 0.3
+    },
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      1,
+      0
+     ],
+     "title": "COAL",
+     "y": 0.67,
+     "at_word": 7,
+     "delay": 0.3,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 1,
+     "y": 0.67,
+     "at_word": 7
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-3/ep6-santa-arrives/audio/c2.mp3",
+   "caption": "Before I answer... eight reindeer. All facing forward.",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-3/ep6-santa-arrives/svg/claude-sleigh.png",
+     "w": 1040,
+     "x": 0.5,
+     "y": 0.2,
+     "at": -0.5,
+     "sfx": "none",
+     "crop": [
+      170,
+      105,
+      830,
+      290
+     ]
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-3/ep6-santa-arrives/audio/p5.mp3",
+   "caption": "Ho ho ho! Nice... for now! Who gets coal tomorrow? YOU pick the test!",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      1,
+      0
+     ],
+     "title": "COAL",
+     "y": 0.67,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "PICK TOMORROW'S TEST",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "x": 0.5,
+     "y": 0.3,
+     "rot": 3,
+     "size": "L",
+     "at_word": 10
+    }
+   ],
+   "cap_y": 1600
+  }
+ ],
+ "hook_clean": 1.5,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_show_char": true
+}

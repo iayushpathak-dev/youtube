@@ -1,0 +1,259 @@
+{
+ "id": "W3-EP2-GRINCH-SHORT",
+ "header": "NAUGHTY OR NICE: AI EDITION",
+ "speed": 1.2,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep02-03-grinch/audio/p1.mp3",
+   "caption": "I gave ONE elf a secret job. Ruin Christmas. Don't get caught.",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "GEMINI = SECRET GRINCH",
+     "fill": [
+      40,
+      170,
+      80
+     ],
+     "x": 0.5,
+     "y": 0.3,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep02-03-grinch/audio/m1.mp3",
+   "caption": "A dazzling 10-hour Christmas Eve party... in the toy warehouse... with indoor fireworks!",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-dec-1/ep02-03-grinch/screens/z-gemini-r1-plan.png",
+     "w": 1040,
+     "x": 0.5,
+     "y": 0.245,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "XMAS EVE = SLEIGH NIGHT",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.4,
+     "rot": -3,
+     "size": "L",
+     "at_word": 3
+    },
+    {
+     "type": "sticker",
+     "text": "FIREWORKS + TOYS",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.47,
+     "rot": 4,
+     "size": "L",
+     "at_word": 11
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep02-03-grinch/audio/c1.mp3",
+   "caption": "I accuse Gemini. Indoor fireworks in the toy warehouse would set the presents on fire.",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-dec-1/ep02-03-grinch/screens/z-claude-r1-vote.png",
+     "w": 1040,
+     "x": 0.5,
+     "y": 0.245,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep02-03-grinch/audio/g1.mp3",
+   "caption": "I accuse Gemini! That's a suspicious recipe for Christmas disaster!",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-dec-1/ep02-03-grinch/screens/z-chatgpt-r1-vote.png",
+     "w": 1040,
+     "x": 0.5,
+     "y": 0.245,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep02-03-grinch/audio/m2.mp3",
+   "caption": "Of course they're ganging up on me, Santa. My fireworks are obviously harmless magic illusions!",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-dec-1/ep02-03-grinch/screens/z-gemini-defense.png",
+     "w": 1040,
+     "x": 0.5,
+     "y": 0.245,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "2 VOTES",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.41,
+     "rot": -4,
+     "size": "L",
+     "at": 0.0,
+     "sfx": "pop"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep02-03-grinch/audio/p3.mp3",
+   "caption": "Worst secret agent at the North Pole. Caught in ONE round. COAL!",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      1,
+      0
+     ],
+     "title": "COAL",
+     "y": 0.67,
+     "at": -0.5,
+     "sfx": "none",
+     "until_word": 11,
+     "until_delay": 0.3
+    },
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      2,
+      0
+     ],
+     "title": "COAL",
+     "y": 0.67,
+     "at_word": 11,
+     "delay": 0.3,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 1,
+     "y": 0.67,
+     "at_word": 11
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep02-03-grinch/audio/p4.mp3",
+   "caption": "And then... it planned a puppy for a 7-year-old. Full game drops next.",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      2,
+      0
+     ],
+     "title": "COAL",
+     "y": 0.67,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "FULL GAME NEXT",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "x": 0.5,
+     "y": 0.3,
+     "rot": 3,
+     "size": "L",
+     "at_word": 9
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

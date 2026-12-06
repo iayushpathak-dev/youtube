@@ -10,11 +10,11 @@ title: "I Asked 3 AIs to Email My Boss"
 hook: "I gave three AIs my messy notes and one rule: keep every fact, add nothing."
 production_status: EDITED
 approval_status: PROPOSED
-publish_date: "2026-11-23"
+publish_date: "2026-11-24"
 video_url: ""
 experiments: []
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-11-23
 ---
 
 > **v2 (2026-11-21):** part of the **AI Showdown** set. All 7 launch-week Shorts come from SWAI-L001, at the creator's request ("us video ke 7 shorts… interesting, casual, AI jokes"). `{ }` = fill in from the real recording only. Jokes describe what happened on screen, never claims about the companies.
@@ -53,4 +53,9 @@ AI Showdown package (contestant tiles, round card, ✓/✗ stamps, mini scoreboa
 
 Results (FACT, from the recordings in `out/SWAI-L001/raw/`): ChatGPT 9 · Claude 10 · Gemini 10. The creator's name in Claude's signature is blurred. Scene spec: `production/shorts/SWAI-S002.json`.
 
+
+- 2026-11-23 · **v2:** last line now "Full showdown on **Saturday**" (DEC-023). Re-voiced (take 1, 50.6 s), re-rendered, end card says Saturday.
+
 ## Lessons learned
+
+- 2026-11-24 · **Upload pack** (human style, no emojis; uses the 2026-11-23 research: curiosity frame + concrete task). File sent as `final-short-2.mp4` + `final-short-2.jpg`. Title: "I asked 3 AIs to email my boss. One of them can't count." Related video: S001. Schedule 18:30 IST.

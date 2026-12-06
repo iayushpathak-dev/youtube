@@ -10,11 +10,23 @@ Free pipeline: numpy + OpenCV + Pillow + ffmpeg. No AI video generation (brand/c
 - Audio: each voice line is sped up (pitch-safe atempo), silence-trimmed and butted together
   with a short gap, so the video never has dead air. Original synthesized SFX + music bed.
 """
-import json, math, subprocess, sys, pathlib, functools
+import json, math, os, shutil, subprocess, sys, pathlib, functools
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
+def _find_ffmpeg():
+    if os.environ.get('FFMPEG_BIN'):
+        return os.environ['FFMPEG_BIN']
+    for p in sorted(pathlib.Path.home().glob('AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg*/ffmpeg-*/bin/ffmpeg.exe')):
+        if p.exists():
+            return str(p)
+    w = shutil.which('ffmpeg')
+    if w and 'WindowsApps' not in w:
+        return w
+    return w or 'ffmpeg'
+
+FFMPEG = _find_ffmpeg()
 W, H, FPS, SR = 1080, 1920, 30, 48000
 FONT_DISPLAY = str(ROOT / 'brand/fonts/BricolageGrotesque-Variable.ttf')
 FONT_TEXT = str(ROOT / 'brand/fonts/SpaceGrotesk-Variable.ttf')
@@ -25,6 +37,7 @@ CAST = {
     'gpt':    {'name': 'GPT',    'color': (18, 150, 140), 'dark': (10, 92, 88)},
     'gemini': {'name': 'GEMINI', 'color': (92, 72, 220),  'dark': (52, 38, 140)},
     'claude': {'name': 'CLAUDE', 'color': (214, 108, 60), 'dark': (140, 62, 30)},
+    'santa':  {'name': 'SANTA',  'color': (200, 36, 52),  'dark': (120, 18, 30)},   # host from 4 Dec 2026 (Christmas series)
     'narrator': {'name': 'NARRATOR', 'strip': 'SHOWDOWN', 'color': (58, 62, 84), 'dark': (30, 32, 44)},   # voice-over host, never on screen
 }
 RIG = {k: v for k, v in json.load(open(ROOT / 'brand/assets/characters/face-rig.json')).items() if not k.startswith('_')}
@@ -157,7 +170,7 @@ def squiggle_img(w, col, thick=9):
 
 # ---------------------------------------------------------------- audio
 def load_line(path, speed):
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(path), '-af', f'atempo={speed}', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'],
+    raw = subprocess.run([FFMPEG, '-v', 'error', '-i', str(path), '-af', f'atempo={speed}', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'],
                          capture_output=True, check=True).stdout
     a = np.frombuffer(raw, np.float32).copy()
     # trim silence (keeps 60 ms pads)
@@ -275,7 +288,62 @@ class Assets:
         return self.cache[key]
 
 
-def make_background(who):
+def make_xmas_background(who):
+    """Christmas night stage: navy sky, speaker-colour glow, stars, snowy hills (static part)."""
+    col = np.array(CAST[who]['color'] if who != 'narrator' else (200, 150, 30), np.float32) / 255
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    top = np.array((10, 18, 44), np.float32) / 255; bot = np.array((28, 52, 98), np.float32) / 255
+    g = (yy / H)[..., None]
+    bg = top * (1 - g) + bot * g
+    d = np.sqrt(((xx - W / 2) / W) ** 2 + ((yy - H * 0.55) / H) ** 2)
+    wash = np.clip(1 - d * 1.8, 0, 1)[..., None] ** 1.5
+    bg = bg * (1 - 0.45 * wash) + col * 0.45 * wash
+    rng = np.random.default_rng(11)
+    for _ in range(140):
+        x, y, r = rng.uniform(0, W), rng.uniform(0, H * 0.7), rng.uniform(1.0, 2.6)
+        cv2.circle(bg, (int(x), int(y)), int(r), (0.9, 0.92, 1.0), -1, cv2.LINE_AA)
+    snow = np.array((0.93, 0.95, 1.0), np.float32)
+    for cx, cy, rx, ry, sh in [(200, 2050, 900, 330, 0.88), (900, 2080, 800, 300, 0.95)]:
+        m = np.zeros((H, W), np.float32); cv2.ellipse(m, (cx, cy), (rx, ry), 0, 0, 360, 1.0, -1, cv2.LINE_AA)
+        m = cv2.GaussianBlur(m, (9, 9), 0)[..., None]
+        bg = bg * (1 - m) + snow * sh * m
+    return np.clip(bg, 0, 1)
+
+_SNOW = np.random.default_rng(5).uniform(0, 1, (170, 4))
+def draw_xmas_fx(frame, tt):
+    """Falling snow + twinkling string lights, drawn every frame."""
+    for i, (u, v, sz, sp) in enumerate(_SNOW):
+        y = ((v * H + tt * (90 + 160 * sp)) % (H + 40)) - 20
+        x = (u * W + 40 * math.sin(tt * (0.6 + sp) + i)) % W
+        r = 2 + 5 * sz
+        cv2.circle(frame, (int(x), int(y)), int(r), (0.96, 0.97, 1.0), -1, cv2.LINE_AA)
+    pts = [(int(x), int(232 + 46 * math.sin(x / W * math.pi * 3))) for x in range(-20, W + 40, 20)]
+    cv2.polylines(frame, [np.array(pts, np.int32)], False, (0.12, 0.16, 0.14), 4, cv2.LINE_AA)
+    cols = [(0.95, 0.22, 0.26), (0.25, 0.85, 0.45), (1.0, 0.78, 0.2), (0.35, 0.65, 1.0)]
+    for k, x in enumerate(range(20, W, 72)):
+        y = int(232 + 46 * math.sin(x / W * math.pi * 3)) + 16
+        on = 0.55 + 0.45 * math.sin(tt * 5 + k * 1.7)
+        c = cols[k % 4]
+        cv2.circle(frame, (x, y + 6), 30, tuple(v * 0.35 * on for v in c), -1, cv2.LINE_AA) if on > 0.6 else None
+        cv2.ellipse(frame, (x, y + 4), (9, 14), 0, 0, 360, tuple(min(1, v * (0.6 + 0.6 * on)) for v in c), -1, cv2.LINE_AA)
+
+def coal_img(size=120):
+    im = Image.new('RGBA', (size, size), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    pts = [(size * 0.18, size * 0.40), (size * 0.40, size * 0.15), (size * 0.72, size * 0.22), (size * 0.88, size * 0.52), (size * 0.70, size * 0.85), (size * 0.30, size * 0.82), (size * 0.10, size * 0.60)]
+    d.polygon(pts, fill=(34, 34, 40, 255), outline=(10, 10, 14, 255))
+    d.polygon([pts[1], pts[2], (size * 0.55, size * 0.45)], fill=(70, 70, 82, 255))
+    d.ellipse((size * 0.30, size * 0.30, size * 0.42, size * 0.40), fill=(255, 120, 60, 200))
+    return im
+
+def synth_thud():
+    t = np.arange(int(SR * 0.35)) / SR
+    return 0.9 * np.sin(2 * np.pi * (70 + 40 * np.exp(-t * 20)) * t) * np.exp(-t * 11)
+
+def make_background(who, theme=None, banned=None):
+    if theme == 'xmas':
+        return make_xmas_background(who)
+    if theme == 'game':
+        return make_game_background(who, banned)
     col = np.array(CAST[who]['color'], np.float32) / 255
     paper = np.array(PAPER, np.float32) / 255
     bg = np.ones((H, W, 3), np.float32) * paper
@@ -294,6 +362,35 @@ def make_background(who):
     dots = cv2.GaussianBlur(dots, (3, 3), 0)[..., None]
     bg = bg * (1 - 0.10 * dots) + col * 0.10 * dots
     return bg
+
+def make_game_background(who, banned=None):
+    """Game-show theme: dark stage, strong colour spotlight, faint crossed-out banned letter."""
+    col = np.array(CAST[who]['color'] if who != 'narrator' else (200, 150, 30), np.float32) / 255
+    base = np.array((20, 22, 34), np.float32) / 255
+    bg = np.ones((H, W, 3), np.float32) * base
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    d = np.sqrt(((xx - W / 2) / W) ** 2 + ((yy - H * 0.55) / H) ** 2)
+    wash = np.clip(1 - d * 1.7, 0, 1)[..., None] ** 1.4
+    bg = bg * (1 - 0.55 * wash) + col * 0.55 * wash
+    # light rays from the top
+    ang = np.arctan2(xx - W / 2, yy + 300)
+    rays = (np.sin(ang * 22) > 0.55).astype(np.float32)
+    rays = cv2.GaussianBlur(rays, (31, 31), 0)[..., None] * np.clip(1 - yy / H, 0, 1)[..., None]
+    bg = bg + 0.06 * rays
+    if banned:
+        img = Image.new('L', (W, H), 0); dr = ImageDraw.Draw(img)
+        f = font(FONT_DISPLAY, 900, 800)
+        bb = f.getbbox(banned)
+        cx, cy = W / 2, H * 0.60
+        dr.text((cx - (bb[0] + bb[2]) / 2, cy - (bb[1] + bb[3]) / 2), banned, font=f, fill=255)
+        r = 470
+        dr.ellipse((cx - r, cy - r, cx + r, cy + r), outline=255, width=60)
+        dx = r * 0.707
+        dr.line((cx - dx, cy - dx, cx + dx, cy + dx), fill=255, width=60)
+        m = np.asarray(img, np.float32)[..., None] / 255
+        red = np.array((230, 60, 70), np.float32) / 255
+        bg = bg * (1 - 0.10 * m) + red * 0.10 * m
+    return np.clip(bg, 0, 1)
 
 def name_strip(who, size=270):
     f = font(FONT_DISPLAY, size, 800)
@@ -341,6 +438,19 @@ def caption_img(words, active, who, max_w=770):
     return img
 
 
+def chunk_img(words, active, who):
+    f = font(FONT_DISPLAY, 96, 800); sp = f.getlength(' ')
+    ws = [w.upper() for w in words]; tw = sum(f.getlength(w) for w in ws) + sp * (len(ws) - 1)
+    if tw > 980:
+        f = font(FONT_DISPLAY, int(96 * 980 / tw), 800); sp = f.getlength(' '); tw = sum(f.getlength(w) for w in ws) + sp * (len(ws) - 1)
+    img = Image.new('RGBA', (int(tw) + 60, 170), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+    x = 30; asc = f.getbbox('Hg')[1]
+    for k, w in enumerate(ws):
+        col = (255, 214, 60) if k == active else (255, 255, 255)
+        d.text((x, 40 - asc), w, font=f, fill=col, stroke_width=10, stroke_fill=(16, 18, 30))
+        x += f.getlength(w) + sp
+    return img
+
 def mouth_track(env):
     """Envelope -> mouth states with hysteresis (rest/small/wide), min hold 2 frames."""
     out, cur, hold = [], 'rest', 0
@@ -353,12 +463,13 @@ def mouth_track(env):
     return out
 
 def blinking(who, tt):
-    period = {'gpt': 3.1, 'gemini': 3.7, 'claude': 2.9}[who]
-    ph = (tt + {'gpt': 0.4, 'gemini': 1.3, 'claude': 2.0}[who]) % period
+    period = {'gpt': 3.1, 'gemini': 3.7, 'claude': 2.9, 'santa': 3.4}[who]
+    ph = (tt + {'gpt': 0.4, 'gemini': 1.3, 'claude': 2.0, 'santa': 0.9}[who]) % period
     return ph < 0.11
 
 def screenshot_card(p):
-    im = Image.open(ROOT / p['path']).convert('RGB').crop(tuple(p['crop']))
+    im = Image.open(ROOT / p['path']).convert('RGB')
+    if p.get('crop'): im = im.crop(tuple(p['crop']))
     w = p.get('w', 960); h = int(im.height * w / im.width)
     im = im.resize((w, h), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.2, 60, 2))
     b, m = 12, 30
@@ -375,9 +486,16 @@ def screenshot_card(p):
         out.alpha_composite(tag, (m + 10, 0)) if tag.width < out.width else None
     return out
 
+def _pick_font(candidates, fallback):
+    for p in candidates:
+        if pathlib.Path(p).exists():
+            return p
+    return fallback
+
 def terminal_card(lines, red=''):
-    f = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf', 46)
-    fb = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf', 150)
+    mono = _pick_font(['/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf', 'C:/Windows/Fonts/consolab.ttf'], FONT_TEXT)
+    f = ImageFont.truetype(mono, 46)
+    fb = ImageFont.truetype(mono, 150)
     w, pad = 900, 40
     hs = [62 if not l.startswith('!') else 170 for l in lines]
     h = sum(hs) + pad * 2 + 50
@@ -399,6 +517,121 @@ def terminal_card(lines, red=''):
             d.text((m + pad, y), l, font=f, fill=(140, 230, 160) if l.startswith('$') else (230, 232, 240))
         y += hh
     return out
+
+
+EMOJI_FONT = _pick_font(['/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf', 'C:/Windows/Fonts/seguiemj.ttf'], '')
+
+def _is_emoji(ch):
+    o = ord(ch)
+    return o >= 0x1F000 or 0x2600 <= o <= 0x27BF or o in (0x2764, 0x2B50, 0x2705)
+
+def _draw_rich(img, xy, text, f, fill, hl=None, hl_fill=(255, 70, 86)):
+    """Draw text with color-emoji support; letters in `hl` (lower-case set) drawn red with a red underline."""
+    d = ImageDraw.Draw(img); x, y = xy
+    asc = f.getbbox('Hg')[3]
+    ef = ImageFont.truetype(EMOJI_FONT, 109) if EMOJI_FONT and pathlib.Path(EMOJI_FONT).exists() else None
+    for ch in text:
+        if ch in ('️', '‍'):
+            continue
+        if _is_emoji(ch):
+            if ef is None:
+                continue
+            em = Image.new('RGBA', (140, 140), (0, 0, 0, 0))
+            ImageDraw.Draw(em).text((0, 0), ch, font=ef, embedded_color=True)
+            bb = em.getbbox()
+            if bb:
+                em = em.crop(bb); sz = int(asc * 1.05)
+                em = em.resize((max(1, int(em.width * sz / em.height)), sz), Image.LANCZOS)
+                img.alpha_composite(em, (int(x), int(y + 2)))
+                x += em.width + 6
+            continue
+        if 0x0400 <= ord(ch) <= 0x04FF:   # Cyrillic lookalike: draw with a font that has it, mark it blue
+            cyr = _pick_font(['/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 'C:/Windows/Fonts/arialbd.ttf'], FONT_TEXT)
+            cf = ImageFont.truetype(cyr, int(f.size * 0.92))
+            w = cf.getlength(ch); blue = (50, 90, 220)
+            d.rounded_rectangle((x - 3, y - 2, x + w + 3, y + asc + 10), 8, fill=(220, 230, 255))
+            d.text((x, y + 4), ch, font=cf, fill=blue)
+            d.rectangle((x - 2, y + asc + 6, x + w + 2, y + asc + 11), fill=blue)
+            x += w; continue
+        w = f.getlength(ch)
+        if hl and ch.lower() in hl:
+            d.rounded_rectangle((x - 3, y - 2, x + w + 3, y + asc + 10), 8, fill=(255, 220, 224))
+            d.text((x, y), ch, font=f, fill=hl_fill)
+            d.rectangle((x - 2, y + asc + 6, x + w + 2, y + asc + 11), fill=hl_fill)
+        else:
+            d.text((x, y), ch, font=f, fill=fill)
+        x += w
+    return x
+
+def chat_card(q, a, who, hl=None):
+    """Chat screenshot-style card: the question (user bubble) and the AI's real reply (AI bubble)."""
+    fq = font(FONT_TEXT, 44, 600); fa = font(FONT_TEXT, 66, 700)
+    W0 = 960; pad = 34
+    col = CAST[who]['color']
+    def wrap(t, f, maxw):
+        words, lines, cur = t.split(' '), [], ''
+        for wd in words:
+            tr = (cur + ' ' + wd).strip()
+            if f.getlength(tr) + 60 * sum(_is_emoji(c) for c in tr) * 0.6 > maxw and cur:
+                lines.append(cur); cur = wd
+            else:
+                cur = tr
+        lines.append(cur); return lines
+    ql = wrap(q, fq, W0 - 260); al = wrap(a, fa, W0 - 120)
+    qh = len(ql) * 58 + 2 * 22; ah = len(al) * 84 + 2 * 30
+    H0 = qh + ah + 3 * pad + 76
+    img = Image.new('RGBA', (W0 + 40, H0 + 40), (0, 0, 0, 0))
+    sh = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((20, 34, 20 + W0, 34 + H0), 40, fill=(20, 18, 30, 90))
+    img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(12)))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((12, 12, 28 + W0, 28 + H0), 44, fill=(255, 255, 255))
+    d.rounded_rectangle((20, 20, 20 + W0, 20 + H0), 38, fill=(18, 19, 26))
+    # user bubble (right)
+    qw = max(fq.getlength(l) for l in ql) + 2 * 30
+    x1 = 20 + W0 - pad; x0 = x1 - qw; y0 = 20 + pad
+    d.rounded_rectangle((x0, y0, x1, y0 + qh), 30, fill=(52, 54, 66))
+    for i, l in enumerate(ql):
+        d.text((x0 + 30, y0 + 22 + i * 58), l, font=fq, fill=(236, 238, 245))
+    # AI bubble (left)
+    y1 = y0 + qh + pad + 56
+    d.rounded_rectangle((20 + pad, y1, 20 + W0 - pad, y1 + ah), 32, fill=(255, 255, 255))
+    d.rounded_rectangle((20 + pad, y1, 20 + pad + 14, y1 + ah), 7, fill=col)
+    tag = sticker_img(CAST[who]['name'], col, size=30, pad=(16, 6), border=5)
+    img.alpha_composite(tag, (20 + pad - 6, y1 - 40))
+    for i, l in enumerate(al):
+        _draw_rich(img, (20 + pad + 46, y1 + 30 + i * 84), l, fa, INK, hl=hl)
+    return img
+
+def receipt_card(title, items, total_text, who='santa', bad=False):
+    """Shopping receipt card: itemised list with rupee prices and total badge."""
+    ft = font(FONT_DISPLAY, 40, 800)
+    fi = font(FONT_TEXT, 38, 700)
+    fw = font(FONT_DISPLAY, 44, 800)
+    W0 = 900
+    pad = 34
+    rh = 62
+    H0 = 100 + len(items) * rh + 110
+    img = Image.new('RGBA', (W0 + 40, H0 + 40), (0, 0, 0, 0))
+    sh = Image.new('RGBA', img.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((20, 34, 20 + W0, 34 + H0), 34, fill=(14, 16, 26, 95))
+    img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(11)))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((12, 12, 28 + W0, 28 + H0), 40, fill=(255, 255, 255))
+    d.rounded_rectangle((20, 20, 20 + W0, 20 + H0), 34, fill=(248, 245, 236))
+    col = CAST[who]['color']
+    d.rounded_rectangle((20, 20, 20 + W0, 108), 28, fill=col)
+    d.text((20 + pad, 40), title, font=ft, fill=(255, 255, 255))
+    y = 132
+    for name, price in items:
+        d.text((20 + pad, y), name, font=fi, fill=INK)
+        d.text((20 + W0 - pad, y), price, font=fi, fill=col, anchor='ra')
+        d.line([(20 + pad, y + 50), (20 + W0 - pad, y + 50)], fill=(220, 215, 204), width=2)
+        y += rh
+    tot_col = (220, 50, 64) if bad else (32, 158, 78)
+    d.rounded_rectangle((20 + pad, y + 12, 20 + W0 - pad, y + 86), 20, fill=tot_col)
+    d.text((20 + W0 / 2, y + 49), total_text, font=fw, fill=(255, 255, 255), anchor='mm')
+    return img
+
 
 def stats_img(stats, who, p):
     f = font(FONT_TEXT, 34, 700); col = CAST[who]['color']
@@ -449,18 +682,23 @@ def main():
         if 0 <= s < len(sfx): sfx[s:e] += g * sig[: e - s]
 
     A = Assets()
-    bgs = {k: make_background(k) for k in CAST}
+    bgs = {k: make_background(k, spec.get('theme'), spec.get('banned')) for k in CAST}
     strips = {k: name_strip(k) for k in CAST}
 
+    shakes = []
     # --- precompute props timing
     for i, ln in enumerate(lines):
         if i > 0 and not ln.get('cont'): add_sfx(whoosh, ln['start'] - 0.16, 0.35)
         for p in ln.get('props', []):
+            if 'until_word' in p:
+                p['_tu'] = float(ln['_wt'][p['until_word']]) + p.get('until_delay', 0.0)
             if 'at_word' in p:
-                p['_t'] = float(ln['_wt'][p['at_word']])
+                p['_t'] = float(ln['_wt'][p['at_word']]) + p.get('delay', 0.0)
             else:
                 p['_t'] = ln['start'] + p.get('at', 0.0) * ln['dur']
-            if p.get('sfx', 'pop') == 'pop':
+            if p['type'] == 'coal_drop':
+                add_sfx(synth_thud(), p['_t'] + 0.3, 0.55); shakes.append(p['_t'] + 0.3)
+            elif p.get('sfx', 'pop') == 'pop':
                 add_sfx(pop, p['_t'], 0.28)
 
     def scene_at(tt):
@@ -469,11 +707,11 @@ def main():
             if tt >= ln['start'] - gap / 2: k = i
         return k
 
-    ff = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
+    ff = subprocess.Popen([FFMPEG, '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-c:v', 'libx264', '-preset', 'slow', '-crf', '16', '-pix_fmt', 'yuv420p', '-tune', 'animation',
                            str(out_dir / 'video.mp4')], stdin=subprocess.PIPE)
 
-    header = A.get('header', lambda: to_rgba(sticker_img(spec['header'], INK, size=STICKER_S - 8, pad=(26, 12), border=6)))
+    header = A.get('header', lambda: to_rgba(sticker_img(spec['header'], (250, 196, 40), fg=INK, size=STICKER_S - 8, pad=(26, 12), border=6) if spec.get('theme') == 'game' else sticker_img(spec['header'], INK, size=STICKER_S - 8, pad=(26, 12), border=6)))
     TRANS = 0.18
 
     def render_scene(i, tt, frame):
@@ -483,14 +721,20 @@ def main():
         # scrolling outlined names (two rows, opposite directions)
         st = strips[ln.get('bg', ln.get('show', who))]
         off = (tt * 90) % (st.shape[1] / 6)
-        blit(frame, st, -off, 300, anchor=(0, 0))
-        blit(frame, st, -(st.shape[1] / 6) + off - 200, 1080, anchor=(0, 0))
+        if not (i == 0 and lt < spec.get('hook_clean', 0)) and not spec.get('minimal'):
+            blit(frame, st, -off, 300, anchor=(0, 0))
+            blit(frame, st, -(st.shape[1] / 6) + off - 200, 1080, anchor=(0, 0))
+        if spec.get('theme') == 'xmas':
+            draw_xmas_fx(frame, tt)
         fi = int(max(lt, 0) * FPS)
         env = float(ln['_env'][min(max(fi, 0), len(ln['_env']) - 1)]) if 0 <= lt <= ln['dur'] else 0.0
 
+        clean = i == 0 and lt < spec.get('hook_clean', 0)
         show = ln.get('show', who)
         mouth = ln['_mouth'][min(max(fi, 0), len(ln['_mouth']) - 1)] if 0 <= lt <= ln['dur'] else 'rest'
-        if ln['shot'] in ('solo', 'intro'):
+        if clean and not spec.get('hook_show_char'):
+            pass
+        elif ln['shot'] in ('solo', 'intro'):
             hgt = ln.get('h', 1700 if ln['shot'] == 'solo' else 2500)
             spr = A.char_sprite(show, hgt, mouth if show == who else 'rest', blinking(show, tt))
             if show != who: env = 0.0
@@ -518,7 +762,7 @@ def main():
                 blit(frame, spr, W * fx, (1800 if wk != 'gemini' else 1740) - 20 * talk, scale=0.9 + 0.1 * pop_in, sy=1 + b + 0.015 * talk, alpha=min(1, pop_in + 0.0), anchor=(0.5, 0.97))
 
         # decor sparkles near speaker (gentle float)
-        for j, (dx, dy, sz) in enumerate([(0.12, 0.30, 70), (0.86, 0.36, 54), (0.80, 0.62, 40), (0.16, 0.66, 46)]):
+        for j, (dx, dy, sz) in enumerate([] if clean else [(0.12, 0.30, 70), (0.86, 0.36, 54), (0.80, 0.62, 40), (0.16, 0.66, 46)]):
             sp = A.get(('spark', who, sz), lambda: to_rgba(sparkle_img(sz, col if j % 2 == 0 else (255, 255, 255))))
             blit(frame, sp, W * dx, H * dy + 12 * math.sin(tt * 2.2 + j), rot=tt * 40 * (1 if j % 2 else -1), alpha=0.9)
 
@@ -527,6 +771,13 @@ def main():
             pt = tt - p['_t']
             if pt < 0:
                 continue
+            if 'until' in p and lt > p['until']:
+                continue
+            if '_tu' in p and tt > p['_tu']:
+                continue
+            if '_after' in p:
+                if lt < p['_after']: continue
+                pt = lt - p['_after']
             k = ease_out_back(pt / 0.32)
             if p['type'] == 'sticker':
                 img = A.get(('st', p['text'], tuple(p.get('fill', ())), tuple(p.get('fg', ())), p.get('size', 'L'), p.get('icon'), who), lambda: to_rgba(sticker_img(
@@ -547,13 +798,39 @@ def main():
                     if kk <= 0: continue
                     img = A.get(('chk', txt, who), lambda: to_rgba(sticker_img(txt, (255, 255, 255), fg=INK, size=STICKER_S, icon='check', radius=22)))
                     blit(frame, img, W * p['x'], H * p['y'] + n * 120, scale=kk, rot=(-2, 2, -1)[n % 3], anchor=(0.5, 0.5))
+            elif p['type'] == 'coal_drop':
+                # falls straight into the AI's number cell on the coal board, then fades as the number updates
+                col_x = W / 2 + (p['slot'] - 1) * 273
+                land = H * p.get('y', 0.62) + p.get('land_dy', 57)
+                fall = min(pt / 0.3, 1.0)
+                if fall < 1:
+                    yy_, al = -120 + (land + 120) * (fall ** 2), 1.0
+                else:
+                    yy_, al = land, max(0.0, 1 - (pt - 0.3) / 0.3)
+                if al > 0:
+                    cimg = A.get(('coal',), lambda: to_rgba(coal_img(110)))
+                    blit(frame, cimg, col_x, yy_, rot=pt * 300 if fall < 1 else 0, alpha=al)
+                if fall >= 1 and pt < 0.9:
+                    k2 = (pt - 0.3) / 0.6
+                    plus = A.get(('plus1',), lambda: to_rgba(sticker_img('+1 COAL', (24, 26, 34), size=STICKER_S - 6, pad=(18, 8), border=5)))
+                    blit(frame, plus, col_x + 95, land - 60 - 40 * k2, alpha=max(0, 1 - k2))
             elif p['type'] == 'scoreboard':
                 vals = tuple(p.get('values', [0, 0, 0]))
-                img = A.get(('score', vals), lambda: to_rgba(scoreboard_img(vals)))
+                img = A.get(('score', vals, p.get('title')), lambda: to_rgba(scoreboard_img(vals, p.get('title'))))
                 blit(frame, img, W / 2, H * p['y'], scale=k)
             elif p['type'] == 'screenshot':
-                img = A.get(('shot', p['path'], tuple(p['crop']), p.get('w', 960)), lambda: to_rgba(screenshot_card(p)))
+                img = A.get(('shot', p['path'], tuple(p.get('crop', ())), p.get('w', 960), p.get('label')), lambda: to_rgba(screenshot_card(p)))
                 blit(frame, img, W * p['x'], H * p['y'], scale=k, rot=p.get('rot', 0))
+            elif p['type'] == 'chat':
+                hl_val = p.get('hl')
+                hl_key = tuple(hl_val) if isinstance(hl_val, list) else hl_val
+                img = A.get(('chat', p['q'], p['a'], p.get('who', who), hl_key), lambda: to_rgba(chat_card(p['q'], p['a'], p.get('who', who), set(hl_val) if hl_val else None)))
+                blit(frame, img, W * p.get('x', 0.5), H * p.get('y', 0.25), scale=k * p.get('scale', 1.0), rot=p.get('rot', 0))
+            elif p['type'] == 'receipt':
+                items_key = tuple(tuple(x) for x in p['items'])
+                img = A.get(('rcpt', p['title'], items_key, p['total'], p.get('who', who), p.get('bad', False)),
+                            lambda: to_rgba(receipt_card(p['title'], p['items'], p['total'], p.get('who', who), p.get('bad', False))))
+                blit(frame, img, W * p.get('x', 0.5), H * p.get('y', 0.26), scale=k * p.get('scale', 0.92), rot=p.get('rot', 0))
             elif p['type'] == 'terminal':
                 img = A.get(('term', tuple(p['lines'])), lambda: to_rgba(terminal_card(p['lines'], p.get('red', ''))))
                 blit(frame, img, W * p['x'], H * p['y'], scale=k * p.get('scale', 1.0), rot=p.get('rot', 0))
@@ -571,14 +848,20 @@ def main():
                 if pt > 0.3: blit(frame, st, W * p['x'], H * p['y'] + 250, scale=ease_out_back((pt - 0.3) / 0.3), rot=2)
 
         # name tag
-        if ln['shot'] != 'intro' and show != 'narrator':
+        if not clean and ln['shot'] != 'intro' and show != 'narrator' and not any(pp['type'] in ('chat', 'receipt') for pp in ln.get('props', [])):
             tag = A.get(('tag', show), lambda: to_rgba(sticker_img(CAST[show]['name'], CAST[show]['color'], size=STICKER_S + 8, pad=(28, 12), border=7)))
             kt = ease_out_back(lt / 0.3)
             tx = 96 if ln.get('x', 0.5) >= 0.5 else W - 96
             blit(frame, tag, tx, 300, scale=kt, rot=-4, anchor=(0 if tx < W / 2 else 1, 0.5))
 
         # caption
-        if ln.get('caption'):
+        if ln.get('caption') and not clean and spec.get('caption_mode') == 'chunk':
+            wt = ln['_wt']; act = int(np.searchsorted(wt, tt, 'right') - 1)
+            if tt < ln['start'] + ln['dur'] + gap:
+                act = min(max(act, 0), len(ln['_words']) - 1); n0 = (act // 3) * 3
+                cimg = A.get(('chunk', id(ln), n0, act), lambda: to_rgba(chunk_img(ln['_words'][n0:n0 + 3], act - n0, who)))
+                blit(frame, cimg, W / 2, ln.get('cap_y', 1560), scale=1.0 + 0.04 * max(0, 1 - (tt - wt[act]) / 0.12))
+        elif ln.get('caption') and not clean:
             wt = ln['_wt']; act = int(np.searchsorted(wt, tt, 'right') - 1)
             act = min(max(act, 0), len(ln['_words']) - 1) if tt < ln['start'] + ln['dur'] + gap else -1
             cimg = A.get(('cap', id(ln), act), lambda: to_rgba(caption_img(ln['_words'], act, who)))
@@ -586,9 +869,13 @@ def main():
             spk = A.get(('spk', who), lambda: to_rgba(sticker_img(CAST[who]['name'], CAST[who]['color'], size=30, pad=(18, 6), border=5)))
             blit(frame, spk, ln.get('cap_x', 468) - 300, ln.get('cap_y', 1420) - cimg.shape[0] / 2 + 34, rot=-3)
 
-    def scoreboard_img(vals=(0, 0, 0)):
+    def scoreboard_img(vals=(0, 0, 0), title=None):
         f = font(FONT_DISPLAY, 64, 800); f2 = font(FONT_TEXT, 30, 700)
         img = Image.new('RGBA', (900, 250), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+        if title:
+            out = scoreboard_img(vals); tim = sticker_img(title, CAST['santa']['color'], size=34, pad=(20, 8), border=6)
+            big = Image.new('RGBA', (900, 250 + 22), (0, 0, 0, 0)); big.alpha_composite(out, (0, 22))
+            big.alpha_composite(tim, ((900 - tim.width) // 2, 0)); return big
         sh = Image.new('RGBA', img.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).rounded_rectangle((40, 52, 860, 222), 40, fill=(20, 18, 30, 70))
         img.alpha_composite(sh.filter(ImageFilter.GaussianBlur(9)))
         d.rounded_rectangle((31, 31, 869, 211), 48, fill=(255, 255, 255))
@@ -618,8 +905,13 @@ def main():
             yy = np.arange(H)[:, None]; xx = np.arange(W)[None, :]
             mask = (xx > edge + (yy - H / 2) * 0.25).astype(np.float32)[..., None]
             frame[:] = frame * mask + prev * (1 - mask)
+        for t0 in shakes:
+            if 0 <= tt - t0 < 0.28:
+                a = 1 - (tt - t0) / 0.28
+                frame[:] = np.roll(frame, (int(14 * a * math.sin(tt * 90)), int(10 * a * math.cos(tt * 77))), axis=(0, 1))
         # header + progress bar (always on top)
-        blit(frame, header, W / 2, 150)
+        if not (i == 0 and tt - lines[0]['start'] < spec.get('hook_clean', 0)) and not spec.get('minimal'):
+            blit(frame, header, W / 2, 150)
         col = np.array(CAST[lines[i]['who']]['color'], np.float32) / 255
         frame[0:12, :int(W * tt / total)] = col
         img8 = (np.clip(frame, 0, 1) * 255 + 0.5).astype(np.uint8)
@@ -637,7 +929,7 @@ def main():
     fade = int(SR * 0.5); mix[-fade:] *= np.linspace(1, 0, fade)
     wav = out_dir / 'mix.f32'; mix.astype(np.float32).tofile(wav)
     final = out_dir / f"{spec['id']}.mp4"
-    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(out_dir / 'video.mp4'), '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', str(wav),
+    subprocess.run([FFMPEG, '-y', '-v', 'error', '-i', str(out_dir / 'video.mp4'), '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', str(wav),
                     '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', str(SR), '-shortest', str(final)], check=True)
     print('wrote', final, f'{total:.2f}s', nF, 'frames')
 

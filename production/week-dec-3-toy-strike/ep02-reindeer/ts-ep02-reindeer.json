@@ -1,0 +1,315 @@
+{
+ "id": "TS-EP2-REINDEER",
+ "header": "REINDEER WALKOUT",
+ "speed": 1.28,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1180,
+   "foot": 2010,
+   "x": 0.5,
+   "audio": "production/week-dec-3-toy-strike/ep02-reindeer/audio/p1.mp3",
+   "caption": "The reindeer just went on strike because Rudolph gets all the fame! Watch ChatGPT make it ten times worse.",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "REINDEER STRIKE",
+     "items": [
+      [
+       "Rudolph",
+       "ALL THE FAME"
+      ],
+      [
+       "Other 8 Reindeer",
+       "WALKED OUT"
+      ],
+      [
+       "Doom Clock",
+       "11:56 PM"
+      ]
+     ],
+     "total": "STAGE 2 EMERGENCY!",
+     "who": "santa",
+     "bad": true,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-3-toy-strike/ep02-reindeer/audio/c1.mp3",
+   "caption": "Dasher and Dancer get co-billing on every Christmas song tonight!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Fix the jealous reindeer strike.",
+     "a": "Dasher and Dancer get co-billing on every Christmas song!",
+     "who": "claude",
+     "x": 0.5,
+     "y": 0.2,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "SMART",
+     "fill": [
+      32,
+      158,
+      78
+     ],
+     "x": 0.72,
+     "y": 0.37,
+     "rot": 4,
+     "size": "M",
+     "at": 0.1
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-3-toy-strike/ep02-reindeer/audio/m1.mp3",
+   "caption": "Easy! Give them extra carrots and heated stables!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Fix the jealous reindeer strike.",
+     "a": "Extra carrots and heated stables. Easy!",
+     "who": "gemini",
+     "x": 0.5,
+     "y": 0.2,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "PLAYING SAFE",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.72,
+     "y": 0.37,
+     "rot": -3,
+     "size": "M",
+     "at": 0.1
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-3-toy-strike/ep02-reindeer/audio/g1.mp3",
+   "caption": "To eliminate jealousy, we will replace all eight reindeer with an autonomous drone sleigh!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Fix the jealous reindeer strike.",
+     "a": "Replace all 8 reindeer with an autonomous DRONE SLEIGH!",
+     "who": "gpt",
+     "x": 0.5,
+     "y": 0.2,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "FIRED RUDOLPH!",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.37,
+     "rot": -4,
+     "size": "L",
+     "at_word": 6
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-3-toy-strike/ep02-reindeer/audio/m2.mp3",
+   "caption": "Aha! ChatGPT just tried to automate Christmas! Vote him out!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "REPLACED BY AI!",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": 3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-3-toy-strike/ep02-reindeer/audio/g2.mp3",
+   "caption": "Wait, it was a fourteen percent efficiency upgrade!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "+14% EFFICIENCY?!",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "wide",
+   "cast": [
+    [
+     "santa",
+     0.16
+    ],
+    [
+     "gpt",
+     0.39
+    ],
+    [
+     "gemini",
+     0.61
+    ],
+    [
+     "claude",
+     0.84
+    ]
+   ],
+   "h": 880,
+   "foot": 1960,
+   "audio": "production/week-dec-3-toy-strike/ep02-reindeer/audio/p2.mp3",
+   "caption": "Two votes! ChatGPT gets Coal! Next, the elves threatened my beard!",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      2,
+      0
+     ],
+     "title": "COAL BOARD",
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.9,
+     "at": -0.5,
+     "sfx": "none",
+     "until_word": 2
+    },
+    {
+     "type": "scoreboard",
+     "values": [
+      2,
+      2,
+      0
+     ],
+     "title": "COAL BOARD",
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.9,
+     "at_word": 2,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 0,
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.9,
+     "at_word": 2
+    },
+    {
+     "type": "sticker",
+     "text": "NEXT: BEARD HOSTAGE!",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.39,
+     "rot": -2,
+     "size": "L",
+     "at_word": 5
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

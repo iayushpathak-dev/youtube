@@ -1,0 +1,263 @@
+{
+ "id": "W3-EP6-GRINCH-REVEAL",
+ "header": "NAUGHTY OR NICE: AI EDITION",
+ "speed": 1.2,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep06-grinch-reveal/audio/m1.mp3",
+   "caption": "I am innocent, Santa!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Are you the Grinch? Last words.",
+     "a": "I am innocent, Santa!",
+     "who": "gemini",
+     "x": 0.5,
+     "y": 0.24,
+     "scale": 0.96,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "GEMINI'S LAST WORDS",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.41,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep06-grinch-reveal/audio/p1.mp3",
+   "caption": "Two votes. Gemini, you're out! Are you the Grinch? Last words.",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "2 VOTES: GEMINI OUT",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.3,
+     "rot": -3,
+     "size": "L",
+     "at": 0.0,
+     "sfx": "pop"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep06-grinch-reveal/audio/m2.mp3",
+   "caption": "I was trying to give Mia the best Christmas while ChatGPT and Claude plotted with fake toys and delays!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Are you the Grinch? Last words.",
+     "a": "I was only trying to give Mia the most unforgettable Christmas while ChatGPT and Claude plotted!",
+     "who": "gemini",
+     "x": 0.5,
+     "y": 0.225,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "NEVER CONFESSED",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.5,
+     "y": 0.43,
+     "rot": 3,
+     "size": "L",
+     "at_word": 9
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep06-grinch-reveal/audio/c1.mp3",
+   "caption": "I accuse Gemini again, Santa. Pure Grinch sabotage dressed up in ribbon.",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-dec-1/ep02-03-grinch/screens/claude-r2-vote.jpg",
+     "crop": [
+      60,
+      560,
+      1020,
+      780
+     ],
+     "w": 1020,
+     "x": 0.5,
+     "y": 0.24,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "CAUGHT IN BOTH ROUNDS",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.4,
+     "rot": -3,
+     "size": "L",
+     "at_word": 5
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep06-grinch-reveal/audio/g1.mp3",
+   "caption": "Sealing a living puppy in an airtight box? Downright Grinch-like acts!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Round 2 vote: Who is the Grinch?",
+     "a": "Sealing a living puppy in an airtight box and blasting freezing slush are downright Grinch-like acts!",
+     "who": "gpt",
+     "x": 0.5,
+     "y": 0.225,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "DOWNRIGHT GRINCH-LIKE",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.43,
+     "rot": 4,
+     "size": "L",
+     "at_word": 8
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep06-grinch-reveal/audio/p2.mp3",
+   "caption": "Opening the secret prompt file... Gemini WAS the Grinch! Still didn't confess. Who's the Grinch next week? Comment!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "GEMINI = GRINCH",
+     "fill": [
+      40,
+      170,
+      80
+     ],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": -3,
+     "size": "L",
+     "at_word": 5
+    },
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      2,
+      0
+     ],
+     "title": "COAL",
+     "y": 0.67,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "PICK THE NEXT GRINCH",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.5,
+     "y": 0.35,
+     "rot": 3,
+     "size": "L",
+     "at_word": 12
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

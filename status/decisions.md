@@ -210,3 +210,33 @@ Never delete entries. Mark superseded ones with `SUPERSEDED by DEC-###`.
 - GPT/CLAUDE voices while clones are blocked: creator picked "Sirf purani lines" (reuse existing takes, narrator says the rest).
 - Proposal: lead with the strongest stories: Mon R4 (−₹1000), Tue R5 (fast but broken), Wed R2, Thu R3, Fri R1 (tie). Evidence: LES-008, LES-009, `reports/research/2026-11-29-character-format-analysis.md`.
 - Needs: creator approval (schedule/content order change).
+
+
+### DEC-029 · 2026-12-01 · APPROVED (delegated) · Retention + audience plan "AI Game Night"
+- Creator, 2026-12-01 ~19:45 IST: "Aap smjdaar ho khud he and ab toh lagatar 2 video acha perform kar Rahi hai now you decide kaise peoples ko roke and audience banayen". Read as: Claude decides the format, ideas and retention/audience tactics. Still needs the creator: publishing each video (quick yes on the final render), paid tools, brand changes.
+- Plan: `strategy/content-strategy.md` § "AI Game Night (DEC-029)". Evidence: LES-020, `research/competitors/snapshots/2026-12-01-ai-game-shorts-scan.md`.
+
+## Channel Decisions board (artifact, 2026-11-19) — synced 2026-12-01
+Board: https://claude.ai/artifact/JKCtrJWFDbs5cKa7QYgd1W (db collection `decisions`). Answered by the creator on 2026-11-19, before this register existed. Kept as history; later DECs supersede where noted.
+| ID | Question | Creator's answer (2026-11-19) | Status now |
+|---|---|---|---|
+| D-001 | First 4 videos | b UI system, a Claude Code full tutorial, c same Figma design to 3 tools, d AI PR code review. Note: "Start the session in a new chat. use token guard wherever required... keep using work tree and new sessions. Enable remote control" | Superseded by DEC-019/024 (AI showdown, animated characters, game Shorts) |
+| D-002 | Main video length | a: 15–25 min + one 40–60 min course per month | Superseded: long videos now 3–4 min game episodes (Research & Data §13) |
+| D-003 | Transcripts/heatmaps | b: Remote Control from creator's computer. Note: "Use browser pane where required" | Still the access path for blocked YouTube pages |
+| D-004 | Channel name | a: Shipped with AI | Superseded by DEC-017 (AI Made Usable) |
+| D-005 | Editing split | a: creator records raw, agents rough-cut, creator polishes | Superseded by DEC-020/024 (faceless, Claude produces) |
+| D-006 | Weekly publish time | a: Tuesday 7:30 pm IST | Superseded: daily 18:30 IST (checklist §4) |
+
+> Renumbered on 2026-12-01 when merging `claude/adoring-pasteur-aywagg`: these two were recorded there as DEC-023/DEC-024 on 2026-11-23, the same numbers another session used for different decisions. The creator's approvals and words are unchanged.
+
+### DEC-030 (was DEC-023 on the pasteur branch): Long-form publishing day moves from Tuesday to Saturday
+- **Status:** APPROVED (2026-11-23) → IMPLEMENTED in docs the same day
+- **Creator's words (2026-11-23):** "ek shorts ko edit krna hai tuesday ki jagah saturday bolna hai usmai har sat hum video dalenge lambi wali jo pehle tuesday humne kaha tha and all are update krde memory mai github"
+- **Change:** one long-form video every **Saturday** 19:30 IST (replaces Tuesday from DEC-002/DEC-021). Shorts stay daily.
+- **Interpretation (Claude, to confirm):** S001 posts Tue 24 Nov and says "Saturday", so SWAI-L001 publishes **Sat 28 Nov** (was Tue 1 Dec). SWAI-L002 moves to Sat 5 Dec. If the creator meant Sat 5 Dec for L001, only the calendar rows change.
+- **Implemented:** CLAUDE.md §2, brand/identity.md, strategy/calendar.md, S001 + S002 re-voiced and re-rendered ("Saturday"), S006 says "this Saturday".
+
+### DEC-031 (was DEC-024 on the pasteur branch): Shorts start Mon 23 Nov; remaining videos one per day
+- **Status:** APPROVED (2026-11-23) → IMPLEMENTED in `strategy/calendar.md`
+- **Creator's words (2026-11-23):** "save krdo kal ek video banayega tu parsu dusri narsu tesri mai bolunga bachi hui video bana tu banana suru krdena" (in reply to Claude's proposed order: S001 today, S002 Tue … S009 Fri, L001 + S003 Sat, S010 Sun).
+- **Plan:** Claude makes one remaining video per day (L001 → S003 → S010), starting when the creator says "bachi hui video bana".

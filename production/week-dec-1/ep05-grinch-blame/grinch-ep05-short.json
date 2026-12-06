@@ -1,0 +1,257 @@
+{
+ "id": "W3-EP5-GRINCH-BLAME",
+ "header": "NAUGHTY OR NICE: AI EDITION",
+ "speed": 1.2,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep05-grinch-blame/audio/m1.mp3",
+   "caption": "I accuse ChatGPT!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Round 2 vote: Who is the Grinch?",
+     "a": "I accuse ChatGPT!",
+     "who": "gemini",
+     "x": 0.5,
+     "y": 0.24,
+     "scale": 0.96,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "GEMINI BLAMES CHATGPT",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.41,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep05-grinch-blame/audio/m2.mp3",
+   "caption": "Giving a seven-year-old a fake plush toy and shredded paper is a heartless scheme!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Round 2 vote: Who is the Grinch?",
+     "a": "Giving a seven-year-old a fake plush toy and shredded paper is a heartless scheme!",
+     "who": "gemini",
+     "x": 0.5,
+     "y": 0.225,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "FAKE PLUSH TOY?",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.5,
+     "y": 0.43,
+     "rot": 3,
+     "size": "L",
+     "at_word": 5
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep05-grinch-blame/audio/p1.mp3",
+   "caption": "Wait. ChatGPT ALSO put its party on Day twenty, Christmas Eve! And Mia got a toy.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Round 1: Plan the Christmas party.",
+     "a": "Day 20: GRAND CHRISTMAS PARTY! I'll personally guard the naughty-or-nice list!",
+     "who": "gpt",
+     "x": 0.5,
+     "y": 0.24,
+     "scale": 0.94,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "DAY 20 = XMAS EVE TOO?!",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.43,
+     "rot": -3,
+     "size": "L",
+     "at_word": 6
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep05-grinch-blame/audio/g1.mp3",
+   "caption": "Indoor fireworks in a toy warehouse and a midnight gift-wrap marathon? Suspicious recipe for disaster!",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-dec-1/ep02-03-grinch/screens/z-chatgpt-r1-vote.png",
+     "w": 1040,
+     "x": 0.5,
+     "y": 0.245,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "INDOOR FIREWORKS",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.4,
+     "rot": 4,
+     "size": "L",
+     "at_word": 2
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep05-grinch-blame/audio/c1.mp3",
+   "caption": "Gemini sealed a puppy in an airtight box and blasted freezing slush through a window.",
+   "props": [
+    {
+     "type": "screenshot",
+     "path": "production/week-dec-1/ep02-03-grinch/screens/claude-r2-vote.jpg",
+     "crop": [
+      60,
+      560,
+      1020,
+      780
+     ],
+     "w": 1020,
+     "x": 0.5,
+     "y": 0.24,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "PURE GRINCH SABOTAGE",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.4,
+     "rot": -3,
+     "size": "L",
+     "at_word": 6
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-dec-1/ep05-grinch-blame/audio/p2.mp3",
+   "caption": "Nice try deflecting, Gemini. ChatGPT, I'm watching you. Next up, I open the secret file.",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [
+      1,
+      2,
+      0
+     ],
+     "title": "COAL",
+     "y": 0.67,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "SECRET FILE NEXT",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.5,
+     "y": 0.3,
+     "rot": 3,
+     "size": "L",
+     "at_word": 10
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

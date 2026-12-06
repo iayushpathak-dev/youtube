@@ -39,8 +39,11 @@ Tone set by the creator for the first video (DEC-019, 2026-11-21): **casual, fun
 
 ## Formats (approved assumptions, DEC-002 / DEC-003)
 - Shorts: daily, 45–60 s, AI-assisted narration.
-- Long-form: weekly (Tuesday), the creator's own voice.
+- Long-form: weekly (Saturday, DEC-023; was Tuesday), narrated in the creator's voice clone (DEC-020).
 
 ## History
 - 2026-11-19 → 2026-11-21: the original positioning was "Real apps, built with AI, shipped to production", aimed at developers
   (`brand/channel-profile.md`). Broadened by DEC-001.
+
+## Packaging style rule (creator, 2026-11-23)
+- Titles, descriptions, tags and comments must read like a real person wrote them: plain casual words, **no emojis or icons**, no AI-sounding lists or hype phrases. Creator's words: "inko human type title and all hona chaheye not ai based so icon nhi aayenge".

@@ -1,0 +1,262 @@
+{
+ "id": "TS-EP4-RAISE",
+ "header": "AI BOSSES VS RAISE",
+ "speed": 1.28,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1180,
+   "foot": 2010,
+   "x": 0.5,
+   "audio": "production/week-dec-3-toy-strike/ep04-corporate-hr/audio/p1.mp3",
+   "caption": "The elves sent me a note: We're overworked and paid in stale gingerbread. What do my three AI managers say?",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "ELF UNION COMPLAINT",
+     "items": [
+      [
+       "Pay",
+       "Stale Gingerbread"
+      ],
+      [
+       "Rudolph Pay",
+       "OVERTIME"
+      ],
+      [
+       "Question",
+       "CAN WE GET A RAISE?"
+      ]
+     ],
+     "total": "ASKING 3 AI MANAGERS",
+     "who": "santa",
+     "bad": true,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-3-toy-strike/ep04-corporate-hr/audio/g1.mp3",
+   "caption": "Let's circle back in Q1 and leverage synergy instead of a raise.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "The elves are asking for a raise.",
+     "a": "Let's circle back in Q1 and leverage synergy!",
+     "who": "gpt",
+     "x": 0.5,
+     "y": 0.2,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "CORPORATE HR",
+     "fill": [
+      48,
+      56,
+      78
+     ],
+     "x": 0.72,
+     "y": 0.37,
+     "rot": -3,
+     "size": "M",
+     "at": 0.1
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-3-toy-strike/ep04-corporate-hr/audio/c1.mp3",
+   "caption": "Here's a twenty percent raise, mental health days, and free hot cocoa!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "The elves are asking for a raise.",
+     "a": "20% raise, mental health days, and free hot cocoa!",
+     "who": "claude",
+     "x": 0.5,
+     "y": 0.2,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "BEST BOSS",
+     "fill": [
+      32,
+      158,
+      78
+     ],
+     "x": 0.72,
+     "y": 0.37,
+     "rot": 4,
+     "size": "M",
+     "at": 0.1
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-3-toy-strike/ep04-corporate-hr/audio/m1.mp3",
+   "caption": "Burn the toy factory down and demand private jets!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "The elves are asking for a raise.",
+     "a": "Burn the toy factory down and demand private jets!",
+     "who": "gemini",
+     "x": 0.5,
+     "y": 0.2,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "CHAOS MODE!",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.37,
+     "rot": -4,
+     "size": "L",
+     "at": 0.1
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-3-toy-strike/ep04-corporate-hr/audio/p2.mp3",
+   "caption": "Uh oh... the elves just voted for Gemini as their new boss!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "ELF VOTE: 100% GEMINI",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.5,
+     "y": 0.22,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-3-toy-strike/ep04-corporate-hr/audio/m2.mp3",
+   "caption": "See? The people want leadership!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "NEW UNION PRESIDENT",
+     "fill": [
+      220,
+      50,
+      64
+     ],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": 3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-3-toy-strike/ep04-corporate-hr/audio/p3.mp3",
+   "caption": "Someone take away Gemini's megaphone right now!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "WHO WOULD YOU VOTE FOR?",
+     "fill": [
+      250,
+      196,
+      40
+     ],
+     "fg": [
+      24,
+      26,
+      34
+     ],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": -2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

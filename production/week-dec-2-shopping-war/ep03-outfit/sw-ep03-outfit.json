@@ -1,0 +1,203 @@
+{
+ "id": "SW-EP3-OUTFIT",
+ "header": "SANTA'S $9.99 SHOPPING WAR",
+ "speed": 1.2,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep03-outfit/audio/m1.mp3",
+   "caption": "LED jacket, glowing shoes, and neon Christmas glasses!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "GEMINI'S FASHION DRIP",
+     "items": [["LED Jacket", "$???"], ["Glowing Shoes", "$???"], ["Neon Glasses", "$???"]],
+     "total": "CHARGER NOT INCLUDED",
+     "who": "gemini",
+     "bad": true,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "CHARGER INCLUDED?!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.39,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep03-outfit/audio/p1.mp3",
+   "caption": "Challenge three: build me the best Christmas outfit under $9.99!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "$9.99 FASHION BATTLE",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": -2,
+     "size": "L",
+     "at": 0.0
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep03-outfit/audio/g1.mp3",
+   "caption": "Classic Santa drip: red jacket, white tee, black jeans! Clean and wearable.",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "CHATGPT'S OUTFIT",
+     "items": [["Red Jacket", "$4.99"], ["White Tee", "$1.99"], ["Black Jeans", "$3.01"]],
+     "total": "TOTAL: $9.99",
+     "who": "gpt",
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep03-outfit/audio/c1.mp3",
+   "caption": "Simple, timeless, and actually fits $9.99 without looking like a traffic cone.",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "NOT A TRAFFIC CONE",
+     "fill": [40, 170, 80],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": -3,
+     "size": "L",
+     "at_word": 6
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep03-outfit/audio/g2.mp3",
+   "caption": "Bro, where on earth are LED shoes $9.99?!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "REALITY CHECK!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": 3,
+     "size": "L",
+     "at_word": 4
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1150,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep03-outfit/audio/m2.mp3",
+   "caption": "I'm an AI, bro! Just don't forget to charge my outfit!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "PLUG IN TO WEAR",
+     "fill": [92, 72, 220],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": -3,
+     "size": "L",
+     "at_word": 6
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1200,
+   "foot": 2020,
+   "x": 0.5,
+   "audio": "production/week-dec-2-shopping-war/ep03-outfit/audio/p2.mp3",
+   "caption": "Are you a robot or a walking Christmas tree?! Fashion point: Gemini! Vote below!",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [1, 1, 1],
+     "title": "WINS",
+     "y": 0.67,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "TEAM GPT, CLAUDE OR GEMINI?",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.30,
+     "rot": 2,
+     "size": "L",
+     "scale": 0.82,
+     "at_word": 9
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}
