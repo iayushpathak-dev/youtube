@@ -164,4 +164,7 @@ That session worked from an older state and did not see week 2. What it adds:
   - `TS-EP5-SECRET-FILE`: `25.17 s`, master `15.21 MB`, upload `2.83 MB` (`out/TS-EP5-SECRET-FILE/`)
   - `TS-LONG-TOY-STRIKE`: `266.10 s` (`4:26`, `1920x1080`, `115.68 MB`, includes 15 s animated End Screen at `4:11–4:26` teasing Kevin McCallister trial), `.srt`, `1280x720` thumbnail (`out/TS-LONG-TOY-STRIKE/`).
 
+## 2026-12-07 06:52 IST: Reddit & Instagram promo packs built for all 16 videos
+- Generated video-wise `reddit/` (`post.md`, `reddit-1-hook.png`..`reddit-5-verdict.png`, plus `1920x1080` single-image `reddit-all-in-one.png` comparison poster) and `instagram/` (`post.md` + 5 `1080x1350` 4:5 Carousel JPGs) inside both `production/` and every video folder across `out/done/`, `out/shopping/`, and `out/after-shopping/`.
+
 
