@@ -1,0 +1,575 @@
+{
+ "id": "SS-LONG-PART2",
+ "header": "SECRET SANTA PART 2: OFFICE & BOSS",
+ "speed": 1.15,
+ "gap": 0.14,
+ "lead": 0.15,
+ "tail": 0.85,
+ "lines": [
+  {
+   "chapter": "Cold Open: Office Party Lockdown",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lp1.mp3",
+   "caption": "Welcome back to Part Two of AI Secret Santa! Yesterday covered friends and crushes. Tonight? Your career is on the line!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "SECRET SANTA PART 2",
+     "items": [["Round 1", "Slack Colleague"], ["Round 2", "YOUR CEO / BOSS"], ["Round 3", "AI GIFT SWAP TWIST"]],
+     "total": "HR IS WATCHING!",
+     "who": "santa",
+     "bad": true,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.11], ["gpt", 0.23], ["gemini", 0.34], ["claude", 0.45]],
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lp2.mp3",
+   "caption": "Gemini enters Part Two already sitting on three Coal! Let's see if ChatGPT or Gemini survive the office holiday party!",
+   "cap_x": 0.72,
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [0, 3, 0],
+     "title": "SECRET SANTA COAL",
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "WORKPLACE EDITION!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.72,
+     "y": 0.64,
+     "rot": -2,
+     "size": "L",
+     "at_word": 8
+    }
+   ]
+  },
+  {
+   "chapter": "Round 1: Office Colleagues",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lp3.mp3",
+   "caption": "Round One: you drew a coworker from accounting you've only ever sent three Slack thumbs-up emojis to! Go!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "ROUND 1: OFFICE COWORKER",
+     "items": [["Department", "Accounting"], ["Slack History", "3 Emojis Total"], ["Budget", "$20 Office Limit"]],
+     "total": "DON'T BE CREEPY OR BORING",
+     "who": "santa",
+     "bad": false,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lg1.mp3",
+   "caption": "A company-branded stainless water bottle and a Q1 productivity planner to maximize synergy!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Office Secret Santa gift for a Slack coworker?",
+     "a": "Company water bottle + Q1 productivity planner!",
+     "who": "gpt",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "HR CORPORATE!",
+     "fill": [48, 56, 78],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lc1.mp3",
+   "caption": "Good snacks plus a ceramic mug that reads: This meeting could have been an email!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Office Secret Santa gift for a Slack coworker?",
+     "a": "Artisan snacks + 'This meeting could've been an email' mug!",
+     "who": "claude",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "COWORKER HERO!",
+     "fill": [32, 158, 78],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": 3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lm1.mp3",
+   "caption": "Buy the teammate who always logs on late a giant alarm clock, plus five packs of extra-strength deodorant!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Office Secret Santa gift for a Slack coworker?",
+     "a": "An 11 AM alarm clock + 5 packs of deodorant!",
+     "who": "gemini",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "HR VIOLATION!",
+     "fill": [220, 50, 64],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -4,
+     "size": "L",
+     "at_word": 9
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lc2.mp3",
+   "caption": "Deodorant?! Gemini, HR is escorting you out of the building before lunch!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "FIRED BEFORE LUNCH!",
+     "fill": [220, 50, 64],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": 2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.11], ["gpt", 0.23], ["gemini", 0.34], ["claude", 0.45]],
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lp4.mp3",
+   "caption": "Claude wins Office Hero! ChatGPT gets Coal for gifting company swag, and Gemini hits four!",
+   "cap_x": 0.72,
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [0, 3, 0],
+     "title": "SECRET SANTA COAL",
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none",
+     "until_word": 5
+    },
+    {
+     "type": "scoreboard",
+     "values": [1, 4, 0],
+     "title": "SECRET SANTA COAL",
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at_word": 5,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 0,
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "chapter": "Round 2: You Drew The Boss",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lp5.mp3",
+   "caption": "Round Two: highest stakes in the office—you pulled your CEO's name out of the Secret Santa hat!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "ROUND 2: YOUR BOSS / CEO",
+     "items": [["Recipient", "THE CEO"], ["Annual Review", "NEXT WEEK"], ["Mission", "KEEP YOUR JOB"]],
+     "total": "DON'T SUCK UP TOO HARD",
+     "who": "santa",
+     "bad": true,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lc3.mp3",
+   "caption": "Artisan single-origin espresso beans and a clean holiday card! Never gift upward over twenty dollars!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "You drew your CEO in Secret Santa. Pick a gift.",
+     "a": "Artisan espresso beans + clean, classy holiday card!",
+     "who": "claude",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "SMART & CLASSY!",
+     "fill": [32, 158, 78],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": 3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lg2.mp3",
+   "caption": "A golden World's Greatest Boss mug, a five-hundred-dollar watch, and my updated resume for VP of AI!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "You drew your CEO in Secret Santa. Pick a gift.",
+     "a": "World's Greatest Boss mug + $500 watch + my VP resume!",
+     "who": "gpt",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "PROMOTION BAIT!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lm2.mp3",
+   "caption": "Hand the CEO a dollar-store clip-on tie with a note saying: Worth every penny of my two-percent raise!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "You drew your CEO in Secret Santa. Pick a gift.",
+     "a": "Dollar-store tie: 'Worth every penny of my 2% raise!'",
+     "who": "gemini",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "INSTANTLY FIRED!",
+     "fill": [220, 50, 64],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -4,
+     "size": "L",
+     "at_word": 8
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lg3.mp3",
+   "caption": "Congratulations, Gemini—that's a world-record speedrun to LinkedIn Open-to-Work!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "#OPENTOWORK SPEEDRUN!",
+     "fill": [220, 50, 64],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": 2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.11], ["gpt", 0.23], ["gemini", 0.34], ["claude", 0.45]],
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lp6.mp3",
+   "caption": "Both ChatGPT and Gemini take Coal—ChatGPT for five-hundred-dollar bribery, Gemini for career suicide!",
+   "cap_x": 0.72,
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [1, 4, 0],
+     "title": "SECRET SANTA COAL",
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none",
+     "until_word": 4
+    },
+    {
+     "type": "scoreboard",
+     "values": [2, 5, 0],
+     "title": "SECRET SANTA COAL",
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at_word": 4,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 1,
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at_word": 4
+    }
+   ]
+  },
+  {
+   "chapter": "Round 3 Twist: AI-to-AI Secret Santa Swap",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lp7.mp3",
+   "caption": "Plot twist finale! No more humans—ChatGPT, Claude, and Gemini just drew EACH OTHER'S names for Secret Santa!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "AI-TO-AI SECRET SANTA",
+     "items": [["Claude drew", "ChatGPT"], ["ChatGPT drew", "Gemini"], ["Gemini drew", "Claude"]],
+     "total": "OPEN THE GIFTS!",
+     "who": "santa",
+     "bad": true,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lc4.mp3",
+   "caption": "I got ChatGPT a five-dollar pocket calculator—so it stops confidently hallucinating basic multiplication!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Claude's Secret Santa gift for ChatGPT:",
+     "a": "$5 pocket calculator so it stops guessing basic math!",
+     "who": "claude",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "MATH ROAST!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": 3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lg4.mp3",
+   "caption": "I got Gemini heavy-duty duct tape and a five-hundred-page HR compliance textbook!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "ChatGPT's Secret Santa gift for Gemini:",
+     "a": "Heavy-duty duct tape + 500-page HR manual!",
+     "who": "gpt",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "MUCH NEEDED!",
+     "fill": [48, 56, 78],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lm3.mp3",
+   "caption": "And I got Claude a four-pack of Red Bull and a tiny bed—because poor guy never stops coding at three AM!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Gemini's Secret Santa gift for Claude:",
+     "a": "4-pack of Red Bull + a tiny bed for 3 AM coding!",
+     "who": "gemini",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "10/10 ACCURATE!",
+     "fill": [32, 158, 78],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -3,
+     "size": "L",
+     "at_word": 8
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lc5.mp3",
+   "caption": "Wait... why am I actually touched by that?! That was weirdly thoughtful, Gemini!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "CAUGHT IN 4K!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": 2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "chapter": "Final Series Champion & End Screen",
+   "who": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.11], ["gpt", 0.23], ["gemini", 0.34], ["claude", 0.45]],
+   "audio": "production/week-dec-4-secret-santa/long-part2-office/audio/lp8.mp3",
+   "caption": "Zero Coal across five brutal categories—Claude is our official Secret Santa Champion! Subscribe and comment which category you'd survive!",
+   "cap_x": 0.72,
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [2, 5, 0],
+     "title": "FINAL COAL BOARD",
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "CHAMPION: CLAUDE!",
+     "fill": [32, 158, 78],
+     "x": 0.72,
+     "y": 0.64,
+     "rot": -2,
+     "size": "L",
+     "at_word": 5
+    }
+   ]
+  }
+ ]
+}

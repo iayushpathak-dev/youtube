@@ -1,0 +1,173 @@
+{
+ "id": "AB-EP4-PIZZA",
+ "header": "CIRCULAR AI MATH",
+ "speed": 1.28,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1180,
+   "foot": 2010,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep04-pizza-math/audio/p1.mp3",
+   "caption": "Explain the AI bubble in ten seconds using pizza!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "AI MATH CHALLENGE",
+     "items": [["Starting Cash", "ONE $10 BILL"], ["Tech Bros", "3 AIs + Nvidia"], ["Rule", "EXPLAIN WITH PIZZA"]],
+     "total": "WATCH THE MAGIC TRICK",
+     "who": "santa",
+     "bad": false,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep04-pizza-math/audio/g1.mp3",
+   "caption": "Gemini pays me ten dollars to eat a pizza!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "GOOGLE -> OPENAI: $10",
+     "fill": [32, 158, 78],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": -2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep04-pizza-math/audio/m1.mp3",
+   "caption": "Then ChatGPT pays Claude ten dollars to review the pizza!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "OPENAI -> CLAUDE: $10",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": 2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep04-pizza-math/audio/c1.mp3",
+   "caption": "Then I pay Nvidia ten dollars for an oven!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "CLAUDE -> NVIDIA: $10",
+     "fill": [48, 56, 78],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": -2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep04-pizza-math/audio/g2.mp3",
+   "caption": "Congrats! Our GDP just grew thirty dollars on one ten-dollar bill!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "SILICON VALLEY GDP",
+     "items": [["Real Cash In Room", "$10"], ["Reported Revenue", "$30"], ["Stock Multiplier", "100x"]],
+     "total": "VALUATION: $50 BILLION!",
+     "who": "gpt",
+     "bad": true,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.16], ["gpt", 0.39], ["gemini", 0.61], ["claude", 0.84]],
+   "h": 880,
+   "foot": 1960,
+   "audio": "production/week-dec-5-ai-bubble/ep04-pizza-math/audio/p2.mp3",
+   "caption": "Nobody even ate a pizza—and you all just raised fifty billion!",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [4, 3, 2],
+     "title": "BUBBLE COAL",
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "FULL AUDIT ON CHANNEL!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.39,
+     "rot": -2,
+     "size": "L",
+     "at_word": 5
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

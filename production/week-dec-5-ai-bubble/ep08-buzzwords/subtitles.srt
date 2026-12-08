@@ -1,0 +1,23 @@
+1
+00:00:00,050 --> 00:00:03,023
+How AI stocks jump ten trillion dollars:
+
+2
+00:00:03,103 --> 00:00:05,514
+2023: call it a Chatbot!
+
+3
+00:00:05,594 --> 00:00:08,111
+2024: rename it Copilot!
+
+4
+00:00:08,191 --> 00:00:11,207
+2025: call it an Autonomous Agent!
+
+5
+00:00:11,287 --> 00:00:13,742
+Wait... it's the exact same Python loop!
+
+6
+00:00:13,822 --> 00:00:16,652
+Raised fifty billion! Coal!

@@ -1,0 +1,211 @@
+{
+ "id": "AB-EP8-BUZZWORDS",
+ "header": "AI BUZZWORD SCAM",
+ "speed": 1.18,
+ "gap": 0.08,
+ "lead": 0.05,
+ "tail": 0.45,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.4,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1180,
+   "foot": 2010,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep08-buzzwords/audio/p1.mp3",
+   "caption": "How AI stocks jump ten trillion dollars:",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "AI VALUATION CHEAT CODE",
+     "items": [["2023 Label", "Chatbot ($1B)"], ["2024 Label", "Copilot ($10B)"], ["2025 Label", "AI Agent ($100B)"]],
+     "total": "SAME APP, NEW WORD!",
+     "who": "santa",
+     "bad": true,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep08-buzzwords/audio/g1.mp3",
+   "caption": "2023: call it a Chatbot!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "2023 Startup Pitch:",
+     "a": "It is a helpful AI Chatbot!",
+     "who": "gpt",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "2023: $1 BILLION",
+     "fill": [48, 56, 78],
+     "x": 0.5,
+     "y": 0.37,
+     "rot": -2,
+     "size": "L",
+     "at": 0.05
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep08-buzzwords/audio/m1.mp3",
+   "caption": "2024: rename it Copilot!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "2024 Startup Pitch (Same Code):",
+     "a": "Introducing your AI Copilot!",
+     "who": "gemini",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "2024: $10 BILLION!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.37,
+     "rot": 2,
+     "size": "L",
+     "at": 0.05
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep08-buzzwords/audio/c1.mp3",
+   "caption": "2025: call it an Autonomous Agent!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "2025 Startup Pitch (Still Same Code):",
+     "a": "Meet your Autonomous AI Agent!",
+     "who": "claude",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "2025: $100 BILLION!!",
+     "fill": [32, 158, 78],
+     "x": 0.5,
+     "y": 0.37,
+     "rot": -3,
+     "size": "L",
+     "at": 0.05
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep08-buzzwords/audio/c2.mp3",
+   "caption": "Wait... it's the exact same Python loop!",
+   "props": [
+    {
+     "type": "terminal",
+     "lines": [
+      "$ diff 2023.py 2025.py",
+      "> 0 lines of logic changed",
+      "!SAME CODE, 100X PRICE"
+     ],
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.16], ["gpt", 0.39], ["gemini", 0.61], ["claude", 0.84]],
+   "h": 880,
+   "foot": 1960,
+   "audio": "production/week-dec-5-ai-bubble/ep08-buzzwords/audio/p2.mp3",
+   "caption": "Raised fifty billion! Coal!",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [7, 6, 4],
+     "title": "BUBBLE COAL",
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 0,
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at": 0.05
+    },
+    {
+     "type": "sticker",
+     "text": "REBRAND = +$50B!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.39,
+     "rot": -2,
+     "size": "L",
+     "at_word": 1
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

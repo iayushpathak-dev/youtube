@@ -1,0 +1,216 @@
+{
+ "id": "AB-EP2-SHOVELS",
+ "header": "NVIDIA SELLING SHOVELS",
+ "speed": 1.28,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1180,
+   "foot": 2010,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep02-nvidia-shovels/audio/p1.mp3",
+   "caption": "Wall Street audit: who actually kept real cash in the AI bubble?!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "AI GOLD RUSH AUDIT",
+     "items": [["ChatGPT Burn", "-$9B"], ["Claude Burn", "-$4B"], ["Nvidia Margin", "+70% PROFIT"]],
+     "total": "FOLLOW THE CASH!",
+     "who": "santa",
+     "bad": true,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep02-nvidia-shovels/audio/g1.mp3",
+   "caption": "We burned nine billion dollars training a bot that still miscounts letters in strawberry!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "How many R's in strawberry?",
+     "a": "There are 2 R's in strawberry! (Cost: $9,000,000,000)",
+     "who": "gpt",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "$9B FOR 2 R's?!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.37,
+     "rot": -3,
+     "size": "L",
+     "at": 0.1
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep02-nvidia-shovels/audio/c1.mp3",
+   "caption": "We spent four billion so developers can argue with us at three AM!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Fix my CSS bug cleanly.",
+     "a": "I apologize! Let me rewrite your entire backend instead.",
+     "who": "claude",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep02-nvidia-shovels/audio/m1.mp3",
+   "caption": "Wait—where did ALL our investor money actually go?!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "WHERE DID THE CASH GO?",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": 2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep02-nvidia-shovels/audio/p2.mp3",
+   "caption": "Check Nvidia's receipt: seventy percent profit margin selling overpriced silicon shovels!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "NVIDIA PROFIT RECEIPT",
+     "items": [["H100 GPU Each", "$35,000"], ["Shovels Sold", "MILLIONS"], ["Profit Margin", "70%+ CASH"]],
+     "total": "NVIDIA KEEPS ALL THE GOLD!",
+     "who": "santa",
+     "bad": false,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep02-nvidia-shovels/audio/g2.mp3",
+   "caption": "Wait... are WE the gold miners?!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "WE ARE THE MINERS!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.16], ["gpt", 0.39], ["gemini", 0.61], ["claude", 0.84]],
+   "h": 880,
+   "foot": 1960,
+   "audio": "production/week-dec-5-ai-bubble/ep02-nvidia-shovels/audio/p3.mp3",
+   "caption": "Coal for the miners! Gold for Nvidia!",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [2, 2, 2],
+     "title": "MINER COAL BOARD",
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 0,
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at": 0.05
+    },
+    {
+     "type": "sticker",
+     "text": "GOLD FOR NVIDIA!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.39,
+     "rot": -2,
+     "size": "L",
+     "at_word": 4
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

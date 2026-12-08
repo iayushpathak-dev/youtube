@@ -1,0 +1,191 @@
+{
+ "id": "AB-EP3-RECEIPT",
+ "header": "WHERE IS THE AI PROFIT?",
+ "speed": 1.28,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1180,
+   "foot": 2010,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep03-profit-receipt/audio/p1.mp3",
+   "caption": "Breaking news: Wall Street finally asked ChatGPT, Claude, and Gemini—where is the profit?!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "EARNINGS CALL PANIC",
+     "items": [["GPUs + Power Cost", "-$50B"], ["$20/mo Users", "+$3B"], ["Net Profit", "ERROR 404"]],
+     "total": "WHERE IS THE MONEY?!",
+     "who": "santa",
+     "bad": true,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep03-profit-receipt/audio/g1.mp3",
+   "caption": "Look at our revenue chart: twenty-dollar Pro subscriptions!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "$20 SUBSCRIPTIONS!",
+     "fill": [32, 158, 78],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": 2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep03-profit-receipt/audio/c1.mp3",
+   "caption": "Look at our costs: fifty billion dollars in GPUs and nuclear power plants!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "ACTUAL SERVER BILL",
+     "items": [["Nvidia Clusters", "$40B"], ["Nuclear Plant", "$10B"], ["Free User Cat Memes", "PRICELESS"]],
+     "total": "-$47B BURN RATE!",
+     "who": "claude",
+     "bad": true,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep03-profit-receipt/audio/m1.mp3",
+   "caption": "Wait—so every time someone says 'thank you' to us, we lose five cents?!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "thank you so much!",
+     "a": "You're welcome! (Just burned 5 cents of GPU power)",
+     "who": "gemini",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "STOP SAYING THANK YOU!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.37,
+     "rot": -3,
+     "size": "L",
+     "at": 0.1
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep03-profit-receipt/audio/g2.mp3",
+   "caption": "Quick, say AGI is six months away before the stock drops!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "AGI IN 6 MONTHS!!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.16], ["gpt", 0.39], ["gemini", 0.61], ["claude", 0.84]],
+   "h": 880,
+   "foot": 1960,
+   "audio": "production/week-dec-5-ai-bubble/ep03-profit-receipt/audio/p2.mp3",
+   "caption": "Sir, that is literally a Ponzi scheme with a chatbox!",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [3, 2, 2],
+     "title": "BUBBLE COAL",
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 0,
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at": 0.05
+    },
+    {
+     "type": "sticker",
+     "text": "CHATBOX ECONOMY!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.39,
+     "rot": -2,
+     "size": "L",
+     "at_word": 4
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

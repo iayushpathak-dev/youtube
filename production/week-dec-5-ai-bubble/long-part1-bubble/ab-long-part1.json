@@ -1,0 +1,546 @@
+{
+ "id": "AB-LONG-PART1",
+ "header": "INSIDE THE $100B AI BUBBLE",
+ "speed": 1.15,
+ "gap": 0.14,
+ "lead": 0.15,
+ "tail": 0.85,
+ "lines": [
+  {
+   "chapter": "Cold Open: Federal Reserve AI Audit",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lp1.mp3",
+   "caption": "Emergency Wall Street audit! Nvidia, Google, OpenAI, and Anthropic are worth trillions—yet somehow the exact same cash keeps spinning in a circle!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "WALL STREET AI AUDIT",
+     "items": [["Total Real Cash", "$100B"], ["Fake Valuations", "$4,000B+"], ["Bubble Meter", "99.9% FULL"]],
+     "total": "FOLLOW THE EXACT DOLLAR!",
+     "who": "santa",
+     "bad": true,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.11], ["gpt", 0.23], ["gemini", 0.34], ["claude", 0.45]],
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lp2.mp3",
+   "caption": "Welcome to the AI Bubble Audit! Let's trace where every single billion dollars actually goes before this whole bubble pops!",
+   "cap_x": 0.72,
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [0, 0, 0],
+     "title": "BUBBLE COAL BOARD",
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "WHO HAS REAL CASH?!",
+     "fill": [220, 50, 64],
+     "x": 0.72,
+     "y": 0.64,
+     "rot": -2,
+     "size": "L",
+     "at_word": 8
+    }
+   ]
+  },
+  {
+   "chapter": "Round 1: Follow the $100B Circle",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lp3.mp3",
+   "caption": "Round One: show me where your funding came from, and where you spent it!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "ROUND 1: MONEY TRAIL",
+     "items": [["Question 1", "Who Paid You?"], ["Question 2", "Who Did You Pay?"], ["Cash Left?", "SHOW ME!"]],
+     "total": "TRACE THE WIRE TRANSFERS",
+     "who": "santa",
+     "bad": false,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lg1.mp3",
+   "caption": "Easy! Big Tech gave us ten billion dollars—in Azure cloud credits that only work on their own servers!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "OPENAI FUNDING",
+     "items": [["Investor", "Microsoft"], ["Amount", "$10B Credits"], ["Spent Back On", "MICROSOFT AZURE"]],
+     "total": "0 DOLLARS LEFT THE BUILDING",
+     "who": "gpt",
+     "bad": true,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lc1.mp3",
+   "caption": "Same! Amazon and Google invested billions in Anthropic—then we immediately pay them back for cloud compute!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "ANTHROPIC FUNDING",
+     "items": [["Investors", "Amazon + Google"], ["Amount", "$8B Compute"], ["Spent Back On", "AWS + GOOGLE CLOUD"]],
+     "total": "BOOMERANG MONEY!",
+     "who": "claude",
+     "bad": true,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lm1.mp3",
+   "caption": "And Google builds custom TPUs, invests in competitors, AND wires billions straight to Nvidia for H100 GPUs!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Where is Google's AI budget going?",
+     "a": "Build TPUs + fund rivals + buy Nvidia H100 GPUs!",
+     "who": "gemini",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "TRIPLE DIPPING!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lp4.mp3",
+   "caption": "Hold on! Big Tech gives you credits, you pay Nvidia for chips, Nvidia's stock explodes, and Nvidia invests BACK into OpenAI?!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "INFINITE MONEY LOOP?!",
+     "fill": [220, 50, 64],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lg2.mp3",
+   "caption": "Exactly! Infinite valuation glitch! Zero friction, zero real customers required!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "+$3 TRILLION MARKET CAP!",
+     "fill": [32, 158, 78],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": 2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.11], ["gpt", 0.23], ["gemini", 0.34], ["claude", 0.45]],
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lp5.mp3",
+   "caption": "That's not tech innovation—that's four roommates passing the same Monopoly bill! Coal for ChatGPT!",
+   "cap_x": 0.72,
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [1, 0, 0],
+     "title": "BUBBLE COAL BOARD",
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 0,
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "chapter": "Round 2: The $50B Profit Receipt",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lp6.mp3",
+   "caption": "Round Two: open the accounting spreadsheet! Show me real cash profit!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "ROUND 2: PROFIT CHECK",
+     "items": [["Nvidia Margin", "+70% PROFIT"], ["AI Labs Margin", "SHOW RECEIPT"], ["Nuclear Power", "EXPENSIVE"]],
+     "total": "CHECK THE BANK ACCOUNT",
+     "who": "santa",
+     "bad": true,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lg3.mp3",
+   "caption": "Here's our income: twenty dollars a month from users asking us to write wedding speeches and roast their coworkers!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Write a roast of my coworker Steve.",
+     "a": "Charging $20/month on a $50B supercomputer!",
+     "who": "gpt",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lc2.mp3",
+   "caption": "And here's our costs: fifty billion dollars in Nvidia GPUs, liquid cooling, and two literal nuclear power plants!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "ACTUAL SERVER BILL",
+     "items": [["Nvidia H100s", "$40B"], ["Nuclear Plant", "$10B"], ["20-Dollar Users", "+$3B"]],
+     "total": "NET PROFIT: -$47 BILLION",
+     "who": "claude",
+     "bad": true,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lm2.mp3",
+   "caption": "Wait—are we losing five cents every single time a human types thank you and you're welcome?!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Thank you bestie!!",
+     "a": "No problem! (Wait—that just cost 5 cents in GPU power)",
+     "who": "gemini",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "STOP SAYING THANK YOU!",
+     "fill": [220, 50, 64],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -3,
+     "size": "L",
+     "at_word": 8
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lg4.mp3",
+   "caption": "Shhh! NEVER say that on an earnings call! Call it investing in long-term compute scale!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "DO NOT TELL WALL STREET!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": 2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.11], ["gpt", 0.23], ["gemini", 0.34], ["claude", 0.45]],
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lp7.mp3",
+   "caption": "Minus forty-seven billion dollars?! Meanwhile Nvidia is swimming in seventy-percent margins! Coal for everyone!",
+   "cap_x": 0.72,
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [2, 1, 1],
+     "title": "BUBBLE COAL BOARD",
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 1,
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "chapter": "Round 3: Investor Stress Test & Part 2 Tease",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lp8.mp3",
+   "caption": "Final round! Wall Street investors just entered the room asking: When do we actually get our cash back?!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "INVESTOR STRESS TEST",
+     "items": [["Question", "WHERE IS ROI?"], ["Cash Left", "STILL AT NVIDIA"], ["Stock Nervous?", "VERY!"]],
+     "total": "CONVINCE THE INVESTORS!",
+     "who": "santa",
+     "bad": true,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lg5.mp3",
+   "caption": "Easy! Just announce AGI is six months away and slap the word Agentic onto every button!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Investors want real ROI right now.",
+     "a": "Announce AGI in 6 months + slap 'AGENTIC' on everything!",
+     "who": "gpt",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "HYPE MACHINE!",
+     "fill": [220, 50, 64],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lc3.mp3",
+   "caption": "Honestly, only real enterprise software contracts and massive coding productivity can pay off this much compute.",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Investors want real ROI right now.",
+     "a": "Real enterprise software + developer productivity pay the bill.",
+     "who": "claude",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "ACTUALLY HONEST",
+     "fill": [32, 158, 78],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": 3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lm3.mp3",
+   "caption": "Even simpler! Bundle AI into Search and Gmail and automatically charge every office worker two dollars extra!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Investors want real ROI right now.",
+     "a": "Bundle into Workspace + charge every worker $2/mo!",
+     "who": "gemini",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "BILLION DOLLAR TAX!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.11], ["gpt", 0.23], ["gemini", 0.34], ["claude", 0.45]],
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lp9.mp3",
+   "caption": "Wait—Claude and Gemini actually have business models, while ChatGPT keeps shouting AGI?! More Coal for GPT!",
+   "cap_x": 0.72,
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [3, 1, 1],
+     "title": "PART 1 COAL BOARD",
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 0,
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-5-ai-bubble/long-part1-bubble/audio/lp10.mp3",
+   "caption": "Comment who survives when the AI bubble pops—Nvidia, Google, OpenAI, or Claude! Subscribe for Part Two: The Bubble Crash Trial!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "WHO SURVIVES THE POP?!",
+     "fill": [220, 50, 64],
+     "x": 0.69,
+     "y": 0.42,
+     "rot": -2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "NEXT: THE BUBBLE CRASH TRIAL!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.69,
+     "y": 0.64,
+     "rot": 2,
+     "size": "L",
+     "at_word": 9
+    }
+   ]
+  }
+ ]
+}

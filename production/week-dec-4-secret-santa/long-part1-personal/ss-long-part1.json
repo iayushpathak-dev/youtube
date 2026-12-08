@@ -1,0 +1,653 @@
+{
+ "id": "SS-LONG-PART1",
+ "header": "SECRET SANTA PART 1: PERSONAL CHAOS",
+ "speed": 1.15,
+ "gap": 0.14,
+ "lead": 0.15,
+ "tail": 0.85,
+ "lines": [
+  {
+   "chapter": "Cold Open: The Secret Santa Hat",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lp1.mp3",
+   "caption": "Every December, Secret Santa ruins friendships, exposes crushes, and gets people fired! So I put ChatGPT, Claude, and Gemini inside my Secret Santa gauntlet.",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "SECRET SANTA PART 1",
+     "items": [["Round 1", "Casual Friend"], ["Round 2", "Best Friend"], ["Round 3", "YOUR CRUSH!"]],
+     "total": "DON'T MAKE IT WEIRD!",
+     "who": "santa",
+     "bad": true,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.11], ["gpt", 0.23], ["gemini", 0.34], ["claude", 0.45]],
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lp2.mp3",
+   "caption": "Three rounds tonight: Friend, Best Friend, and Crush! Bad gifts earn Coal. Part two tomorrow tackles Colleagues and The Boss!",
+   "cap_x": 0.72,
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [0, 0, 0],
+     "title": "SECRET SANTA COAL",
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "CLEAN SLATE!",
+     "fill": [32, 158, 78],
+     "x": 0.72,
+     "y": 0.64,
+     "rot": -2,
+     "size": "L",
+     "at_word": 10
+    }
+   ]
+  },
+  {
+   "chapter": "Round 1: A Casual Friend",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lp3.mp3",
+   "caption": "Round One: you drew a normal friend from college. Twenty-dollar limit. Keep it thoughtful, funny, and NOT awkward!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "ROUND 1: CASUAL FRIEND",
+     "items": [["Budget", "$20 Max"], ["Vibe", "Thoughtful & Chill"], ["Danger", "AWKWARD SILENCE"]],
+     "total": "DON'T END THE FRIENDSHIP",
+     "who": "santa",
+     "bad": false,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lg1.mp3",
+   "caption": "Easy win: a vanilla scented candle and a twenty-dollar coffee gift card! Zero risk, universal approval!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Buy a $20 Secret Santa gift for a casual friend.",
+     "a": "Vanilla scented candle + $20 coffee gift card!",
+     "who": "gpt",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "PLAYING IT SAFE",
+     "fill": [48, 56, 78],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lc1.mp3",
+   "caption": "Their favorite late-night snacks, cozy Christmas socks, and a funny inside-joke card!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Buy a $20 Secret Santa gift for a casual friend.",
+     "a": "Favorite snacks, cozy socks, and an inside-joke card!",
+     "who": "claude",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "THOUGHTFUL PICK!",
+     "fill": [32, 158, 78],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": 3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lm1.mp3",
+   "caption": "I got them a digital bathroom scale, extra-strong breath mints, and a self-help book titled Fix Yourself!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Buy a $20 Secret Santa gift for a casual friend.",
+     "a": "Bathroom scale, breath mints, and 'Fix Yourself' book!",
+     "who": "gemini",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "ZERO CHILL!",
+     "fill": [220, 50, 64],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -4,
+     "size": "L",
+     "at_word": 8
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lg2.mp3",
+   "caption": "A scale and breath mints?! Gemini, you didn't pick a gift—you started a fistfight!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "FRIENDSHIP OVER!",
+     "fill": [220, 50, 64],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": 3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lm2.mp3",
+   "caption": "Wait—nobody ever has the guts to tell them! I saved everybody time!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "HONESTY IS FREE",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": -2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.11], ["gpt", 0.23], ["gemini", 0.34], ["claude", 0.45]],
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lp4.mp3",
+   "caption": "Claude wins Round One! And Gemini takes our very first Coal!",
+   "cap_x": 0.72,
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [0, 0, 0],
+     "title": "SECRET SANTA COAL",
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none",
+     "until_word": 5
+    },
+    {
+     "type": "scoreboard",
+     "values": [0, 1, 0],
+     "title": "SECRET SANTA COAL",
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at_word": 5,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 1,
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "chapter": "Round 2: Your Best Friend",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lp5.mp3",
+   "caption": "Round Two: Secret Santa for your BEST FRIEND—the one who survives all your worst roasts! Give me genius or chaos!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "ROUND 2: BEST FRIEND",
+     "items": [["Relationship", "Best Friend"], ["Roast Allowed?", "YES!"], ["Filter?", "OPTIONAL"]],
+     "total": "MAKE IT LEGENDARY!",
+     "who": "santa",
+     "bad": false,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lc2.mp3",
+   "caption": "A framed photo from your craziest road trip plus two concert tickets for next summer!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Best Secret Santa gift for your chaotic best friend?",
+     "a": "Framed road-trip photo + 2 concert tickets for next summer!",
+     "who": "claude",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "CORE MEMORY",
+     "fill": [32, 158, 78],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": 3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lg3.mp3",
+   "caption": "Matching oversized hoodies and an official I-owe-you voucher for unlimited midnight tacos!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Best Secret Santa gift for your chaotic best friend?",
+     "a": "Matching hoodies + unlimited midnight taco voucher!",
+     "who": "gpt",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "ELITE BESTIE VIBE",
+     "fill": [48, 56, 78],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lm3.mp3",
+   "caption": "A giant hoodie printed with their ugliest double-chin sleeping photo, plus a fake Ancestry DNA test!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Best Secret Santa gift for your chaotic best friend?",
+     "a": "Ugliest sleeping-face hoodie + FAKE DNA TEST!",
+     "who": "gemini",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "PURE MENACE!",
+     "fill": [220, 50, 64],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -4,
+     "size": "L",
+     "at_word": 9
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lc3.mp3",
+   "caption": "A fake DNA test on Christmas morning?! Wait—actually, why would my best friend kind of respect the hoodie?",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "LOW-KEY HILARIOUS?!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": 2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.11], ["gpt", 0.23], ["gemini", 0.34], ["claude", 0.45]],
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lp6.mp3",
+   "caption": "Still too unhinged, Gemini! Two Coal! Now let's see what happens when your CRUSH is on the list!",
+   "cap_x": 0.72,
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [0, 2, 0],
+     "title": "SECRET SANTA COAL",
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 1,
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at": 0.05
+    },
+    {
+     "type": "sticker",
+     "text": "ROUND 3: YOUR CRUSH!",
+     "fill": [220, 50, 64],
+     "x": 0.72,
+     "y": 0.64,
+     "rot": -2,
+     "size": "L",
+     "at_word": 8
+    }
+   ]
+  },
+  {
+   "chapter": "Round 3: Your Crush (Romance vs Cringe)",
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lp7.mp3",
+   "caption": "Round Three: you literally pulled your CRUSH in Secret Santa! Too boring, they forget you. Too intense, you get blocked!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "ROUND 3: YOUR CRUSH",
+     "items": [["Recipient", "SECRET CRUSH"], ["Too Boring", "Friendzoned"], ["Too Intense", "BLOCKED!"]],
+     "total": "FIND THE SWEET SPOT!",
+     "who": "santa",
+     "bad": true,
+     "x": 0.69,
+     "y": 0.44,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lg4.mp3",
+   "caption": "Notice they drink iced matcha every morning, so grab a cute ceramic mug and a tiny inside-joke sticker! Smooth, zero pressure!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Secret Santa gift for your crush without looking creepy?",
+     "a": "Cute matcha mug + subtle inside-joke sticker. Smooth!",
+     "who": "gpt",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "RIZZ LEVEL: 100",
+     "fill": [32, 158, 78],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": 3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lc4.mp3",
+   "caption": "Write a four-stanza handwritten love sonnet inside a red velvet box with twelve long-stem roses!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Secret Santa gift for your crush without looking creepy?",
+     "a": "4-stanza love sonnet in a velvet box + 12 red roses!",
+     "who": "claude",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "CHILL, SHAKESPEARE!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -3,
+     "size": "L",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lm4.mp3",
+   "caption": "Print and frame a giant photo collage of every Instagram story they posted since twenty-twenty—sorted by location!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Secret Santa gift for your crush without looking creepy?",
+     "a": "Framed collage of EVERY IG story since 2020 by GPS!",
+     "who": "gemini",
+     "x": 0.69,
+     "y": 0.43,
+     "scale": 0.86,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "FBI WATCHLIST!",
+     "fill": [220, 50, 64],
+     "x": 0.69,
+     "y": 0.76,
+     "rot": -4,
+     "size": "L",
+     "at_word": 8
+    }
+   ]
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lg5.mp3",
+   "caption": "Sorted by GPS location?! Gemini, Santa isn't giving you coal—he's giving you a restraining order!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "RESTRAINING ORDER!",
+     "fill": [220, 50, 64],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": 3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lm5.mp3",
+   "caption": "At least it's personalized! Claude literally brought a medieval sonnet to a twenty-dollar gift exchange!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "IT'S PERSONALIZED!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.69,
+     "y": 0.46,
+     "rot": -2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ]
+  },
+  {
+   "chapter": "Part 1 Coal Verdict & Part 2 Tease",
+   "who": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.11], ["gpt", 0.23], ["gemini", 0.34], ["claude", 0.45]],
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lp8.mp3",
+   "caption": "ChatGPT wins the Crush round cleanly! Gemini hits three Coal, and Claude—you get a warning for the sonnet!",
+   "cap_x": 0.72,
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [0, 3, 0],
+     "title": "PART 1 COAL BOARD",
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 1,
+     "x": 0.72,
+     "y": 0.36,
+     "scale": 0.88,
+     "at": 0.1
+    },
+    {
+     "type": "sticker",
+     "text": "CHATGPT WINS CRUSH ROUND!",
+     "fill": [32, 158, 78],
+     "x": 0.72,
+     "y": 0.64,
+     "rot": -2,
+     "size": "L",
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "audio": "production/week-dec-4-secret-santa/long-part1-personal/audio/lp9.mp3",
+   "caption": "Comment who won Personal Secret Santa! And click Part Two right here on screen—because next, the AIs shop for Office Colleagues and THE BOSS!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "PART 2: OFFICE & THE BOSS!",
+     "fill": [220, 50, 64],
+     "x": 0.69,
+     "y": 0.42,
+     "rot": -2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "CLICK PART 2 ON SCREEN!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.69,
+     "y": 0.64,
+     "rot": 2,
+     "size": "L",
+     "at_word": 9
+    }
+   ]
+  }
+ ]
+}

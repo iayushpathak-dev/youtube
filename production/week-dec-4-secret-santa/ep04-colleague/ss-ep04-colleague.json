@@ -1,0 +1,244 @@
+{
+ "id": "SS-EP4-COLLEAGUE",
+ "header": "SECRET SANTA: COLLEAGUES",
+ "speed": 1.28,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1180,
+   "foot": 2010,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep04-colleague/audio/p1.mp3",
+   "caption": "Category four: office Secret Santa for a coworker you barely talk to on Slack!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "OFFICE SECRET SANTA",
+     "items": [["Recipient", "Slack Coworker"], ["Relationship", "ONLY MEMES"], ["HR Watching?", "100% YES"]],
+     "total": "DON'T CALL HR!",
+     "who": "santa",
+     "bad": true,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep04-colleague/audio/g1.mp3",
+   "caption": "A branded company water bottle and a productivity planner!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Office Secret Santa gift for a coworker?",
+     "a": "Company-branded water bottle + productivity planner!",
+     "who": "gpt",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "HR CORPORATE",
+     "fill": [48, 56, 78],
+     "x": 0.72,
+     "y": 0.37,
+     "rot": -3,
+     "size": "M",
+     "at": 0.1
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep04-colleague/audio/c1.mp3",
+   "caption": "A mug that literally says: This meeting could have been an email!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Office Secret Santa gift for a coworker?",
+     "a": "Mug: 'This meeting could have been an email' + snacks!",
+     "who": "claude",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "OFFICE HERO",
+     "fill": [32, 158, 78],
+     "x": 0.72,
+     "y": 0.37,
+     "rot": 3,
+     "size": "M",
+     "at": 0.1
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep04-colleague/audio/m1.mp3",
+   "caption": "An alarm clock for the teammate who logs on at eleven AM, plus five packs of deodorant!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Office Secret Santa gift for a coworker?",
+     "a": "An 11 AM alarm clock + 5 packs of deodorant!",
+     "who": "gemini",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "HR VIOLATION!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.37,
+     "rot": -4,
+     "size": "L",
+     "at_word": 8
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep04-colleague/audio/g2.mp3",
+   "caption": "HR is dialing security right now!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "CALLED HR SECURITY!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": 2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep04-colleague/audio/c2.mp3",
+   "caption": "Nobody wants Secret Santa deodorant, Gemini!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "WHO GOT DEODORANT?!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.16], ["gpt", 0.39], ["gemini", 0.61], ["claude", 0.84]],
+   "h": 880,
+   "foot": 1960,
+   "audio": "production/week-dec-4-secret-santa/ep04-colleague/audio/p2.mp3",
+   "caption": "Claude wins! GPT gets Coal for the corporate planner! Next: THE BOSS!",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [0, 3, 0],
+     "title": "SECRET SANTA COAL",
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at": -0.5,
+     "sfx": "none",
+     "until_word": 4
+    },
+    {
+     "type": "scoreboard",
+     "values": [1, 4, 0],
+     "title": "SECRET SANTA COAL",
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at_word": 4,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 0,
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at_word": 4
+    },
+    {
+     "type": "sticker",
+     "text": "NEXT: THE BOSS!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.39,
+     "rot": -2,
+     "size": "L",
+     "at_word": 9
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

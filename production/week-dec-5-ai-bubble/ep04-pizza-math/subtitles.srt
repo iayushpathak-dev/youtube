@@ -1,0 +1,23 @@
+1
+00:00:00,040 --> 00:00:03,296
+Explain the AI bubble in ten seconds using pizza!
+
+2
+00:00:03,346 --> 00:00:05,849
+Gemini pays me ten dollars to eat a pizza!
+
+3
+00:00:05,899 --> 00:00:09,405
+Then ChatGPT pays Claude ten dollars to review the pizza!
+
+4
+00:00:09,455 --> 00:00:11,858
+Then I pay Nvidia ten dollars for an oven!
+
+5
+00:00:11,908 --> 00:00:16,114
+Congrats! Our GDP just grew thirty dollars on one ten-dollar bill!
+
+6
+00:00:16,164 --> 00:00:20,368
+Nobody even ate a pizza—and you all just raised fifty billion!

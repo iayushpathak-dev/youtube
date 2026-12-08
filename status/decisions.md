@@ -240,3 +240,11 @@ Board: https://claude.ai/artifact/JKCtrJWFDbs5cKa7QYgd1W (db collection `decisio
 - **Status:** APPROVED (2026-11-23) → IMPLEMENTED in `strategy/calendar.md`
 - **Creator's words (2026-11-23):** "save krdo kal ek video banayega tu parsu dusri narsu tesri mai bolunga bachi hui video bana tu banana suru krdena" (in reply to Claude's proposed order: S001 today, S002 Tue … S009 Fri, L001 + S003 Sat, S010 Sun).
 - **Plan:** Claude makes one remaining video per day (L001 → S003 → S010), starting when the creator says "bachi hui video bana".
+
+### DEC-032 · 2026-12-08 · APPROVED & IMPLEMENTED · Free local TTS via Chatterbox-Turbo (replaces paid ElevenLabs credits)
+- **Status:** APPROVED → IMPLEMENTED (`tools/chatterbox_gen.py`, `brand/audio/chatterbox-refs/`, `brand/voice-clone.md`).
+- **Creator's words (2026-12-08):** "koi or tool hh jo free ho?" → "krde" → "toh bhai isko note bhi daal deh youtube wale mai ki ab voice free mai create hogi".
+- **Change:** All new **English** character voiceovers (`Papa`, `GPT`, `Claude`, `Gemini`) are generated locally and offline at zero cost using `ChatterboxTurboTTS` (`ResembleAI/chatterbox-turbo`, MIT licence, commercial YouTube safe) on the local NVIDIA RTX 3050 6GB GPU inside `d:\practise\my-youtube\.venv`. Reference clips (`10.9–14.9 s` WAVs) cloned from our existing ElevenLabs takes live in `brand/audio/chatterbox-refs/`.
+- **Language status (2026-12-08):** **English APPROVED** ("english audio thik hai"). **Chatterbox Hindi REJECTED** ("koi bhi hindi natural nhi lagri hai") — for Hindi videos, evaluate native Indian-trained models (`AI4Bharat Indic-Parler-TTS`, `IndicF5`, or `Sarvam AI Bulbul`) before producing.
+- **Note:** Existing SFX and background music bed in `brand/audio/` remain untouched and reusable without credits. YouTube "Altered content = Yes" disclosure still applies on upload.
+

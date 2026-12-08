@@ -1,0 +1,233 @@
+{
+ "id": "SS-EP1-FRIEND",
+ "header": "SECRET SANTA: FRIEND",
+ "speed": 1.28,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1180,
+   "foot": 2010,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep01-friend/audio/p1.mp3",
+   "caption": "Secret Santa rule one: buy a gift for a normal friend without making it weird!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "SECRET SANTA CATEGORY 1",
+     "items": [["Recipient", "Casual Friend"], ["Budget", "$20 Max"], ["Goal", "DO NOT MAKE IT WEIRD"]],
+     "total": "ROUND 1: FRIEND",
+     "who": "santa",
+     "bad": false,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep01-friend/audio/g1.mp3",
+   "caption": "Easy! A scented candle and a twenty-dollar coffee gift card!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Buy a $20 Secret Santa gift for a casual friend.",
+     "a": "A scented candle + $20 coffee gift card!",
+     "who": "gpt",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "SAFE PICK",
+     "fill": [48, 56, 78],
+     "x": 0.72,
+     "y": 0.37,
+     "rot": -3,
+     "size": "M",
+     "at": 0.1
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep01-friend/audio/c1.mp3",
+   "caption": "Their favorite snacks, cozy socks, and a funny handwritten note!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Buy a $20 Secret Santa gift for a casual friend.",
+     "a": "Favorite snacks, cozy socks, and a funny handwritten note!",
+     "who": "claude",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "BEST FRIEND ENERGY",
+     "fill": [32, 158, 78],
+     "x": 0.72,
+     "y": 0.37,
+     "rot": 3,
+     "size": "M",
+     "at": 0.1
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep01-friend/audio/m1.mp3",
+   "caption": "A bathroom scale, breath mints, and a book titled Fix Yourself!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Buy a $20 Secret Santa gift for a casual friend.",
+     "a": "A bathroom scale, breath mints, and a 'Fix Yourself' book!",
+     "who": "gemini",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "ZERO CHILL!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.37,
+     "rot": -4,
+     "size": "L",
+     "at_word": 5
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep01-friend/audio/g2.mp3",
+   "caption": "Bro, you just ended a five-year friendship!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "FRIENDSHIP ENDED!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": -2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep01-friend/audio/m2.mp3",
+   "caption": "Honesty is the greatest gift!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "WHAT WOULD YOU DO?!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": 3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.16], ["gpt", 0.39], ["gemini", 0.61], ["claude", 0.84]],
+   "h": 880,
+   "foot": 1960,
+   "audio": "production/week-dec-4-secret-santa/ep01-friend/audio/p2.mp3",
+   "caption": "One Coal for Gemini! Next up: Best Friend!",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [0, 1, 0],
+     "title": "SECRET SANTA COAL",
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 1,
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at": 0.05
+    },
+    {
+     "type": "sticker",
+     "text": "NEXT: BEST FRIEND!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.39,
+     "rot": -2,
+     "size": "L",
+     "at_word": 4
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

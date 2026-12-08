@@ -167,4 +167,56 @@ That session worked from an older state and did not see week 2. What it adds:
 ## 2026-12-07 06:52 IST: Reddit & Instagram promo packs built for all 16 videos
 - Generated video-wise `reddit/` (`post.md`, `reddit-1-hook.png`..`reddit-5-verdict.png`, plus `1920x1080` single-image `reddit-all-in-one.png` comparison poster) and `instagram/` (`post.md` + 5 `1080x1350` 4:5 Carousel JPGs) inside both `production/` and every video folder across `out/done/`, `out/shopping/`, and `out/after-shopping/`.
 
+## 2026-12-07 14:43 IST: "AI Secret Santa Disaster" series produced (6 Shorts + 2 Long Videos + Reddit/IG packs)
+- Generated all 85 unique ElevenLabs English voice MP3s (42 Shorts + 43 Long) in `production/week-dec-4-secret-santa/`; **5,093 / 39,075** credits remaining.
+- Rendered and verified all 8 videos (`Friend`, `Best Friend`, `Crush`, `Colleagues`, `Boss`, `AI-to-AI Swap` + 2 Long Parts) with `.srt` subtitles, thumbnails, `package.md` + `<ID>.md`, and `reddit/` + `instagram/` promo packs inside every `out/SS-*/` folder:
+  - `SS-EP1-FRIEND`: `23.30 s`, upload `2.60 MB` (master `11.72 MB`)
+  - `SS-EP2-BESTFRIEND`: `25.03 s`, upload `2.84 MB` (master `12.98 MB`)
+  - `SS-EP3-CRUSH`: `27.20 s`, upload `3.10 MB` (master `13.88 MB`)
+  - `SS-EP4-COLLEAGUE`: `26.57 s`, upload `2.98 MB` (master `13.37 MB`)
+  - `SS-EP5-BOSS`: `26.53 s`, upload `3.02 MB` (master `13.32 MB`)
+  - `SS-EP6-WISHLIST`: `28.23 s`, upload `3.19 MB` (master `14.83 MB`)
+  - `SS-LONG-PART1`: `177.60 s` (`2:58`, `1920x1080`, `74.17 MB`, includes 15 s End Screen at `2:43–2:58`)
+  - `SS-LONG-PART2`: `147.57 s` (`2:28`, `1920x1080`, `59.73 MB`, includes 15 s End Screen at `2:13–2:28`)
+
+## 2026-12-08 05:04 IST: "The $100B AI Bubble" Phase 1 produced (4 Shorts + 1 Long Video + Reddit/IG packs)
+- Saved full 10 Shorts + 2 Long master script in `production/week-dec-5-ai-bubble/MASTER-SCRIPT.md`.
+- Generated all 47 unique ElevenLabs English voice MP3s (26 Shorts + 21 Long Part 1) within the `5,093` credit budget; **1,259 / 39,075** credits remaining (enough for 2 more Shorts or save for top-up).
+- Rendered and verified all 5 Phase 1 videos with `.srt` subtitles, thumbnails, `package.md` + `<ID>.md`, and `reddit/` + `instagram/` promo packs inside `out/AB-*/`:
+  - `AB-EP1-LOOP`: `30.27 s`, upload `3.13 MB` (master `15.87 MB`)
+  - `AB-EP2-SHOVELS`: `26.23 s`, upload `3.02 MB` (master `14.59 MB`)
+  - `AB-EP3-RECEIPT`: `25.63 s`, upload `2.91 MB` (master `13.55 MB`)
+  - `AB-EP4-PIZZA`: `20.73 s`, upload `2.24 MB` (master `10.89 MB`)
+  - `AB-LONG-PART1`: `166.67 s` (`2:47`, `1920x1080`, `70.22 MB`, includes 15 s End Screen at `2:32–2:47`).
+
+## 2026-12-08 10:00 IST: "The $100B AI Bubble" Shorts 5–7 produced inside remaining credits
+- Generated 18 more unique ElevenLabs MP3s (~1,042 chars) in `production/week-dec-5-ai-bubble/`; **217 / 39,075** credits remaining (`65` unique MP3s total for AI Bubble).
+- Rendered and verified Shorts 5–7 + `.srt` + `thumbnail.jpg` + `package.md`/`<ID>.md` + `reddit/` & `instagram/` packs inside `out/AB-EP*/`:
+  - `AB-EP5-CREDITS`: `21.10 s`, upload `2.34 MB` (master `11.03 MB`)
+  - `AB-EP6-NUCLEAR`: `20.87 s`, upload `2.26 MB` (master `11.07 MB`)
+  - `AB-EP7-PITCH`: `22.53 s`, upload `2.49 MB` (master `11.74 MB`)
+## 2026-12-08 10:15 IST: "The $100B AI Bubble" Short 8 (`AB-EP8-BUZZWORDS`) squeezed out of final 217 credits
+- Generated 6 more unique ElevenLabs MP3s (`189` chars) in `production/week-dec-5-ai-bubble/ep08-buzzwords/audio/`; **28 / 39,075** credits remaining (`71` unique MP3s total for AI Bubble, zero duplicates).
+- Rendered and verified Short 8 + `.srt` + `thumbnail.jpg` + `package.md`/`AB-EP8-BUZZWORDS.md` + `reddit/` (6 PNGs + `post.md`) & `instagram/` (5 JPGs + `post.md`) packs inside `out/AB-EP8-BUZZWORDS/`:
+  - `AB-EP8-BUZZWORDS`: `17.13 s`, upload `1.91 MB` (master `8.64 MB`)
+- **AI Bubble series total delivered so far:** **8 Shorts + 1 Long Video (`2:47`)**.
+- **Remaining in Master Script (`MASTER-SCRIPT.md`):** Shorts 9–10 + Long Video Part 2.
+
+## 2026-12-08 10:45 IST: Free Local TTS Pipeline Ready (`Chatterbox-Turbo`, DEC-032)
+- Installed isolated GPU TTS environment in `.venv` (`Python 3.12`, `torch 2.6.0+cu124`, `chatterbox-tts 0.1.7`, MIT licence — 100% free & commercial YouTube safe) with offline model cache in `.venv/hf_cache` running on **NVIDIA GeForce RTX 3050 6GB**.
+- Created `tools/chatterbox_gen.py` (with `DummyWatermarker` Windows fallback + batch JSON mode) and `10.9–14.9 s` character reference WAVs in `brand/audio/chatterbox-refs/` (`papa.wav`, `gpt.wav`, `claude.wav`, `gemini.wav`).
+- Verified 4 offline GPU test clips (`3.46–5.26 s` audio generated in `3.80–6.27 s` per line).
+- Added **Indian Hindi (`--lang hi`)** offline support via `ChatterboxMultilingualTTS` (`ResembleAI/chatterbox` cached locally in `.venv/hf_cache`, Devanagari text + `cfg_weight 0.22–0.32` for genuine Indian accent, `~6–8 s` per line) + native Indian Hindi female ref `brand/audio/chatterbox-refs/gemini_hi.wav` (`gemini_in_alt.wav` younger alternate) so Gemini sounds like a natural Indian Hindi girl.
+- Saved permanent English + Indian Hindi samples (`combined_4_voices_en.mp3`, `combined_4_voices_hi.mp3`, plus all 8 character MP3s) in `brand/audio/chatterbox-samples/` (and `out/chatterbox-test/`).
+- **Updated workflow docs:** `CLAUDE.md` (§2), `content/workflows/checklist.md`, `brand/voice-clone.md` (step-by-step EN + HI instructions), `status/decisions.md` (`DEC-032`), `status/integrations.md`.
+- **Creator listening verdict (2026-12-08):** **English (`ChatterboxTurboTTS`) APPROVED** ("english audio thik hai") — ready for **AI Bubble Shorts 9–10 + Long Part 2** (`$0`). **Hindi (`ChatterboxMultilingualTTS`) REJECTED** ("koi bhi hindi natural nhi lagri hai") — recorded in `CLAUDE.md` and `brand/voice-clone.md`; do not use Chatterbox for Hindi production without trying native Indian TTS (`Indic-Parler-TTS` / `IndicF5` / `Sarvam AI`).
+
+## 2026-12-08 15:08 IST: "The $100B AI Bubble" Series 100% Complete (`10 Shorts + 2 Long Videos`) via Free Local TTS
+- Generated **27 unique English voiceovers** (`$0` credits, `0` duplicates) offline on RTX 3050 GPU using `tools/chatterbox_gen.py` (`ChatterboxTurboTTS`).
+- Rendered and visually verified Shorts 9–10 + Long Video Part 2 (plus `.srt`, `thumbnail.jpg`, `package.md`/`<ID>.md`, `reddit/` 6 PNGs + `post.md`, `instagram/` 5 JPGs + `post.md`):
+  - `AB-EP9-SUPPORT`: `21.03 s`, upload `2.30 MB` (master `10.41 MB`)
+  - `AB-EP10-POP`: `22.33 s`, upload `2.47 MB` (master `11.06 MB`)
+  - `AB-LONG-PART2`: `120.40 s` (`2:00`), `50.44 MB` (`1920x1080`, End Screen `1:45–2:00`)
+- **Full AI Bubble Master Script Status (`MASTER-SCRIPT.md`):** **10/10 Shorts + 2/2 Long Videos DELIVERED & VERIFIED** inside `out/AB-*`.
+
 

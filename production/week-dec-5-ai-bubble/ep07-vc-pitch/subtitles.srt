@@ -1,0 +1,23 @@
+1
+00:00:00,040 --> 00:00:04,562
+Welcome to Silicon Valley Shark Tank! Who wants ten billion dollars?
+
+2
+00:00:04,612 --> 00:00:08,648
+We lose five billion a year—WAIT—Autonomous Reasoning Agents!
+
+3
+00:00:08,698 --> 00:00:11,944
+Give us ten billion! Notice we also added Agentic Search!
+
+4
+00:00:11,994 --> 00:00:15,605
+Wait... our app literally wraps a basic prompt in a chatbox!
+
+5
+00:00:15,655 --> 00:00:18,578
+Just say Reasoning one more time—funding approved!
+
+6
+00:00:18,628 --> 00:00:22,156
+Wait... did I just wire thirty billion for a buzzword?!

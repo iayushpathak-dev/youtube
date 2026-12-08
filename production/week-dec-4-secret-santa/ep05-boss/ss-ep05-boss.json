@@ -1,0 +1,234 @@
+{
+ "id": "SS-EP5-BOSS",
+ "header": "SECRET SANTA: THE BOSS",
+ "speed": 1.28,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1180,
+   "foot": 2010,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep05-boss/audio/p1.mp3",
+   "caption": "Final boss battle: you literally pulled your CEO's name in Secret Santa!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "FINAL BOSS CATEGORY",
+     "items": [["Recipient", "YOUR CEO / BOSS"], ["Stakes", "YOUR JOB!"], ["Goal", "DO NOT GET FIRED"]],
+     "total": "CAREER ON THE LINE!",
+     "who": "santa",
+     "bad": true,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep05-boss/audio/c1.mp3",
+   "caption": "Artisan espresso beans and a clean, respectful holiday card!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "You drew your CEO in Secret Santa. Pick a gift.",
+     "a": "Artisan espresso beans + clean, respectful holiday card!",
+     "who": "claude",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "CLASSY WIN",
+     "fill": [32, 158, 78],
+     "x": 0.72,
+     "y": 0.37,
+     "rot": 3,
+     "size": "M",
+     "at": 0.1
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep05-boss/audio/g1.mp3",
+   "caption": "A golden mug that says World's Greatest Boss and a five-hundred-dollar watch!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "You drew your CEO in Secret Santa. Pick a gift.",
+     "a": "World's Greatest Boss golden mug + $500 luxury watch!",
+     "who": "gpt",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "PROMOTION BAIT",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.72,
+     "y": 0.37,
+     "rot": -3,
+     "size": "M",
+     "at": 0.1
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep05-boss/audio/m1.mp3",
+   "caption": "Give him a cheap tie saying: Worth every penny of my two-percent raise!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "You drew your CEO in Secret Santa. Pick a gift.",
+     "a": "Cheap tie + note: 'Worth every penny of my 2% raise!'",
+     "who": "gemini",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "INSTANTLY FIRED!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.37,
+     "rot": -4,
+     "size": "L",
+     "at_word": 6
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep05-boss/audio/g2.mp3",
+   "caption": "Congratulations, Gemini—you just speedran unemployment!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "SPEEDRAN UNEMPLOYMENT!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": 2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep05-boss/audio/m2.mp3",
+   "caption": "At least I kept my dignity!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "2% RAISE REVENGE",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.16], ["gpt", 0.39], ["gemini", 0.61], ["claude", 0.84]],
+   "h": 880,
+   "foot": 1960,
+   "audio": "production/week-dec-4-secret-santa/ep05-boss/audio/p2.mp3",
+   "caption": "Five Coal! Wait till you see the AI-to-AI gift swap finale!",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [2, 5, 0],
+     "title": "SECRET SANTA COAL",
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 1,
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at": 0.05
+    },
+    {
+     "type": "sticker",
+     "text": "NEXT: AI GIFT SWAP!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.39,
+     "rot": -2,
+     "size": "L",
+     "at_word": 4
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

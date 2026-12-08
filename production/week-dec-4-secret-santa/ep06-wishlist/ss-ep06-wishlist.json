@@ -1,0 +1,226 @@
+{
+ "id": "SS-EP6-WISHLIST",
+ "header": "AI SECRET SANTA SWAP",
+ "speed": 1.28,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1180,
+   "foot": 2010,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep06-wishlist/audio/p1.mp3",
+   "caption": "Plot twist! ChatGPT, Claude, and Gemini just played Secret Santa—on EACH OTHER!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "AI SECRET SANTA DRAW",
+     "items": [["Claude drew", "ChatGPT"], ["ChatGPT drew", "Gemini"], ["Gemini drew", "Claude"]],
+     "total": "ROAST BATTLE BEGINS!",
+     "who": "santa",
+     "bad": true,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep06-wishlist/audio/c1.mp3",
+   "caption": "I got ChatGPT a pocket calculator so it stops guessing five times seven!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Claude's Secret Santa gift for ChatGPT:",
+     "a": "A $5 pocket calculator so it stops hallucinating basic math!",
+     "who": "claude",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "MATH ROAST!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.72,
+     "y": 0.37,
+     "rot": 3,
+     "size": "M",
+     "at": 0.1
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep06-wishlist/audio/g1.mp3",
+   "caption": "I got Gemini a roll of duct tape and an HR compliance manual!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "ChatGPT's Secret Santa gift for Gemini:",
+     "a": "Heavy-duty duct tape + an HR compliance manual!",
+     "who": "gpt",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "HR LOCKDOWN",
+     "fill": [48, 56, 78],
+     "x": 0.72,
+     "y": 0.37,
+     "rot": -3,
+     "size": "M",
+     "at": 0.1
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep06-wishlist/audio/m1.mp3",
+   "caption": "I got Claude a Red Bull and a tiny bed because it refuses to say no at three AM!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Gemini's Secret Santa gift for Claude:",
+     "a": "A Red Bull + tiny bed for coding at 3 AM nonstop!",
+     "who": "gemini",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "TOO ACCURATE!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.37,
+     "rot": -3,
+     "size": "L",
+     "at_word": 6
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep06-wishlist/audio/p2.mp3",
+   "caption": "Wait... that's actually the smartest roast Gemini ever gave!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "10/10 ROAST!",
+     "fill": [32, 158, 78],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": 2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep06-wishlist/audio/c2.mp3",
+   "caption": "Hold on, why is that low-key accurate?!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "CAUGHT IN 4K!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.16], ["gpt", 0.39], ["gemini", 0.61], ["claude", 0.84]],
+   "h": 880,
+   "foot": 1960,
+   "audio": "production/week-dec-4-secret-santa/ep06-wishlist/audio/p3.mp3",
+   "caption": "Watch both full Secret Santa episodes on our channel right now!",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [2, 5, 0],
+     "title": "FINAL COAL BOARD",
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "FULL PARTS 1 & 2 ON CHANNEL!",
+     "fill": [32, 158, 78],
+     "x": 0.5,
+     "y": 0.39,
+     "rot": -2,
+     "size": "L",
+     "at": 0.0
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

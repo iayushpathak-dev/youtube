@@ -95,3 +95,42 @@ The creator, 2026-11-29: "mai custom voice dunga for gpt". GEMINI's voice is dec
   - `sfx/ding.mp3`, `buzzer.mp3`, `whoosh.mp3`, `drumroll.mp3`, `scratch.mp3`: eleven_text_to_sound_v3 (~17 credits each; the first of 4 variations used).
 - Mixing (`render_short.py`, spec `"music"`): bed looped at volume 0.22 (0.18 for long-form), ducked under the voice (sidechain compression), 1.2 s fade-out, loudnorm −14 LUFS. Auto SFX: whoosh on title/round cards, ding on score boards, ding (≥8/10) or buzzer (≤7/10) when a clip's score is said, drumroll on the final score. Per-scene override: `"sfx"` + `"sfx_at"`. No two ding/whoosh hits within 1.5 s.
 - Applied to: S006, S008, S009, S003, S010, L001. **S001 and S002 have no music** (already uploaded): use them as the no-music comparison (HYPOTHESIS: music raises average % viewed; compare after 7 days).
+
+---
+
+## Local Free TTS Pipeline: Chatterbox-Turbo (added 2026-12-08, creator approved for English: "english audio thik hai")
+- **Status by language (2026-12-08 creator review):**
+  - **English (`ChatterboxTurboTTS`):** **APPROVED** for production. Clones all 4 existing character voices cleanly at $0.
+  - **Hindi (`ChatterboxMultilingualTTS`):** **REJECTED** by creator ("hindi wali nhi sahi hai bhai koi bhi hindi natural nhi lagri hai"). Do **not** produce Hindi videos with `ChatterboxMultilingualTTS`; for any Hindi channel, evaluate native Indian-trained models (`AI4Bharat Indic-Parler-TTS`, `IndicF5`, or `Sarvam AI Bulbul`) first.
+- **Why switched:** ElevenLabs Starter credits (`39,075`) ran down to `28`. Local `Chatterbox-Turbo` (`ResembleAI/chatterbox-turbo`, MIT licence) is **100% free, unlimited, offline, and commercial-YouTube safe**, and clones all 4 existing character voices (`Papa`, `GPT`, `Claude`, `Gemini`).
+- **Environment:** Isolated venv `d:\practise\my-youtube\.venv` (git-ignored) with Python `3.12`, PyTorch `2.6.0+cu124` + `torchaudio`, and `chatterbox-tts==0.1.7` running on **NVIDIA GeForce RTX 3050 6GB Laptop GPU** (`~3.8–6.3s` per line).
+- **Local Model Cache:** `d:\practise\my-youtube\.venv\hf_cache` (runs offline via `ChatterboxTurboTTS.from_local(...)`).
+- **Script & Reference Clips:**
+  - Generator CLI: `tools/chatterbox_gen.py` (automatically falls back to `perth.DummyWatermarker` if `PerthImplicitWatermarker` is `None` on Windows, and encodes 192 kbps MP3s via `soundfile` + `ffmpeg`).
+  - Character references (`10–15 s` 24 kHz mono WAVs built from prior ElevenLabs generations) in `brand/audio/chatterbox-refs/`:
+    - `papa.wav` (`14.91s`) — alias `p` / `papa`
+    - `gpt.wav` (`11.68s`) — alias `g` / `gpt`
+    - `claude.wav` (`10.92s`) — alias `c` / `claude`
+    - `gemini.wav` (`12.05s`) — alias `m` / `gemini` (English)
+    - `gemini_hi.wav` — natural Indian Hindi female reference (auto-selected when `--lang hi` + `gemini`; `gemini_in_alt.wav` younger bright alternate)
+
+### How to generate voices for any video (Step-by-step)
+1. **Single test line (English via Turbo / Indian Hindi via Multilingual):**
+   ```powershell
+   # English
+   & "d:\practise\my-youtube\.venv\Scripts\python.exe" "d:\practise\my-youtube\tools\chatterbox_gen.py" --lang en --char papa --text "Your dialogue line here." --out "d:\practise\my-youtube\production\...\audio\p1.mp3"
+
+   # Indian Hindi (always use Devanagari script so Hindi sounds natural Indian, not American)
+   & "d:\practise\my-youtube\.venv\Scripts\python.exe" "d:\practise\my-youtube\tools\chatterbox_gen.py" --lang hi --char gpt --text "अरे पापा, टेंशन मत लो, कोई बबल नहीं." --out "d:\practise\my-youtube\production\...\audio\g1_hi.mp3"
+   ```
+2. **Full episode batch (recommended — loads model onto GPU once):**
+   Create a JSON array (`[{"char": "papa", "lang": "en", "text": "...", "out": "...\\p1.mp3"}, ...]` or `"lang": "hi"`, optional `"cfg_weight": 0.22` for `papa`/`gemini` in Hindi to keep pronunciation clean Indian Hindi) and run:
+   ```powershell
+   & "d:\practise\my-youtube\.venv\Scripts\python.exe" "d:\practise\my-youtube\tools\chatterbox_gen.py" --batch-json "path\to\lines_batch.json"
+   ```
+   - **Hindi quality tip:** Write script lines in **Devanagari Hindi** (phonetically spell English words like `एआई`, `सौ बिलियन डॉलर`, `गूगल`), end sentences with `.` rather than `!`, and keep `cfg_weight` around `0.22–0.32`, `temperature ~0.65`, `repetition_penalty ~1.6` (these are the built-in `--lang hi` defaults in `chatterbox_gen.py`).
+3. **Saved EN + HI Voice Samples:** Both English and Indian Hindi reference outputs for all 4 characters are saved permanently in `brand/audio/chatterbox-samples/` (`combined_4_voices_en.mp3`, `combined_4_voices_hi.mp3`, and individual `test_*.mp3` files).
+4. **Render video as usual:**
+   Run the episode render script (`production/shorts/render_character_short.py` or `render_character_long.py`). Loudness normalisation (`-14 LUFS`) and `faster-whisper` word-sync work identically on Chatterbox MP3s.
+5. **YouTube disclosure rule stays unchanged:** Tick **"Altered content = Yes"** at upload since character voices remain synthetic/cloned.
+

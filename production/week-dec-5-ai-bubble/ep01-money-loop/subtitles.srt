@@ -1,0 +1,27 @@
+1
+00:00:00,040 --> 00:00:05,618
+AI companies just invented infinite money—passing the exact same hundred-dollar bill in a circle!
+
+2
+00:00:05,668 --> 00:00:09,802
+Microsoft gave OpenAI ten billion dollars in Azure cloud credits!
+
+3
+00:00:09,852 --> 00:00:13,358
+Amazon and Google gave Anthropic eight billion in cloud compute!
+
+4
+00:00:13,408 --> 00:00:17,940
+Then ALL of us immediately wire it straight to Nvidia for H100 GPUs!
+
+5
+00:00:17,990 --> 00:00:22,163
+Wait—so Nvidia invests that exact cash BACK into OpenAI?!
+
+6
+00:00:22,213 --> 00:00:25,886
+Boom! Everybody's valuation just went up three trillion dollars!
+
+7
+00:00:25,936 --> 00:00:29,902
+That's not an economy—that's four roommates passing the same Venmo request!

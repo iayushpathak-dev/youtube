@@ -45,7 +45,7 @@ Weekly (Saturday, before making next week): review the week, research trending A
 
 **Look and sound**
 - [ ] Characters from `brand/assets/characters/` (locked look), visibly talking: mouth + blinks + their own moment (LES-010).
-- [ ] Voices per `brand/characters.md`; CLAUDE = creator's clone. Check ElevenLabs credits (`account_get_usage`) before a voice batch (LES-014).
+- [ ] **All English audio/voices generated locally for free (DEC-032):** use `.venv\Scripts\python.exe tools/chatterbox_gen.py --lang en` cloning `brand/audio/chatterbox-refs/{papa,gpt,claude,gemini}.wav` (approved for English; samples in `brand/audio/chatterbox-samples/`). Do **not** spend paid ElevenLabs credits, and do **not** use `ChatterboxMultilingualTTS` for Hindi production (rejected as unnatural; use a native Indian TTS for Hindi). Keep character voice assignments per `brand/characters.md` and `brand/voice-clone.md`.
 - [ ] Fonts/sizes per `brand/visual-guidelines.md`; stickers, no emojis.
 - [ ] Speed ~1.15x (creator, from week 2). **Gap: renderer is at 1.08x** in `shorts.md` — fix before the next render.
 - [ ] Music/SFX original (synthesized), nothing copyrighted.
@@ -76,6 +76,7 @@ Weekly (Saturday, before making next week): review the week, research trending A
 | Date | Change | Why |
 |---|---|---|
 | 2026-11-30 | Created from LES-005..019 and the creator's rules | Creator asked for one checklist that every task follows |
+| 2026-12-08 | Updated Look and sound voice step to local `tools/chatterbox_gen.py` (English + Indian Hindi) | Switched off paid ElevenLabs credits to free local CUDA Chatterbox (DEC-032) |
 
 ## AI Game Shorts (main format from 30 Nov 2026)
 Mirror of the Master Checklist doc section; evidence in reports/research/2026-11-30-research-and-data.md and production/week-3/.

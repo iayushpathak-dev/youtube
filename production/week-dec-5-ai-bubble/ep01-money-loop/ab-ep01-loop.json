@@ -1,0 +1,201 @@
+{
+ "id": "AB-EP1-LOOP",
+ "header": "THE $100B AI MONEY LOOP",
+ "speed": 1.28,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1180,
+   "foot": 2010,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep01-money-loop/audio/p1.mp3",
+   "caption": "AI companies just invented infinite money—passing the exact same hundred-dollar bill in a circle!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "WALL STREET AI AUDIT",
+     "items": [["Total Cash In System", "$100B"], ["Reported Valuations", "$4,000B"], ["Bubble Meter", "99.9% FULL"]],
+     "total": "INFINITE MONEY GLITCH?!",
+     "who": "santa",
+     "bad": true,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep01-money-loop/audio/g1.mp3",
+   "caption": "Microsoft gave OpenAI ten billion dollars in Azure cloud credits!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "OPENAI WIRE #1",
+     "items": [["From", "Microsoft"], ["Amount", "$10B Credits"], ["Spent On", "AZURE SERVERS"]],
+     "total": "STEP 1: CLOUD CREDITS",
+     "who": "gpt",
+     "bad": false,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep01-money-loop/audio/c1.mp3",
+   "caption": "Amazon and Google gave Anthropic eight billion in cloud compute!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "ANTHROPIC WIRE #2",
+     "items": [["From", "Amazon + Google"], ["Amount", "$8B Compute"], ["Spent On", "AWS + GCP"]],
+     "total": "STEP 2: MORE CREDITS",
+     "who": "claude",
+     "bad": false,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep01-money-loop/audio/m1.mp3",
+   "caption": "Then ALL of us immediately wire it straight to Nvidia for H100 GPUs!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "NVIDIA CHECKOUT",
+     "items": [["OpenAI + Google", "BUY H100s"], ["Anthropic + Cloud", "BUY MORE GPUs"], ["Nvidia Stock", "+300% BOOM"]],
+     "total": "STEP 3: PAY NVIDIA!",
+     "who": "gemini",
+     "bad": true,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep01-money-loop/audio/p2.mp3",
+   "caption": "Wait—so Nvidia invests that exact cash BACK into OpenAI?!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "MONEY GOES IN A CIRCLE!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-5-ai-bubble/ep01-money-loop/audio/g2.mp3",
+   "caption": "Boom! Everybody's valuation just went up three trillion dollars!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "+$3 TRILLION VALUATION!",
+     "fill": [32, 158, 78],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": 2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.16], ["gpt", 0.39], ["gemini", 0.61], ["claude", 0.84]],
+   "h": 880,
+   "foot": 1960,
+   "audio": "production/week-dec-5-ai-bubble/ep01-money-loop/audio/p3.mp3",
+   "caption": "That's not an economy—that's four roommates passing the same Venmo request!",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [1, 1, 1],
+     "title": "BUBBLE COAL",
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "SAME VENMO REQUEST!",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.39,
+     "rot": -2,
+     "size": "L",
+     "at_word": 5
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

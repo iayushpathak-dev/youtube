@@ -1,0 +1,244 @@
+{
+ "id": "SS-EP2-BESTFRIEND",
+ "header": "SECRET SANTA: BEST FRIEND",
+ "speed": 1.28,
+ "gap": 0.05,
+ "lead": 0.04,
+ "tail": 0.35,
+ "theme": "xmas",
+ "minimal": true,
+ "caption_mode": "chunk",
+ "hook_clean": 1.5,
+ "hook_show_char": true,
+ "lines": [
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "solo",
+   "h": 1180,
+   "foot": 2010,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep02-bestfriend/audio/p1.mp3",
+   "caption": "Category two: Secret Santa for your best friend—who knows ALL your secrets!",
+   "props": [
+    {
+     "type": "receipt",
+     "title": "SECRET SANTA CATEGORY 2",
+     "items": [["Recipient", "Your Best Friend"], ["Danger Level", "100% ROAST MODE"], ["Rule", "MEMORABLE GIFT"]],
+     "total": "ROUND 2: BEST FRIEND",
+     "who": "santa",
+     "bad": true,
+     "x": 0.5,
+     "y": 0.21,
+     "scale": 0.88,
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep02-bestfriend/audio/c1.mp3",
+   "caption": "A framed photo of your best road trip and concert tickets!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Best Secret Santa gift for your chaotic best friend?",
+     "a": "Framed road-trip photo + concert tickets!",
+     "who": "claude",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "WHOLESOME WIN",
+     "fill": [32, 158, 78],
+     "x": 0.72,
+     "y": 0.37,
+     "rot": 3,
+     "size": "M",
+     "at": 0.1
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gpt",
+   "show": "gpt",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep02-bestfriend/audio/g1.mp3",
+   "caption": "Matching hoodies and a midnight taco run voucher!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Best Secret Santa gift for your chaotic best friend?",
+     "a": "Matching hoodies + a midnight taco run voucher!",
+     "who": "gpt",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "CHILL BRO",
+     "fill": [48, 56, 78],
+     "x": 0.72,
+     "y": 0.37,
+     "rot": -3,
+     "size": "M",
+     "at": 0.1
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep02-bestfriend/audio/m1.mp3",
+   "caption": "A hoodie printed with their ugliest sleeping photo and a fake DNA test!",
+   "props": [
+    {
+     "type": "chat",
+     "q": "Best Secret Santa gift for your chaotic best friend?",
+     "a": "Hoodie with their ugliest sleeping photo + a FAKE DNA TEST!",
+     "who": "gemini",
+     "x": 0.5,
+     "y": 0.20,
+     "scale": 0.84,
+     "at": -0.5,
+     "sfx": "none"
+    },
+    {
+     "type": "sticker",
+     "text": "PURE MENACE!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.37,
+     "rot": -4,
+     "size": "L",
+     "at_word": 6
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "claude",
+   "show": "claude",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep02-bestfriend/audio/c2.mp3",
+   "caption": "A fake DNA test?! That's a felony at Christmas!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "HOLIDAY FELONY!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": 2,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "gemini",
+   "show": "gemini",
+   "shot": "solo",
+   "h": 1140,
+   "foot": 1960,
+   "x": 0.5,
+   "audio": "production/week-dec-4-secret-santa/ep02-bestfriend/audio/m2.mp3",
+   "caption": "If they don't laugh, they weren't your real best friend!",
+   "props": [
+    {
+     "type": "sticker",
+     "text": "TRUE BESTIE TEST",
+     "fill": [250, 196, 40],
+     "fg": [24, 26, 34],
+     "x": 0.5,
+     "y": 0.23,
+     "rot": -3,
+     "size": "L",
+     "at": -0.5,
+     "sfx": "none"
+    }
+   ],
+   "cap_y": 1600
+  },
+  {
+   "who": "santa",
+   "show": "santa",
+   "shot": "wide",
+   "cast": [["santa", 0.16], ["gpt", 0.39], ["gemini", 0.61], ["claude", 0.84]],
+   "h": 880,
+   "foot": 1960,
+   "audio": "production/week-dec-4-secret-santa/ep02-bestfriend/audio/p2.mp3",
+   "caption": "Two Coal for Gemini! Wait till you see the Crush category!",
+   "props": [
+    {
+     "type": "scoreboard",
+     "values": [0, 1, 0],
+     "title": "SECRET SANTA COAL",
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at": -0.5,
+     "sfx": "none",
+     "until_word": 2
+    },
+    {
+     "type": "scoreboard",
+     "values": [0, 2, 0],
+     "title": "SECRET SANTA COAL",
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at_word": 2,
+     "sfx": "none"
+    },
+    {
+     "type": "coal_drop",
+     "slot": 1,
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.90,
+     "at_word": 2
+    },
+    {
+     "type": "sticker",
+     "text": "NEXT: YOUR CRUSH!",
+     "fill": [220, 50, 64],
+     "x": 0.5,
+     "y": 0.39,
+     "rot": -2,
+     "size": "L",
+     "at_word": 6
+    }
+   ],
+   "cap_y": 1600
+  }
+ ]
+}

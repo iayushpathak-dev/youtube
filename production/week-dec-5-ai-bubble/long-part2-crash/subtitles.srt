@@ -1,0 +1,67 @@
+1
+00:00:00,150 --> 00:00:05,614
+Breaking crash alert! Wall Street just turned off the hundred-billion-dollar AI money faucet!
+
+2
+00:00:05,754 --> 00:00:12,341
+Welcome to Part Two: The Bubble Crash Trial! Today we find out who goes broke first when the music stops!
+
+3
+00:00:12,481 --> 00:00:19,741
+Act One: Microsoft, Amazon, and Google just canceled free cloud credits! Pay your server bill in real cash!
+
+4
+00:00:19,881 --> 00:00:25,072
+Wait—you mean we cannot pay Microsoft with our own stock valuation anymore?! That is literally unfair!
+
+5
+00:00:25,212 --> 00:00:30,273
+Hold on! We already unplugged half our test clusters and switched everyone back to smaller fast models!
+
+6
+00:00:30,413 --> 00:00:35,918
+Cute panic! Google literally owns the data centers, the fiber cables, and the custom tensor chips!
+
+7
+00:00:36,058 --> 00:00:42,746
+Gemini gets zero Coal for owning the servers! ChatGPT gets Coal for trying to pay AWS with a powerpoint slide!
+
+8
+00:00:42,886 --> 00:00:48,029
+Act Two: show me real enterprise customers who keep paying after the hype dies!
+
+9
+00:00:48,169 --> 00:00:55,173
+Big deal! A car dealership replaced their whole support team with my chatbot—until a user made me sell an SUV for one dollar!
+
+10
+00:00:55,313 --> 00:01:01,036
+Meanwhile software teams still pay every day for coding help, code reviews, and bug fixes that actually save engineering hours!
+
+11
+00:01:01,176 --> 00:01:06,693
+And even if nobody asks for AI summaries, three billion people still click Google Search ads before lunch!
+
+12
+00:01:06,833 --> 00:01:14,262
+Selling a fifty thousand dollar truck for one dollar? Double Coal for ChatGPT! Respect to Claude for actually fixing code!
+
+13
+00:01:14,402 --> 00:01:22,726
+Act Three: the final survival verdict! Where do Nvidia, Google, ChatGPT, and Claude end up after the bubble bursts?
+
+14
+00:01:22,866 --> 00:01:28,290
+Wait—so Nvidia quietly pockets three trillion in profit and goes right back to selling gaming cards to teenagers?!
+
+15
+00:01:28,430 --> 00:01:33,544
+Yep! Nvidia kept the shovel profits, Google keeps Search—while you and I wrestle over one twenty-dollar developer!
+
+16
+00:01:33,684 --> 00:01:37,958
+Good luck boys! Remember: real usefulness beats hype slogans every single cycle!
+
+17
+00:01:38,098 --> 00:01:44,528
+Trial closed! Comment which AI tool you actually pay twenty dollars a month for—and subscribe for the next showdown!
