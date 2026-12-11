@@ -57,4 +57,4 @@ AI tools, how to use AI, AI agents, AI automation, build with AI, no code AI, Cl
   - Keywords: claude code, ai coding, cursor ai, nextjs, react, ai for developers, frontend development, vibe coding, ai web development, github copilot, build apps with ai, senior developer.
   - Default tags: claude code, ai coding, nextjs, react, shippedwithai.
   - Shorts slot: Wed / Fri / Sun (this conflicted with DEC-002 daily Shorts and was resolved in favour of DEC-002).
-  - Logo/banner v1: `brand/assets/archive/v1/`.
+  - Logo/banner v1: removed 11 Dec 2026 (git history).

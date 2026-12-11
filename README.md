@@ -11,8 +11,7 @@ This repository is the channel's operating system and permanent memory.
 ## Tooling
 ```bash
 pip install -r requirements.txt   # yt-dlp (public YouTube research), pandas
-npm install                       # Remotion + HyperFrames (motion graphics, captions)
 ```
-FFmpeg is used for audio/video processing. Helper scripts are in `tools/`:
+FFmpeg is used for audio/video processing. Videos are rendered with `production/shorts/render_character_short.py` (Shorts) and `render_character_long.py` (long videos). English voices: `tools/chatterbox_gen.py` (free, local). Helper scripts are in `tools/`:
 - `python3 tools/content_index.py`: validate content items and regenerate `content/registry.md`
 - `node tools/render-branding.js`: render `brand/assets/src/*.html` → PNG

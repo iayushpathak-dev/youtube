@@ -90,7 +90,7 @@ If something is unclear, leave it out. This is a practical checklist, not legal 
 - No AI video generation (ElevenLabs/Kling/Seedance) for character animation. ElevenLabs is used for voices only.
 - Single source of truth for the look: `brand/assets/characters/cast-sheet-v1.png` plus the per-character cutouts made from it
   (`gpt.png`, `gemini.png`, `claude.png`, transparent background). Every video uses only these files, so the characters never drift.
-- Motion is made in our own free render pipeline (`production/shorts/render_short.py`: HTML/Playwright → PNG → ffmpeg):
+- Motion is made in our own free render pipeline (`production/shorts/render_character_short.py` and `render_character_long.py`):
   speaker zoom and bounce, idle breathing, a talk shake synced to the voice loudness, reaction pops, captions, props (tablet, scoreboard).
 - New poses or expressions are added to `brand/assets/characters/` first, generated from the cast sheet, then reused. Never generate a character from scratch per video.
 

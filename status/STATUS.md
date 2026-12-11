@@ -230,3 +230,13 @@ That session worked from an older state and did not see week 2. What it adds:
 ## 2026-12-11 10:20 IST: one branch, `prod`
 - Ayush: "sara code merge krke sirf ek branch rakh that name prod". All 7 branches merged into `prod` (FACT: `git rev-list --count prod..origin/<branch>` = 0 for every branch). Conflicts: STATUS.md logs kept from both sides; checklist kept the S014 first-hour row; registry regenerated; `brand/characters.md` kept the current roster (old cast v1 files from `week2-animation-characters` kept as files).
 - BLOCKED (FACT, 11 Dec): this cloud session's git proxy refuses repository settings writes and branch deletes (HTTP 403). Ayush must on github.com: set the default branch to `prod`, then delete the other 7 branches.
+
+## 2026-12-11 10:25 IST: cleanup of `prod` (Ayush: "jo useful na ho ... hata deh")
+Removed 166 files, about 19.7 MB (all still in git history):
+- Old motion-graphics pipeline (replaced by the character renderers, DEC-024): `production/shorts/render_short.py`, `words.py`, `shoot.js`, `SWAI-*.json` specs; `package.json` + lock (Remotion/HyperFrames were never used).
+- Abandoned cast v1 (merged from `week2-animation-characters`): `brand/assets/cast-v1.png`, `production/characters/`, `production/teaser-w2/`.
+- One-off L001 app test `production/apptest/`; brand v1 archive and the banner-v2 proposal.
+- Hindi Chatterbox samples (Hindi voice was rejected, DEC-032).
+- Voice MP3s of finished, published series (week-2, week-3, week-dec-1): 132 files. Never re-uploaded, so not needed. Scripts, specs, scores, Reddit/Instagram packs kept.
+- One duplicate (`week-3/ep6-santa-arrives/reddit-post.md`, same as `reddit/post.md`).
+Kept: every unpublished series (Shopping War, Toy Strike, Secret Santa, AI Bubble) with audio and promo packs, all research, lessons and decisions.

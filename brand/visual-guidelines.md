@@ -1,6 +1,6 @@
 # Visual identity & creative guidelines
 
-Status: **identity v2 final** (DEC-005, produced at the creator's request on 2026-11-21). v1 is archived in `brand/assets/archive/v1/`.
+Status: **identity v2 final** (DEC-005, produced at the creator's request on 2026-11-21). v1 files were removed on 11 Dec 2026 (still in git history).
 
 ## Palette
 | Token | Hex | Use |
