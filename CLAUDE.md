@@ -89,6 +89,7 @@ A recommendation is never an approved decision. An approval is recorded with its
 
 ## 7. Safety and git rules
 
+- **One branch only: `prod` (Ayush, 11 Dec 2026).** All work is committed and pushed to `prod`. Never create or push other branches. If a session starts on another branch, merge it into `prod` first. The old branches were all merged into `prod` on 11 Dec 2026.
 - Never commit API keys, tokens, passwords, cookies or OAuth credentials. Credentials go through the
   environment's secret mechanism, never into files.
 - Never force-push, rewrite history or delete project information without approval.
