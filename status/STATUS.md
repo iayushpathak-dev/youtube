@@ -4,6 +4,10 @@
 
 **Last updated:** 2026-11-21 · **Phase:** 2, **Launch week production**: The AI Showdown (DEC-019). Long-form SWAI-L001 (~8–9 min, game show, jokes) on Tue 2026-11-24 19:30 IST + 7 Shorts cut from it (S001 Sun 11-22 → S010 Sat 11-28). Scripted, awaiting the creator's review + recording (test **Sunday**).
 
+## Update 2026-12-12
+- **Version 2 set up (DEC-034):** `version2/` holds the new direction for 1 Jan 2027: serious AI topics (MCP, pipelines, folders vs agents, latest tools) taught with comedy, as a 5-Season learning path. Research on reference channels (Fireship, Riley Brown, Starter Story, Cole Medin, Code Bullet) and Dec 2026 trends saved with sources.
+- **Next:** creator picks the launch episode (recommended: MCP explained, Season 2 Ep 2.2) and answers the sidekick/voice questions in DEC-034; then script the first episode (script first, render only after approval). Refresh `version2/research/trends-2026-12.md` weekly.
+
 ## Update 2026-11-29 evening
 - **Characters recorded** (DEC-024): GPT, GEMINI, CLAUDE + narrator, from the creator's ElevenLabs flow `dbpZ9LLhfBGuGvOCm56y`. Spec, prompts and prompt rules: `brand/characters.md`.
 - **Week 2 character scripts**: Character intro Short, Roast Battle Short, R1 character lines (`production/week-2/week-2-scripts.md`, top section).

@@ -43,5 +43,6 @@ One home per type of information. If you are about to create a file that duplica
 | — | Tools & integrations inventory | `status/integrations.md` | What works, what's missing, minimum access needed |
 | — | Scripts | `tools/` | `content_index.py`, `render-branding.js` |
 
+- `version2/`: **Version 2 (from 1 Jan 2027, DEC-034)**: comedy + real AI teaching, Season learning path (`version2/learning-path.md`), format, reference channels, latest trends, episode backlog. Start at `version2/README.md`.
 - `brand/characters.md`: the channel's animated characters + voices (DEC-024/025). Every video uses them.
 - `production/week-2/`: week-2 coding showdown kit, scripts, planted-bug files, scores, learning log.

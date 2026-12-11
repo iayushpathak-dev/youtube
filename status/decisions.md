@@ -254,3 +254,10 @@ Board: https://claude.ai/artifact/JKCtrJWFDbs5cKa7QYgd1W (db collection `decisio
 - **Decision:** until 31 Dec publish every video already made (plan sheet rescheduled 11 Dec). From 1 Jan: one ~5 min video a week of real work (real projects, real AI tools, real learning), Shorts only cut from it. Scripted satire series stop.
 - **Supersedes:** daily Shorts (DEC-002), Saturday long video (DEC-030) from 1 Jan 2027.
 - **Evidence:** 11 Dec comparison of all 21 published videos (Windsor): real-reply formats (banned-letter game avg 1,396 views, 65% viewed; single AI drama 1,240) beat the scripted and story series; Shorts brought ~0 subscribers, long videos 4 subs from 88 views.
+
+
+## DEC-034: Version 2 direction: serious AI topics taught with comedy, as a learning path (APPROVED 2026-12-12)
+- **Creator's words (12 Dec 2026, 00:00-00:01 IST):** "serious content mai comedy leke aayenge, na ki humne ChatGPT se bola... MCP server ke saath comedy karke logo ko sikhana, uske baad AI ka kaise pipelines banana wo sikhana, folder structure kyu zyada acche hai as compare to agent, ye sab cheezein funny language mai logo ko sikhayenge... latest cheezein kya chal rahi hai usko research karke us par video banana" / "ek alag se learning path jisme log comedy ke saath cheezein seekhein, AI pe logo ko leke aayein".
+- **Decision:** from 1 Jan 2027 (DEC-033 cadence) the channel teaches real AI engineering (MCP, pipelines, folders vs agents, latest tools) in a comedy style, organised as a Season-based learning path. "I asked ChatGPT X" prompt-test content stops.
+- **Home:** `version2/` (README, learning path, format, research, backlog).
+- **PROPOSED, awaiting the creator:** (a) launch with Season 2 Ep 2.2 "MCP explained" on the first January slot; (b) whether GPT / GEMINI / CLAUDE characters stay as comedic sidekicks in V2 (DEC-024 is for V1); (c) teaching voice: creator's own or a character voice.
