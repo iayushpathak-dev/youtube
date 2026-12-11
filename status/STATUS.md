@@ -220,3 +220,9 @@ That session worked from an older state and did not see week 2. What it adds:
 - **Full AI Bubble Master Script Status (`MASTER-SCRIPT.md`):** **10/10 Shorts + 2/2 Long Videos DELIVERED & VERIFIED** inside `out/AB-*`.
 
 
+## 2026-12-10 11:30 IST: Claude runs the channel until 2 Jan 2027
+- Creator, 10 Dec 11:20 IST: "apne according chize schedule kr ... published ... data collect ... checklist mai update krde ... 2 Jan tak muje acha result chaheye". Standing approval to publish and schedule the videos in the 30-day plan. Report due 2 Jan 2027.
+- 30-day plan sheet: https://claude.ai/artifact/VEhjqBJnWNnPAZdTRLWBe2 (Shorts daily 07:30 IST, long videos 20:30 IST on series-end days; order Shopping War, Toy Strike, Secret Santa, AI Bubble, New Year Shorts 30 Dec-1 Jan). Master Checklist got the section "10 Dec 2026 to 2 Jan 2027: Claude runs the channel" with targets (30k views from 11 Dec, 150 subs, 60% outside India, Shorts 60%+ viewed).
+- FACT (Windsor, 10 Dec): 30 subscribers, 11,510 lifetime views, 19 public videos. SW-EP1 ($9.99 gift) is already public since 9 Dec 10:45 IST (809 views). Traffic 20 Nov-10 Dec: Shorts feed 7,304, search 1,424, channel page 575.
+- Creator rule 10 Dec: no long dashes in any channel text (looks AI-written). Every package.md description with a long dash must be fixed before upload.
+- BLOCKERS: (1) Drive connector refuses link-sharing the files ("OAuth scopes do not allow sharing"), so Windsor upload_video (public URL only) cannot be used from the cloud; uploads need the laptop (Studio in Chrome). (2) ayushpathak.co.in and drive.usercontent.google.com are blocked by this cloud session's network policy, so the /growth dashboard can only be updated from the laptop. (3) The daily scheduled task for publishing was refused by the auto-mode permission check; waiting for the creator's approval. (4) Reddit and Instagram access not given yet.
