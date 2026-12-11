@@ -2,7 +2,13 @@
 
 Created 2026-11-30 at the creator's request: "kuch bhi kaam hoga YouTube mein, aap hamesha checklist pe jaogi... phir chizein banaogi... test karogi... phir publish... ek din ke baad analyse karke checklist update karogi."
 
-Mirror for the creator's phone: https://claude.ai/artifact/3aAHrA4hHYJADMfBJgKceC (Docs). **This file is the master.** Update this file first, then the mirror.
+**Rule 0: one checklist (Ayush, 11 Dec 2026).** The Doc https://claude.ai/artifact/3aAHrA4hHYJADMfBJgKceC is the master checklist. This file is its exact copy, so a session on the laptop or in Antigravity reads the same rules.
+
+- Any rule added, changed or removed goes into both on the same day, in the same session: the Doc first, then this file (commit and push). Work is not done until both match.
+- Before any YouTube task, open the Doc. If this file differs, the Doc wins and this file is fixed first.
+- If anything else (an older section, memory, chat, a branch) disagrees with the Doc's Playbook, the Playbook wins and the older line is fixed the same day.
+
+> Note 2026-12-11: the sections below are older than the Doc and are being brought in line with it. Until that is done, read the Doc's Playbook first.
 Evidence for every rule lives in `learning/lessons.md` (LES-###). A rule without evidence is marked HYPOTHESIS.
 
 ## 1. Workflow (no step skipped)
@@ -77,6 +83,7 @@ Weekly (Saturday, before making next week): review the week, research trending A
 |---|---|---|
 | 2026-11-30 | Created from LES-005..019 and the creator's rules | Creator asked for one checklist that every task follows |
 | 2026-12-08 | Updated Look and sound voice step to local `tools/chatterbox_gen.py` (English + Indian Hindi) | Switched off paid ElevenLabs credits to free local CUDA Chatterbox (DEC-032) |
+| 2026-12-11 | Rule 0: the Doc is the master, this file is its copy, every change goes into both the same day | The two checklists had drifted apart (Ayush, 11 Dec) |
 
 ## AI Game Shorts (main format from 30 Nov 2026)
 Mirror of the Master Checklist doc section; evidence in reports/research/2026-11-30-research-and-data.md and production/week-3/.

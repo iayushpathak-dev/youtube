@@ -21,7 +21,7 @@ One home per type of information. If you are about to create a file that duplica
 | G | Content database | `content/shorts/`, `content/long/` | One file per item, YAML front matter |
 | G | Content registry (generated) | `content/registry.md` | `python3 tools/content_index.py` |
 | G | Content schema & statuses | `content/README.md` | Field definitions and ID rules |
-| — | **Master Checklist (open first for ANY YouTube task)** | `content/workflows/checklist.md` | Mirror: https://claude.ai/artifact/3aAHrA4hHYJADMfBJgKceC |
+| — | **Master Checklist (open first for ANY YouTube task)** | Doc (master): https://claude.ai/artifact/3aAHrA4hHYJADMfBJgKceC | Copy: `content/workflows/checklist.md`. Rule 0: every change goes into both the same day |
 | — | AI team (CEO + idea, content, creator, analysis, shipping agents) | `content/workflows/team.md` + `.claude/agents/` | Daily loop and approval gates |
 | H | Shorts production workflow | `content/workflows/shorts.md` | + template `content/templates/short.md` |
 | I | Long-form production workflow | `content/workflows/long-form.md` | + template `content/templates/long.md` |
