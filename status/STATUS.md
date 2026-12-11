@@ -240,3 +240,9 @@ Removed 166 files, about 19.7 MB (all still in git history):
 - Voice MP3s of finished, published series (week-2, week-3, week-dec-1): 132 files. Never re-uploaded, so not needed. Scripts, specs, scores, Reddit/Instagram packs kept.
 - One duplicate (`week-3/ep6-santa-arrives/reddit-post.md`, same as `reddit/post.md`).
 Kept: every unpublished series (Shopping War, Toy Strike, Secret Santa, AI Bubble) with audio and promo packs, all research, lessons and decisions.
+
+## 2026-12-11 ~12:00 IST: all made content goes out by 31 Dec (DEC-033)
+- Plan sheet rescheduled (https://claude.ai/artifact/VEhjqBJnWNnPAZdTRLWBe2, sheet "Plan (10 Dec - 31 Dec)"): 29 uploads 11-31 Dec, each long before its Shorts, all Christmas series out by 25 Dec, AI Bubble Part 2 and its Shorts 25-31 Dec. New Year Shorts dropped.
+- New sheet "Upload kit": per video the Drive master file link, title, cleaned description (no long dashes; wrong "Kevin McCallister trial" and "drops next" lines fixed), tags, pinned comment, related video, and an Uploaded checkbox.
+- BLOCKED (FACT, 11 Dec 10:30 IST): Windsor free plan allows 1 YouTube upload a day (resets 13:30 IST); today's was used on 10 Dec. Ayush: "aaj raat mai manual krdunga sare". He uploads all 29 from the laptop tonight using the Upload kit. AB-LONG-P1 is due 20:30 IST today.
+- Laptop bridge not connected this session (device bridge: "not connected").
