@@ -248,3 +248,9 @@ Board: https://claude.ai/artifact/JKCtrJWFDbs5cKa7QYgd1W (db collection `decisio
 - **Language status (2026-12-08):** **English APPROVED** ("english audio thik hai"). **Chatterbox Hindi REJECTED** ("koi bhi hindi natural nhi lagri hai") — for Hindi videos, evaluate native Indian-trained models (`AI4Bharat Indic-Parler-TTS`, `IndicF5`, or `Sarvam AI Bulbul`) before producing.
 - **Note:** Existing SFX and background music bed in `brand/audio/` remain untouched and reusable without credits. YouTube "Altered content = Yes" disclosure still applies on upload.
 
+
+## DEC-033: From 1 Jan 2027, one real ~5 min video a week (APPROVED 2026-12-11)
+- **Creator's words (11 Dec 2026, 10:27-10:29 IST):** "1jan se content quality video quality aayegi 1 week mai bas 1 video 5 min Baaki usi se shorts quality chaheye muje quantity nhi ... Jitna yeh content bane hai sabko upload kro khtm krdo 31 dec tak sabko" / "we need to implement things in real world Aisa build projects then build Ai tools learning and so on not like scripted things" / "Channel ka name jaise content aimadeusable".
+- **Decision:** until 31 Dec publish every video already made (plan sheet rescheduled 11 Dec). From 1 Jan: one ~5 min video a week of real work (real projects, real AI tools, real learning), Shorts only cut from it. Scripted satire series stop.
+- **Supersedes:** daily Shorts (DEC-002), Saturday long video (DEC-030) from 1 Jan 2027.
+- **Evidence:** 11 Dec comparison of all 21 published videos (Windsor): real-reply formats (banned-letter game avg 1,396 views, 65% viewed; single AI drama 1,240) beat the scripted and story series; Shorts brought ~0 subscribers, long videos 4 subs from 88 views.

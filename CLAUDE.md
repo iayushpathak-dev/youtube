@@ -15,6 +15,7 @@ Anything not written here is not known to the next session. Read this file in fu
 
 ## 2. Operating assumptions (approved as initial assumptions, DEC-002 / DEC-003)
 
+- **From 1 Jan 2027 (DEC-033, Ayush 11 Dec 2026): one ~5 min video a week, real work only (build a real project, make or use a real AI tool, learn a real AI skill), no scripted stories. Shorts are cut only from that video.** Until 31 Dec 2026 the already-made series are published per the 30-day plan. The two lines below are the older setup, superseded by this one.
 - One YouTube Short every day, 45–60 s, AI-assisted narration.
 - One long-form video every **Saturday** (DEC-030, creator approval 2026-11-23; was Tuesday). **Faceless; all narration (long + Shorts) in synthetic character voices** (DEC-020, updated by DEC-032). Claude produces the videos. The creator screen-records AI-app tests and uploads.
 - **Animated characters only (DEC-024, 2026-11-29, locked).** Every new video (Shorts + long) is an animated video built around the channel's own characters. The characters are introduced to viewers first. Each character has its own voice generated **for free locally via `tools/chatterbox_gen.py`** (cloning `brand/audio/chatterbox-refs/{papa,gpt,claude,gemini}.wav`, DEC-025 + DEC-032; previously ElevenLabs):

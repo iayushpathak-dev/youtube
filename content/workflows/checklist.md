@@ -8,6 +8,15 @@ Created 2026-11-30 at the creator's request: "kuch bhi kaam hoga YouTube mein, a
 - Before any YouTube task, open the Doc. If this file differs, the Doc wins and this file is fixed first.
 - If anything else (an older section, memory, chat, a branch) disagrees with the Doc's Playbook, the Playbook wins and the older line is fixed the same day.
 
+## From 1 Jan 2027: one real video a week (Ayush, 11 Dec 2026, DEC-033)
+
+Quality, not quantity. This replaces daily Shorts and the scripted story series from 1 Jan.
+
+- **One video a week, about 5 minutes, at the best quality we can make.** Shorts are cut only from that week's video, never made separately.
+- **Real work, not scripts.** Each video builds or does something real: a real project built with AI, a real AI tool made and used, or learning a real AI skill step by step. What is shown on screen really happened. Every video lives up to the channel name, AI Made Usable: the viewer ends it able to use AI for something real themselves.
+- No scripted satire or invented AI replies (like the AI Bubble, Secret Santa, Toy Strike and Shopping War series).
+- **Until 31 Dec:** everything already made is published, following the 30-day plan https://claude.ai/artifact/VEhjqBJnWNnPAZdTRLWBe2 (rescheduled 11 Dec: Christmas series out by 25 Dec, AI Bubble Part 2 and its Shorts 25-31 Dec). Nothing new is made for December.
+
 > Note 2026-12-11: the sections below are older than the Doc and are being brought in line with it. Until that is done, read the Doc's Playbook first.
 Evidence for every rule lives in `learning/lessons.md` (LES-###). A rule without evidence is marked HYPOTHESIS.
 
@@ -84,6 +93,7 @@ Weekly (Saturday, before making next week): review the week, research trending A
 | 2026-11-30 | Created from LES-005..019 and the creator's rules | Creator asked for one checklist that every task follows |
 | 2026-12-08 | Updated Look and sound voice step to local `tools/chatterbox_gen.py` (English + Indian Hindi) | Switched off paid ElevenLabs credits to free local CUDA Chatterbox (DEC-032) |
 | 2026-12-11 | Rule 0: the Doc is the master, this file is its copy, every change goes into both the same day | The two checklists had drifted apart (Ayush, 11 Dec) |
+| 2026-12-11 | From 1 Jan: one ~5 min real video a week, Shorts only from it; until 31 Dec publish everything made (DEC-033) | Ayush: quality, not quantity; real projects and AI tools, not scripted stories |
 
 ## AI Game Shorts (main format from 30 Nov 2026)
 Mirror of the Master Checklist doc section; evidence in reports/research/2026-11-30-research-and-data.md and production/week-3/.
