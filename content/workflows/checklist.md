@@ -99,6 +99,7 @@ Next: Tue 1 Dec "I Banned the Letter O" (backup N), plan in the research book se
 |---|---|---|---|---|
 | 2026-12-01 16:36 | S014 Banned A (IM3chmGYl_k), scheduled 16:30 | +6 min | Still **private**: Windsor 11:04 UTC privacy_status=private, 6 views (owner), 0 likes, 0 comments; youtube.com watch page "Video unavailable" | Schedule may still be 18:30 or failed; Ayush notified. Pinned comment NOT posted: Windsor has no top-level comment/pin action, built-in browser is signed in to @ayushpathak3500 (no channel access, Studio 403), Chrome extension offline. Re-check set for 18:40 IST. |
 | 2026-12-01 16:36 | S013 Banned T (A_S5etJ3H1A), comparison baseline | ~22 h | 1,258 views, 11 likes, 9 comments (Windsor lifetime counters); earlier: 1.0K views, 52.6% stayed, 9 likes at 5 h (Studio) | "Stayed to watch" is not in Windsor; needs Studio. |
+| 2026-12-01 18:44 | S014 Banned A (IM3chmGYl_k), went public **17:00 IST** (11:30:01 UTC, not 16:30) | +1 h 44 min | 411 views, 4 likes, 3 comments (Windsor 13:13 UTC + watch page 411 views). Comments: channel CTA comment posted 17:07 IST by @aimadeusable (Ayush, with @nihalmakwana19 shout-out); 1 viewer comment (@Here.crazysee, praise for the animation) already has 1 reply. | vs Banned T: T had 1.0K views / 9 likes at 5 h; A is at 411 / 4 at 1.7 h. HYPOTHESIS: on a similar pace, recheck at +24 h. Stayed-to-watch needs Studio (not in Windsor). Pin status not verifiable from here. |
 
 ## Synced from the Doc mirror (2026-12-01)
 These rules were added in the Doc on 30 Nov and were missing here. Evidence: LES-020..025.
